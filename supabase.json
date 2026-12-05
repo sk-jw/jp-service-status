@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-05T18:29:08+09:00",
+  "generated_at": "2026-12-05T18:59:10+09:00",
   "id": "supabase",
   "name": "Supabase (現在の状態)",
   "group": "dev",
@@ -18,5 +18,5 @@
   "change": null,
   "official_url": "https://status.supabase.com/",
   "source_url": "https://status.supabase.com/api/v2/summary.json",
-  "checked_at": "2026-12-05T18:28:48+09:00"
+  "checked_at": "2026-12-05T18:58:47+09:00"
 }

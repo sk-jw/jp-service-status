@@ -1,0 +1,22 @@
+{
+  "schema": "jp-service-status/0.1",
+  "generated_at": "2026-12-05T18:59:10+09:00",
+  "id": "etax",
+  "name": "e-Tax (お知らせ)",
+  "group": "domestic",
+  "status": "page_unchanged",
+  "status_reason": "前回から変化なし",
+  "latest": {
+    "kind": "unknown",
+    "at": "2026-12-04",
+    "notice_url": "https://www.e-tax.nta.go.jp/topics/index.htm"
+  },
+  "next_scheduled": null,
+  "counts": {
+    "date_hits": 118
+  },
+  "change": null,
+  "official_url": "https://www.e-tax.nta.go.jp/topics/index.htm",
+  "source_url": "https://www.e-tax.nta.go.jp/topics/index.htm",
+  "checked_at": "2026-12-05T18:59:07+09:00"
+}

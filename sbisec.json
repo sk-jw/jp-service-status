@@ -1,0 +1,29 @@
+{
+  "schema": "jp-service-status/0.1",
+  "generated_at": "2026-12-05T18:59:10+09:00",
+  "id": "sbisec",
+  "name": "SBI証券 (臨時メンテナンス)",
+  "group": "domestic",
+  "status": "page_changed",
+  "status_reason": "変化あり:障害の疑い(中身は公式ページで確認)",
+  "latest": {
+    "kind": "unknown",
+    "at": "2026-12-05",
+    "notice_url": "https://www.sbisec.co.jp/ETGate/WPLETmgR001Control?OutSide=on&getFlg=on&burl=search_home&cat1=home&cat2=none&dir=info&file=home_info_maintenance.html"
+  },
+  "next_scheduled": null,
+  "counts": {
+    "date_hits": 2
+  },
+  "change": {
+    "kind": "incident_suspect",
+    "added_lines": 1,
+    "added_chars": 19,
+    "removed_lines": 1,
+    "changes_90min": 2,
+    "why": "手がかりなし / 90分以内に2回変化"
+  },
+  "official_url": "https://www.sbisec.co.jp/ETGate/WPLETmgR001Control?OutSide=on&getFlg=on&burl=search_home&cat1=home&cat2=none&dir=info&file=home_info_maintenance.html",
+  "source_url": "https://www.sbisec.co.jp/ETGate/WPLETmgR001Control?OutSide=on&getFlg=on&burl=search_home&cat1=home&cat2=none&dir=info&file=home_info_maintenance.html",
+  "checked_at": "2026-12-05T18:59:09+09:00"
+}
