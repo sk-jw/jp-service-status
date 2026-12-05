@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-05T15:50:33+09:00",
+  "generated_at": "2026-12-05T15:59:09+09:00",
   "id": "sentry",
   "name": "Sentry (履歴)",
   "group": "dev",
@@ -19,5 +19,5 @@
   "change": null,
   "official_url": "https://status.sentry.io/",
   "source_url": "https://status.sentry.io/history.atom",
-  "checked_at": "2026-12-05T15:50:22+09:00"
+  "checked_at": "2026-12-05T15:58:57+09:00"
 }
