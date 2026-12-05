@@ -1,0 +1,23 @@
+{
+  "schema": "jp-service-status/0.1",
+  "generated_at": "2026-12-05T19:25:53+09:00",
+  "id": "paypaybank",
+  "name": "PayPay銀行 (システム障害・増強)",
+  "group": "domestic",
+  "status": "no_recent_notice",
+  "status_reason": "直近24時間に掲載なし",
+  "latest": {
+    "kind": "resolved",
+    "at": "2026-11-27T00:00:00+09:00",
+    "notice_url": "https://www.paypay-bank.co.jp/news/system/index.html"
+  },
+  "next_scheduled": null,
+  "counts": {
+    "incident": 6,
+    "resolved": 3
+  },
+  "change": null,
+  "official_url": "https://www.paypay-bank.co.jp/news/system/index.html",
+  "source_url": "https://www.paypay-bank.co.jp/news/system/index.html",
+  "checked_at": "2026-12-05T19:25:52+09:00"
+}
