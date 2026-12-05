@@ -1,11 +1,11 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-06T04:29:33+09:00",
+  "generated_at": "2026-12-06T04:59:33+09:00",
   "id": "openai",
   "name": "OpenAI (現在の状態)",
   "group": "ai",
-  "status": "notice_only",
-  "status_reason": "障害以外の掲載のみ",
+  "status": "no_recent_notice",
+  "status_reason": "直近24時間に掲載なし",
   "latest": {
     "kind": "other",
     "at": "2026-12-05T04:40:22+09:00",
@@ -20,5 +20,5 @@
   "change": null,
   "official_url": "https://status.openai.com/",
   "source_url": "https://status.openai.com/api/v2/summary.json",
-  "checked_at": "2026-12-06T04:28:27+09:00"
+  "checked_at": "2026-12-06T04:58:27+09:00"
 }
