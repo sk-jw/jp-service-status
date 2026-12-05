@@ -1,0 +1,16 @@
+{
+  "schema": "jp-service-status/0.1",
+  "generated_at": "2026-12-05T20:02:52+09:00",
+  "id": "jobcan",
+  "name": "ジョブカン (稼働状況)",
+  "group": "domestic",
+  "status": "no_open_issue",
+  "status_reason": "公式が「進行中の事象なし」と出している",
+  "latest": null,
+  "next_scheduled": null,
+  "counts": {},
+  "change": null,
+  "official_url": "https://all.jobcan.ne.jp/systemstatus/",
+  "source_url": "https://all.jobcan.ne.jp/wp-json/api/v1/systemstatus/html",
+  "checked_at": "2026-12-05T20:02:51+09:00"
+}
