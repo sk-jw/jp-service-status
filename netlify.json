@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-05T19:00:30+09:00",
+  "generated_at": "2026-12-05T19:11:29+09:00",
   "id": "netlify",
   "name": "Netlify (履歴)",
   "group": "dev",
@@ -18,5 +18,5 @@
   "change": null,
   "official_url": "https://www.netlifystatus.com/",
   "source_url": "https://www.netlifystatus.com/history.atom",
-  "checked_at": "2026-12-05T19:00:17+09:00"
+  "checked_at": "2026-12-05T19:11:15+09:00"
 }

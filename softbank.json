@@ -1,0 +1,22 @@
+{
+  "schema": "jp-service-status/0.1",
+  "generated_at": "2026-12-05T19:11:29+09:00",
+  "id": "softbank",
+  "name": "ソフトバンク (障害情報)",
+  "group": "domestic",
+  "status": "no_recent_notice",
+  "status_reason": "直近24時間に掲載なし",
+  "latest": {
+    "kind": "resolved",
+    "at": "2026-11-25T00:00:00+09:00",
+    "notice_url": "https://www.softbank.jp/mobile/info/personal/important/20261121-01/"
+  },
+  "next_scheduled": null,
+  "counts": {
+    "resolved": 9
+  },
+  "change": null,
+  "official_url": "https://www.softbank.jp/mobile/info/personal/important/",
+  "source_url": "https://www.softbank.jp/scsystem/api/CreateJson/?category=mobile&sub_category=important&language=ja-JP",
+  "checked_at": "2026-12-05T19:11:28+09:00"
+}
