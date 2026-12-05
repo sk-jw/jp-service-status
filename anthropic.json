@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-05T15:59:09+09:00",
+  "generated_at": "2026-12-05T16:12:02+09:00",
   "id": "anthropic",
   "name": "Anthropic (Claude)",
   "group": "ai",
@@ -18,5 +18,5 @@
   "change": null,
   "official_url": "https://status.anthropic.com/",
   "source_url": "https://status.anthropic.com/history.atom",
-  "checked_at": "2026-12-05T15:58:19+09:00"
+  "checked_at": "2026-12-05T16:11:13+09:00"
 }
