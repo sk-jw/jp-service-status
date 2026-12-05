@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-05T21:19:30+09:00",
+  "generated_at": "2026-12-05T21:29:34+09:00",
   "id": "cybozu-trouble",
   "name": "サイボウズ (クラウド製品の障害情報)",
   "group": "domestic",
@@ -13,6 +13,8 @@
   },
   "open": [],
   "open_is_complete": false,
+  "tier": "information",
+  "tier_reason": "対処の要る掲載なし",
   "next_scheduled": null,
   "counts": {
     "incident": 2,
@@ -21,5 +23,5 @@
   "change": null,
   "official_url": "https://cs.cybozu.co.jp/trouble/",
   "source_url": "https://cs.cybozu.co.jp/information/trouble/product_cloud/rss.xml",
-  "checked_at": "2026-12-05T21:19:25+09:00"
+  "checked_at": "2026-12-05T21:29:29+09:00"
 }

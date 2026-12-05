@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-05T21:19:30+09:00",
+  "generated_at": "2026-12-05T21:29:34+09:00",
   "id": "github",
   "name": "GitHub (参考)",
   "group": "reference",
@@ -13,6 +13,8 @@
   },
   "open": [],
   "open_is_complete": false,
+  "tier": "",
+  "tier_reason": "",
   "next_scheduled": null,
   "counts": {
     "incident": 22
@@ -20,5 +22,5 @@
   "change": null,
   "official_url": "https://www.githubstatus.com/",
   "source_url": "https://www.githubstatus.com/history.atom",
-  "checked_at": "2026-12-05T21:18:13+09:00"
+  "checked_at": "2026-12-05T21:28:16+09:00"
 }

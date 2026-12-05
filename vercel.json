@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-05T21:19:30+09:00",
+  "generated_at": "2026-12-05T21:29:34+09:00",
   "id": "vercel",
   "name": "Vercel (履歴)",
   "group": "dev",
@@ -13,6 +13,8 @@
   },
   "open": [],
   "open_is_complete": false,
+  "tier": "",
+  "tier_reason": "",
   "next_scheduled": null,
   "counts": {
     "incident": 6
@@ -20,5 +22,5 @@
   "change": null,
   "official_url": "https://www.vercel-status.com/",
   "source_url": "https://www.vercel-status.com/history.atom",
-  "checked_at": "2026-12-05T21:18:43+09:00"
+  "checked_at": "2026-12-05T21:28:46+09:00"
 }
