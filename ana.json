@@ -1,0 +1,22 @@
+{
+  "schema": "jp-service-status/0.1",
+  "generated_at": "2026-12-05T19:33:31+09:00",
+  "id": "ana",
+  "name": "ANA (システムメンテナンス)",
+  "group": "domestic",
+  "status": "page_unchanged",
+  "status_reason": "前回から変化なし",
+  "latest": {
+    "kind": "unknown",
+    "at": "2026-10-30",
+    "notice_url": "https://www.ana.co.jp/sys/main.html"
+  },
+  "next_scheduled": null,
+  "counts": {
+    "date_hits": 9
+  },
+  "change": null,
+  "official_url": "https://www.ana.co.jp/sys/main.html",
+  "source_url": "https://www.ana.co.jp/sys/main.html",
+  "checked_at": "2026-12-05T19:33:26+09:00"
+}
