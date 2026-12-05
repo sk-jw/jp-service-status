@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-05T20:59:33+09:00",
+  "generated_at": "2026-12-05T21:19:30+09:00",
   "id": "mongodb",
   "name": "MongoDB Atlas (履歴)",
   "group": "dev",
@@ -11,6 +11,8 @@
     "at": "2026-12-04T04:52:19+09:00",
     "notice_url": "https://status.mongodb.com/incidents/35s563pmhwvc"
   },
+  "open": [],
+  "open_is_complete": false,
   "next_scheduled": null,
   "counts": {
     "incident": 12,
@@ -19,5 +21,5 @@
   "change": null,
   "official_url": "https://status.mongodb.com/",
   "source_url": "https://status.mongodb.com/history.atom",
-  "checked_at": "2026-12-05T20:59:01+09:00"
+  "checked_at": "2026-12-05T21:18:59+09:00"
 }

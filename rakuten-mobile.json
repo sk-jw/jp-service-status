@@ -1,12 +1,14 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-05T20:59:33+09:00",
+  "generated_at": "2026-12-05T21:19:30+09:00",
   "id": "rakuten-mobile",
   "name": "楽天モバイル (障害情報)",
   "group": "domestic",
   "status": "page_unchanged",
   "status_reason": "前回から変化なし",
   "latest": null,
+  "open": [],
+  "open_is_complete": false,
   "next_scheduled": null,
   "counts": {
     "date_hits": 0
@@ -14,5 +16,5 @@
   "change": null,
   "official_url": "https://network.mobile.rakuten.co.jp/information/failure/",
   "source_url": "https://network.mobile.rakuten.co.jp/information/failure/",
-  "checked_at": "2026-12-05T20:58:09+09:00"
+  "checked_at": "2026-12-05T21:18:07+09:00"
 }

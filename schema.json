@@ -21,6 +21,8 @@
     },
     "status_reason": "その判定にした理由(日本語)",
     "latest": "直近の掲載。kind(incident/resolved/maintenance/other)・at(JST)・notice_url",
+    "open": "いま開いている事象。公式が事象ごとの URL を出している情報源だけ入る。key(事象の鍵=掲載の URL)・kind・at(JST)・notice_url。空のときは情報源ごと1件として扱っている",
+    "open_is_complete": "true なら「進行中のものだけを並べる」情報源。一覧から消えた＝終わったと読める。false なら消えても終わったとは言えない",
     "next_scheduled": "予告されている作業の最初のもの。at と url",
     "counts": "情報源から読めた件数の内訳",
     "change": "変化検知の情報源のみ。kind(incident_suspect/planned/planned_suspect/unclear)と why(根拠)",

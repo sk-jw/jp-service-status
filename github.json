@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-05T20:59:33+09:00",
+  "generated_at": "2026-12-05T21:19:30+09:00",
   "id": "github",
   "name": "GitHub (参考)",
   "group": "reference",
@@ -11,6 +11,8 @@
     "at": "2026-12-04T11:30:11+09:00",
     "notice_url": "https://www.githubstatus.com/incidents/v78mpshn6902"
   },
+  "open": [],
+  "open_is_complete": false,
   "next_scheduled": null,
   "counts": {
     "incident": 22
@@ -18,5 +20,5 @@
   "change": null,
   "official_url": "https://www.githubstatus.com/",
   "source_url": "https://www.githubstatus.com/history.atom",
-  "checked_at": "2026-12-05T20:58:16+09:00"
+  "checked_at": "2026-12-05T21:18:13+09:00"
 }

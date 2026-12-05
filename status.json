@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-05T20:59:33+09:00",
+  "generated_at": "2026-12-05T21:19:30+09:00",
   "notice": "公式ページの事実(状態・日時・URL)だけを載せています。題名と本文は各公式ページでご確認ください。",
   "coverage": {
     "expected_interval_min": 30,
@@ -19,6 +19,8 @@
         "at": "2026-12-03T10:30:00+09:00",
         "notice_url": "https://paypay.ne.jp/notice/20261203/f-home/"
       },
+      "open": [],
+      "open_is_complete": false,
       "next_scheduled": null,
       "counts": {
         "maintenance": 1
@@ -26,7 +28,7 @@
       "change": null,
       "official_url": "https://paypay.ne.jp/notice/",
       "source_url": "https://paypay.ne.jp/notice/feed/",
-      "checked_at": "2026-12-05T20:58:01+09:00"
+      "checked_at": "2026-12-05T21:17:59+09:00"
     },
     {
       "id": "docomo",
@@ -39,6 +41,8 @@
         "at": "2026-11-16T00:00:00+09:00",
         "notice_url": "https://www.docomo.ne.jp/info/network/kanto/pages/261116_07_m.html"
       },
+      "open": [],
+      "open_is_complete": false,
       "next_scheduled": null,
       "counts": {
         "incident": 15
@@ -46,7 +50,7 @@
       "change": null,
       "official_url": "https://www.docomo.ne.jp/info/network/",
       "source_url": "https://www.docomo.ne.jp/info/rss/network.rdf",
-      "checked_at": "2026-12-05T20:58:03+09:00"
+      "checked_at": "2026-12-05T21:18:00+09:00"
     },
     {
       "id": "jcom-notices",
@@ -59,6 +63,8 @@
         "at": "2026-11-13T13:29:02+09:00",
         "notice_url": "https://notices.jcom.co.jp/notice/95262.html"
       },
+      "open": [],
+      "open_is_complete": false,
       "next_scheduled": null,
       "counts": {
         "incident": 36,
@@ -68,7 +74,7 @@
       "change": null,
       "official_url": "https://notices.jcom.co.jp/",
       "source_url": "https://notices.jcom.co.jp/",
-      "checked_at": "2026-12-05T20:58:04+09:00"
+      "checked_at": "2026-12-05T21:18:02+09:00"
     },
     {
       "id": "jcom-maintenance",
@@ -81,6 +87,8 @@
         "at": "2026-12-05",
         "notice_url": "https://information.myjcom.jp/maintenance_outage/"
       },
+      "open": [],
+      "open_is_complete": false,
       "next_scheduled": null,
       "counts": {
         "date_hits": 102
@@ -88,7 +96,7 @@
       "change": null,
       "official_url": "https://information.myjcom.jp/maintenance_outage/",
       "source_url": "https://information.myjcom.jp/maintenance_outage/",
-      "checked_at": "2026-12-05T20:58:06+09:00"
+      "checked_at": "2026-12-05T21:18:03+09:00"
     },
     {
       "id": "au-myau",
@@ -101,6 +109,8 @@
         "at": "2026-12-04",
         "notice_url": "https://www.au.com/my-au/maintenance/"
       },
+      "open": [],
+      "open_is_complete": false,
       "next_scheduled": null,
       "counts": {
         "date_hits": 17
@@ -108,7 +118,7 @@
       "change": null,
       "official_url": "https://www.au.com/my-au/maintenance/",
       "source_url": "https://www.au.com/my-au/maintenance/",
-      "checked_at": "2026-12-05T20:58:08+09:00"
+      "checked_at": "2026-12-05T21:18:06+09:00"
     },
     {
       "id": "rakuten-mobile",
@@ -117,6 +127,8 @@
       "status": "page_unchanged",
       "status_reason": "前回から変化なし",
       "latest": null,
+      "open": [],
+      "open_is_complete": false,
       "next_scheduled": null,
       "counts": {
         "date_hits": 0
@@ -124,7 +136,7 @@
       "change": null,
       "official_url": "https://network.mobile.rakuten.co.jp/information/failure/",
       "source_url": "https://network.mobile.rakuten.co.jp/information/failure/",
-      "checked_at": "2026-12-05T20:58:09+09:00"
+      "checked_at": "2026-12-05T21:18:07+09:00"
     },
     {
       "id": "aws",
@@ -137,6 +149,8 @@
         "at": "2026-03-02T14:56:27+09:00",
         "notice_url": "https://health.aws.amazon.com/health/status"
       },
+      "open": [],
+      "open_is_complete": false,
       "next_scheduled": null,
       "counts": {
         "incident": 2
@@ -144,7 +158,7 @@
       "change": null,
       "official_url": "https://health.aws.amazon.com/health/status",
       "source_url": "https://status.aws.amazon.com/data.json",
-      "checked_at": "2026-12-05T20:58:11+09:00"
+      "checked_at": "2026-12-05T21:18:09+09:00"
     },
     {
       "id": "azure",
@@ -153,12 +167,14 @@
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
       "latest": null,
+      "open": [],
+      "open_is_complete": true,
       "next_scheduled": null,
       "counts": {},
       "change": null,
       "official_url": "https://azure.status.microsoft/en-us/status/",
       "source_url": "https://azure.status.microsoft/en-us/status/feed/",
-      "checked_at": "2026-12-05T20:58:13+09:00"
+      "checked_at": "2026-12-05T21:18:10+09:00"
     },
     {
       "id": "gcp",
@@ -171,6 +187,8 @@
         "at": "2026-11-05T15:17:42+09:00",
         "notice_url": "https://status.cloud.google.com/incidents/Xs2XTHzAVC9YnafnPyzj"
       },
+      "open": [],
+      "open_is_complete": false,
       "next_scheduled": null,
       "counts": {
         "resolved": 8
@@ -178,7 +196,7 @@
       "change": null,
       "official_url": "https://status.cloud.google.com/",
       "source_url": "https://status.cloud.google.com/incidents.json",
-      "checked_at": "2026-12-05T20:58:14+09:00"
+      "checked_at": "2026-12-05T21:18:12+09:00"
     },
     {
       "id": "github",
@@ -191,6 +209,8 @@
         "at": "2026-12-04T11:30:11+09:00",
         "notice_url": "https://www.githubstatus.com/incidents/v78mpshn6902"
       },
+      "open": [],
+      "open_is_complete": false,
       "next_scheduled": null,
       "counts": {
         "incident": 22
@@ -198,7 +218,7 @@
       "change": null,
       "official_url": "https://www.githubstatus.com/",
       "source_url": "https://www.githubstatus.com/history.atom",
-      "checked_at": "2026-12-05T20:58:16+09:00"
+      "checked_at": "2026-12-05T21:18:13+09:00"
     },
     {
       "id": "openai-history",
@@ -211,6 +231,8 @@
         "at": "2026-12-05T09:29:23+09:00",
         "notice_url": "https://status.openai.com/incidents/01M91KSA0G2CSC3N9HSRBXSWJC"
       },
+      "open": [],
+      "open_is_complete": false,
       "next_scheduled": null,
       "counts": {
         "incident": 68
@@ -218,7 +240,7 @@
       "change": null,
       "official_url": "https://status.openai.com/",
       "source_url": "https://status.openai.com/history.atom",
-      "checked_at": "2026-12-05T20:58:18+09:00"
+      "checked_at": "2026-12-05T21:18:15+09:00"
     },
     {
       "id": "anthropic",
@@ -231,6 +253,8 @@
         "at": "2026-12-02T14:10:19+09:00",
         "notice_url": "https://status.claude.com/incidents/fm226sc92blq"
       },
+      "open": [],
+      "open_is_complete": false,
       "next_scheduled": null,
       "counts": {
         "incident": 19
@@ -238,7 +262,7 @@
       "change": null,
       "official_url": "https://status.anthropic.com/",
       "source_url": "https://status.anthropic.com/history.atom",
-      "checked_at": "2026-12-05T20:58:19+09:00"
+      "checked_at": "2026-12-05T21:18:17+09:00"
     },
     {
       "id": "cloudflare-history",
@@ -247,6 +271,8 @@
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
       "latest": null,
+      "open": [],
+      "open_is_complete": false,
       "next_scheduled": {
         "at": "2026-12-11T16:00:00+09:00",
         "url": "https://www.cloudflarestatus.com/incidents/wi8g4do1irk5"
@@ -257,7 +283,7 @@
       "change": null,
       "official_url": "https://www.cloudflarestatus.com/",
       "source_url": "https://www.cloudflarestatus.com/history.atom",
-      "checked_at": "2026-12-05T20:58:21+09:00"
+      "checked_at": "2026-12-05T21:18:19+09:00"
     },
     {
       "id": "zoom",
@@ -267,9 +293,11 @@
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
       "latest": {
         "kind": "maintenance",
-        "at": "2026-12-05T15:00:12+09:00",
+        "at": "2026-12-05T21:00:11+09:00",
         "notice_url": "https://www.zoomstatus.com/incidents/4xq2zcr1q50y"
       },
+      "open": [],
+      "open_is_complete": false,
       "next_scheduled": {
         "at": "2026-12-09T11:00:00+09:00",
         "url": "https://www.zoomstatus.com/incidents/52m95sl6nbhv"
@@ -282,7 +310,7 @@
       "change": null,
       "official_url": "https://status.zoom.us/",
       "source_url": "https://status.zoom.us/history.atom",
-      "checked_at": "2026-12-05T20:58:23+09:00"
+      "checked_at": "2026-12-05T21:18:21+09:00"
     },
     {
       "id": "psn",
@@ -291,12 +319,14 @@
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
       "latest": null,
+      "open": [],
+      "open_is_complete": true,
       "next_scheduled": null,
       "counts": {},
       "change": null,
       "official_url": "https://status.playstation.com/ja-jp/",
       "source_url": "https://status.playstation.com/data/statuses/region/SCEJA.json",
-      "checked_at": "2026-12-05T20:58:25+09:00"
+      "checked_at": "2026-12-05T21:18:23+09:00"
     },
     {
       "id": "salesforce",
@@ -328,16 +358,25 @@
       "latest": {
         "kind": "incident",
         "at": "2026-12-05T09:29:23+09:00",
-        "notice_url": "https://status.openai.com/"
+        "notice_url": "https://status.openai.com/incidents/01M91KSA0G2CSC3N9HSRBXSWJC"
       },
+      "open": [
+        {
+          "key": "https://status.openai.com/incidents/01M91KSA0G2CSC3N9HSRBXSWJC",
+          "kind": "incident",
+          "at": "2026-12-05T09:29:23+09:00",
+          "notice_url": "https://status.openai.com/incidents/01M91KSA0G2CSC3N9HSRBXSWJC"
+        }
+      ],
+      "open_is_complete": true,
       "next_scheduled": null,
       "counts": {
-        "incident": 3
+        "incident": 2
       },
       "change": null,
       "official_url": "https://status.openai.com/",
       "source_url": "https://status.openai.com/api/v2/summary.json",
-      "checked_at": "2026-12-05T20:58:27+09:00"
+      "checked_at": "2026-12-05T21:18:24+09:00"
     },
     {
       "id": "cloudflare",
@@ -350,6 +389,8 @@
         "at": "2026-12-05T20:13:49+09:00",
         "notice_url": "https://www.cloudflarestatus.com/"
       },
+      "open": [],
+      "open_is_complete": true,
       "next_scheduled": {
         "at": "2026-12-07T16:00:00+09:00",
         "url": "https://www.cloudflarestatus.com/incidents/o7kp4ted68us"
@@ -362,7 +403,7 @@
       "change": null,
       "official_url": "https://www.cloudflarestatus.com/",
       "source_url": "https://www.cloudflarestatus.com/api/v2/summary.json",
-      "checked_at": "2026-12-05T20:58:27+09:00"
+      "checked_at": "2026-12-05T21:18:25+09:00"
     },
     {
       "id": "slack",
@@ -371,12 +412,14 @@
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
       "latest": null,
+      "open": [],
+      "open_is_complete": true,
       "next_scheduled": null,
       "counts": {},
       "change": null,
       "official_url": "https://status.slack.com/",
       "source_url": "https://slack-status.com/api/v2.0.0/current",
-      "checked_at": "2026-12-05T20:58:28+09:00"
+      "checked_at": "2026-12-05T21:18:25+09:00"
     },
     {
       "id": "dockerhub",
@@ -385,12 +428,14 @@
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
       "latest": null,
+      "open": [],
+      "open_is_complete": true,
       "next_scheduled": null,
       "counts": {},
       "change": null,
       "official_url": "https://www.dockerstatus.com/",
       "source_url": "https://www.dockerstatus.com/api/v2/summary.json",
-      "checked_at": "2026-12-05T20:58:29+09:00"
+      "checked_at": "2026-12-05T21:18:27+09:00"
     },
     {
       "id": "dockerhub-history",
@@ -403,6 +448,8 @@
         "at": "2026-11-06T04:55:46+09:00",
         "notice_url": "https://www.dockerstatus.com/incidents/01M6F6JFDP4FBPDRBACCEJRPGG"
       },
+      "open": [],
+      "open_is_complete": false,
       "next_scheduled": null,
       "counts": {
         "incident": 2,
@@ -411,7 +458,7 @@
       "change": null,
       "official_url": "https://www.dockerstatus.com/",
       "source_url": "https://www.dockerstatus.com/history.atom",
-      "checked_at": "2026-12-05T20:58:31+09:00"
+      "checked_at": "2026-12-05T21:18:28+09:00"
     },
     {
       "id": "atlassian-jira",
@@ -424,6 +471,8 @@
         "at": "2026-11-24T05:39:18+09:00",
         "notice_url": "https://jira-software.status.atlassian.com/incidents/z5jwblxp9cd7"
       },
+      "open": [],
+      "open_is_complete": false,
       "next_scheduled": null,
       "counts": {
         "incident": 19,
@@ -432,7 +481,7 @@
       "change": null,
       "official_url": "https://jira-software.status.atlassian.com/",
       "source_url": "https://jira-software.status.atlassian.com/history.atom",
-      "checked_at": "2026-12-05T20:58:33+09:00"
+      "checked_at": "2026-12-05T21:18:30+09:00"
     },
     {
       "id": "atlassian-confluence",
@@ -445,6 +494,8 @@
         "at": "2026-11-24T05:46:18+09:00",
         "notice_url": "https://confluence.status.atlassian.com/incidents/xwqv7frb29t5"
       },
+      "open": [],
+      "open_is_complete": false,
       "next_scheduled": null,
       "counts": {
         "incident": 12,
@@ -453,7 +504,7 @@
       "change": null,
       "official_url": "https://confluence.status.atlassian.com/",
       "source_url": "https://confluence.status.atlassian.com/history.atom",
-      "checked_at": "2026-12-05T20:58:34+09:00"
+      "checked_at": "2026-12-05T21:18:31+09:00"
     },
     {
       "id": "box",
@@ -466,6 +517,8 @@
         "at": "2026-11-21T04:40:32+09:00",
         "notice_url": "https://status.box.com/incidents/0ssj5ngcpqhs"
       },
+      "open": [],
+      "open_is_complete": false,
       "next_scheduled": {
         "at": "2026-12-12T18:00:00+09:00",
         "url": "https://status.box.com/incidents/kcf3q2d58y3x"
@@ -478,7 +531,7 @@
       "change": null,
       "official_url": "https://status.box.com/",
       "source_url": "https://status.box.com/history.atom",
-      "checked_at": "2026-12-05T20:58:36+09:00"
+      "checked_at": "2026-12-05T21:18:33+09:00"
     },
     {
       "id": "dropbox",
@@ -491,6 +544,8 @@
         "at": "2026-12-03T21:02:50+09:00",
         "notice_url": "https://status.dropbox.com/incidents/kt1s6jh7c03p"
       },
+      "open": [],
+      "open_is_complete": false,
       "next_scheduled": null,
       "counts": {
         "incident": 1,
@@ -499,7 +554,7 @@
       "change": null,
       "official_url": "https://status.dropbox.com/",
       "source_url": "https://status.dropbox.com/history.atom",
-      "checked_at": "2026-12-05T20:58:38+09:00"
+      "checked_at": "2026-12-05T21:18:35+09:00"
     },
     {
       "id": "twilio",
@@ -508,6 +563,8 @@
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
       "latest": null,
+      "open": [],
+      "open_is_complete": false,
       "next_scheduled": {
         "at": "2026-12-09T13:00:00+09:00",
         "url": "https://status.twilio.com/incidents/jvpgxmhx9vw6"
@@ -519,7 +576,7 @@
       "change": null,
       "official_url": "https://status.twilio.com/",
       "source_url": "https://status.twilio.com/history.atom",
-      "checked_at": "2026-12-05T20:58:40+09:00"
+      "checked_at": "2026-12-05T21:18:37+09:00"
     },
     {
       "id": "figma",
@@ -532,6 +589,8 @@
         "at": "2026-11-02T05:44:50+09:00",
         "notice_url": "https://status.figma.com/incidents/t39th0dxrw4h"
       },
+      "open": [],
+      "open_is_complete": false,
       "next_scheduled": null,
       "counts": {
         "incident": 24
@@ -539,7 +598,7 @@
       "change": null,
       "official_url": "https://status.figma.com/",
       "source_url": "https://status.figma.com/history.atom",
-      "checked_at": "2026-12-05T20:58:42+09:00"
+      "checked_at": "2026-12-05T21:18:39+09:00"
     },
     {
       "id": "npm",
@@ -552,6 +611,8 @@
         "at": "2026-11-08T00:05:04+09:00",
         "notice_url": "https://status.npmjs.org/incidents/cc0t2r4403sy"
       },
+      "open": [],
+      "open_is_complete": false,
       "next_scheduled": null,
       "counts": {
         "incident": 15,
@@ -560,7 +621,7 @@
       "change": null,
       "official_url": "https://status.npmjs.org/",
       "source_url": "https://status.npmjs.org/history.atom",
-      "checked_at": "2026-12-05T20:58:43+09:00"
+      "checked_at": "2026-12-05T21:18:41+09:00"
     },
     {
       "id": "vercel",
@@ -573,6 +634,8 @@
         "at": "2026-12-02T04:00:00+09:00",
         "notice_url": "https://www.vercel-status.com/incidents/qmwv4z7cdkq8"
       },
+      "open": [],
+      "open_is_complete": false,
       "next_scheduled": null,
       "counts": {
         "incident": 6
@@ -580,7 +643,7 @@
       "change": null,
       "official_url": "https://www.vercel-status.com/",
       "source_url": "https://www.vercel-status.com/history.atom",
-      "checked_at": "2026-12-05T20:58:45+09:00"
+      "checked_at": "2026-12-05T21:18:43+09:00"
     },
     {
       "id": "ntt-east",
@@ -593,6 +656,8 @@
         "at": "2026-12-02",
         "notice_url": "https://www.ntt-east.co.jp/info/"
       },
+      "open": [],
+      "open_is_complete": false,
       "next_scheduled": null,
       "counts": {
         "date_hits": 33
@@ -600,7 +665,7 @@
       "change": null,
       "official_url": "https://www.ntt-east.co.jp/info/",
       "source_url": "https://www.ntt-east.co.jp/info/",
-      "checked_at": "2026-12-05T20:58:47+09:00"
+      "checked_at": "2026-12-05T21:18:44+09:00"
     },
     {
       "id": "supabase",
@@ -611,8 +676,10 @@
       "latest": {
         "kind": "maintenance",
         "at": "2026-12-05T10:12:04+09:00",
-        "notice_url": "https://status.supabase.com/"
+        "notice_url": "https://status.supabase.com/scheduled-maintenances/01M91W478BV218GSZ605K3S1KW"
       },
+      "open": [],
+      "open_is_complete": true,
       "next_scheduled": null,
       "counts": {
         "maintenance": 2
@@ -620,7 +687,7 @@
       "change": null,
       "official_url": "https://status.supabase.com/",
       "source_url": "https://status.supabase.com/api/v2/summary.json",
-      "checked_at": "2026-12-05T20:58:49+09:00"
+      "checked_at": "2026-12-05T21:18:46+09:00"
     },
     {
       "id": "supabase-history",
@@ -633,6 +700,8 @@
         "at": "2026-12-05T10:12:04+09:00",
         "notice_url": "https://status.supabase.com/incidents/01M91W478BV218GSZ605K3S1KW"
       },
+      "open": [],
+      "open_is_complete": false,
       "next_scheduled": null,
       "counts": {
         "incident": 23,
@@ -641,7 +710,7 @@
       "change": null,
       "official_url": "https://status.supabase.com/",
       "source_url": "https://status.supabase.com/history.atom",
-      "checked_at": "2026-12-05T20:58:50+09:00"
+      "checked_at": "2026-12-05T21:18:48+09:00"
     },
     {
       "id": "huggingface",
@@ -654,6 +723,8 @@
         "at": "2026-11-13T17:46:00+09:00",
         "notice_url": "https://status.huggingface.co/incident/1124142"
       },
+      "open": [],
+      "open_is_complete": false,
       "next_scheduled": null,
       "counts": {
         "incident": 6,
@@ -662,7 +733,7 @@
       "change": null,
       "official_url": "https://status.huggingface.co/",
       "source_url": "https://status.huggingface.co/feed",
-      "checked_at": "2026-12-05T20:58:52+09:00"
+      "checked_at": "2026-12-05T21:18:49+09:00"
     },
     {
       "id": "elevenlabs",
@@ -671,12 +742,14 @@
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
       "latest": null,
+      "open": [],
+      "open_is_complete": true,
       "next_scheduled": null,
       "counts": {},
       "change": null,
       "official_url": "https://status.elevenlabs.io/",
       "source_url": "https://status.elevenlabs.io/api/v2/summary.json",
-      "checked_at": "2026-12-05T20:58:54+09:00"
+      "checked_at": "2026-12-05T21:18:51+09:00"
     },
     {
       "id": "bitbucket",
@@ -689,6 +762,8 @@
         "at": "2026-11-29T13:30:07+09:00",
         "notice_url": "https://bitbucket.status.atlassian.com/incidents/4ctw4vp2lpd3"
       },
+      "open": [],
+      "open_is_complete": false,
       "next_scheduled": null,
       "counts": {
         "incident": 10,
@@ -697,7 +772,7 @@
       "change": null,
       "official_url": "https://bitbucket.status.atlassian.com/",
       "source_url": "https://bitbucket.status.atlassian.com/history.atom",
-      "checked_at": "2026-12-05T20:58:56+09:00"
+      "checked_at": "2026-12-05T21:18:53+09:00"
     },
     {
       "id": "sentry",
@@ -710,6 +785,8 @@
         "at": "2026-12-04T18:59:10+09:00",
         "notice_url": "https://status.sentry.io/incidents/9h4pyysfk8k4"
       },
+      "open": [],
+      "open_is_complete": false,
       "next_scheduled": null,
       "counts": {
         "incident": 2,
@@ -718,7 +795,7 @@
       "change": null,
       "official_url": "https://status.sentry.io/",
       "source_url": "https://status.sentry.io/history.atom",
-      "checked_at": "2026-12-05T20:58:58+09:00"
+      "checked_at": "2026-12-05T21:18:55+09:00"
     },
     {
       "id": "netlify",
@@ -731,6 +808,8 @@
         "at": "2026-11-24T07:30:41+09:00",
         "notice_url": "https://www.netlifystatus.com/incidents/gp2vrj0fls9x"
       },
+      "open": [],
+      "open_is_complete": false,
       "next_scheduled": null,
       "counts": {
         "incident": 3
@@ -738,7 +817,7 @@
       "change": null,
       "official_url": "https://www.netlifystatus.com/",
       "source_url": "https://www.netlifystatus.com/history.atom",
-      "checked_at": "2026-12-05T20:58:59+09:00"
+      "checked_at": "2026-12-05T21:18:57+09:00"
     },
     {
       "id": "mongodb",
@@ -751,6 +830,8 @@
         "at": "2026-12-04T04:52:19+09:00",
         "notice_url": "https://status.mongodb.com/incidents/35s563pmhwvc"
       },
+      "open": [],
+      "open_is_complete": false,
       "next_scheduled": null,
       "counts": {
         "incident": 12,
@@ -759,7 +840,7 @@
       "change": null,
       "official_url": "https://status.mongodb.com/",
       "source_url": "https://status.mongodb.com/history.atom",
-      "checked_at": "2026-12-05T20:59:01+09:00"
+      "checked_at": "2026-12-05T21:18:59+09:00"
     },
     {
       "id": "hubspot",
@@ -772,6 +853,8 @@
         "at": "2026-11-24T21:37:44+09:00",
         "notice_url": "https://status.hubspot.com/incidents/xb1v7891574z"
       },
+      "open": [],
+      "open_is_complete": false,
       "next_scheduled": null,
       "counts": {
         "incident": 8
@@ -779,7 +862,7 @@
       "change": null,
       "official_url": "https://status.hubspot.com/",
       "source_url": "https://status.hubspot.com/history.atom",
-      "checked_at": "2026-12-05T20:59:03+09:00"
+      "checked_at": "2026-12-05T21:19:00+09:00"
     },
     {
       "id": "asana",
@@ -792,6 +875,8 @@
         "at": "2026-11-14T13:35:50+09:00",
         "notice_url": "https://status.asana.com/incidents/zpft1xbpwrg8"
       },
+      "open": [],
+      "open_is_complete": false,
       "next_scheduled": null,
       "counts": {
         "incident": 9,
@@ -800,7 +885,7 @@
       "change": null,
       "official_url": "https://status.asana.com/",
       "source_url": "https://status.asana.com/history.atom",
-      "checked_at": "2026-12-05T20:59:05+09:00"
+      "checked_at": "2026-12-05T21:19:02+09:00"
     },
     {
       "id": "monday",
@@ -813,6 +898,8 @@
         "at": "2026-11-26T22:33:29+09:00",
         "notice_url": "https://status.monday.com/incidents/rlc9g82qctny"
       },
+      "open": [],
+      "open_is_complete": false,
       "next_scheduled": null,
       "counts": {
         "incident": 13,
@@ -821,7 +908,7 @@
       "change": null,
       "official_url": "https://status.monday.com/",
       "source_url": "https://status.monday.com/history.atom",
-      "checked_at": "2026-12-05T20:59:06+09:00"
+      "checked_at": "2026-12-05T21:19:04+09:00"
     },
     {
       "id": "etax",
@@ -834,6 +921,8 @@
         "at": "2026-12-04",
         "notice_url": "https://www.e-tax.nta.go.jp/topics/index.htm"
       },
+      "open": [],
+      "open_is_complete": false,
       "next_scheduled": null,
       "counts": {
         "date_hits": 118
@@ -841,7 +930,7 @@
       "change": null,
       "official_url": "https://www.e-tax.nta.go.jp/topics/index.htm",
       "source_url": "https://www.e-tax.nta.go.jp/topics/index.htm",
-      "checked_at": "2026-12-05T20:59:08+09:00"
+      "checked_at": "2026-12-05T21:19:06+09:00"
     },
     {
       "id": "sbisec",
@@ -854,6 +943,8 @@
         "at": "2026-12-04",
         "notice_url": "https://www.sbisec.co.jp/ETGate/WPLETmgR001Control?OutSide=on&getFlg=on&burl=search_home&cat1=home&cat2=none&dir=info&file=home_info_maintenance.html"
       },
+      "open": [],
+      "open_is_complete": false,
       "next_scheduled": null,
       "counts": {
         "date_hits": 1
@@ -861,7 +952,7 @@
       "change": null,
       "official_url": "https://www.sbisec.co.jp/ETGate/WPLETmgR001Control?OutSide=on&getFlg=on&burl=search_home&cat1=home&cat2=none&dir=info&file=home_info_maintenance.html",
       "source_url": "https://www.sbisec.co.jp/ETGate/WPLETmgR001Control?OutSide=on&getFlg=on&burl=search_home&cat1=home&cat2=none&dir=info&file=home_info_maintenance.html",
-      "checked_at": "2026-12-05T20:59:10+09:00"
+      "checked_at": "2026-12-05T21:19:07+09:00"
     },
     {
       "id": "softbank",
@@ -874,6 +965,8 @@
         "at": "2026-11-25T00:00:00+09:00",
         "notice_url": "https://www.softbank.jp/mobile/info/personal/important/20261121-01/"
       },
+      "open": [],
+      "open_is_complete": false,
       "next_scheduled": null,
       "counts": {
         "resolved": 9
@@ -881,7 +974,7 @@
       "change": null,
       "official_url": "https://www.softbank.jp/mobile/info/personal/important/",
       "source_url": "https://www.softbank.jp/scsystem/api/CreateJson/?category=mobile&sub_category=important&language=ja-JP",
-      "checked_at": "2026-12-05T20:59:11+09:00"
+      "checked_at": "2026-12-05T21:19:09+09:00"
     },
     {
       "id": "dbarai",
@@ -894,6 +987,8 @@
         "at": "2026-12-04T10:00:04+09:00",
         "notice_url": "https://service.smt.docomo.ne.jp/keitai_payment/info/info_20261204.html"
       },
+      "open": [],
+      "open_is_complete": false,
       "next_scheduled": null,
       "counts": {
         "maintenance": 4
@@ -901,7 +996,7 @@
       "change": null,
       "official_url": "https://service.smt.docomo.ne.jp/keitai_payment/info/",
       "source_url": "https://service.smt.docomo.ne.jp/keitai_payment/info/",
-      "checked_at": "2026-12-05T20:59:13+09:00"
+      "checked_at": "2026-12-05T21:19:11+09:00"
     },
     {
       "id": "paypaybank",
@@ -914,6 +1009,8 @@
         "at": "2026-11-27T00:00:00+09:00",
         "notice_url": "https://www.paypay-bank.co.jp/news/system/index.html"
       },
+      "open": [],
+      "open_is_complete": false,
       "next_scheduled": null,
       "counts": {
         "incident": 9
@@ -921,7 +1018,7 @@
       "change": null,
       "official_url": "https://www.paypay-bank.co.jp/news/system/index.html",
       "source_url": "https://www.paypay-bank.co.jp/news/system/index.html",
-      "checked_at": "2026-12-05T20:59:15+09:00"
+      "checked_at": "2026-12-05T21:19:12+09:00"
     },
     {
       "id": "jibunbank",
@@ -934,6 +1031,8 @@
         "at": "2026-12-05",
         "notice_url": "https://www.jibunbank.co.jp/maintenance/"
       },
+      "open": [],
+      "open_is_complete": false,
       "next_scheduled": null,
       "counts": {
         "date_hits": 4
@@ -941,7 +1040,7 @@
       "change": null,
       "official_url": "https://www.jibunbank.co.jp/maintenance/",
       "source_url": "https://www.jibunbank.co.jp/maintenance/",
-      "checked_at": "2026-12-05T20:59:16+09:00"
+      "checked_at": "2026-12-05T21:19:14+09:00"
     },
     {
       "id": "monex",
@@ -954,6 +1053,8 @@
         "at": "2026-12-03",
         "notice_url": "https://mst.monex.co.jp/mst/servlet/ITS/ucu/MaintenanceAnnounceGST"
       },
+      "open": [],
+      "open_is_complete": false,
       "next_scheduled": null,
       "counts": {
         "date_hits": 2
@@ -961,7 +1062,7 @@
       "change": null,
       "official_url": "https://mst.monex.co.jp/mst/servlet/ITS/ucu/MaintenanceAnnounceGST",
       "source_url": "https://mst.monex.co.jp/mst/servlet/ITS/ucu/MaintenanceAnnounceGST",
-      "checked_at": "2026-12-05T20:59:18+09:00"
+      "checked_at": "2026-12-05T21:19:15+09:00"
     },
     {
       "id": "ana",
@@ -974,6 +1075,8 @@
         "at": "2026-10-30",
         "notice_url": "https://www.ana.co.jp/sys/main.html"
       },
+      "open": [],
+      "open_is_complete": false,
       "next_scheduled": null,
       "counts": {
         "date_hits": 9
@@ -981,7 +1084,7 @@
       "change": null,
       "official_url": "https://www.ana.co.jp/sys/main.html",
       "source_url": "https://www.ana.co.jp/sys/main.html",
-      "checked_at": "2026-12-05T20:59:19+09:00"
+      "checked_at": "2026-12-05T21:19:17+09:00"
     },
     {
       "id": "jal",
@@ -994,6 +1097,8 @@
         "at": "2026-12-02",
         "notice_url": "https://www.jal.co.jp/jp/ja/site/maintenance/"
       },
+      "open": [],
+      "open_is_complete": false,
       "next_scheduled": null,
       "counts": {
         "date_hits": 4
@@ -1001,50 +1106,54 @@
       "change": null,
       "official_url": "https://www.jal.co.jp/jp/ja/site/maintenance/",
       "source_url": "https://www.jal.co.jp/jp/ja/site/maintenance/",
-      "checked_at": "2026-12-05T20:59:21+09:00"
+      "checked_at": "2026-12-05T21:19:19+09:00"
     },
     {
       "id": "jreast-kanto",
       "name": "JR東日本 (関東エリアの運行情報)",
       "group": "domestic",
-      "status": "page_changed",
-      "status_reason": "変化あり:計画か障害かは判定できず(要確認)",
+      "status": "page_unchanged",
+      "status_reason": "前回から変化なし",
       "latest": {
         "kind": "unknown",
         "at": "2026-12-05",
         "notice_url": "https://traininfo.jreast.co.jp/train_info/kanto.aspx"
       },
+      "open": [],
+      "open_is_complete": false,
       "next_scheduled": null,
       "counts": {
         "date_hits": 1
       },
-      "change": {
-        "kind": "unclear",
-        "added_lines": 0,
-        "added_chars": 0,
-        "removed_lines": 0,
-        "changes_90min": 5,
-        "why": "手がかりなし / 並べ替えか削除のみ"
-      },
+      "change": null,
       "official_url": "https://traininfo.jreast.co.jp/train_info/kanto.aspx",
       "source_url": "https://traininfo.jreast.co.jp/train_info/kanto.aspx",
-      "checked_at": "2026-12-05T20:59:23+09:00"
+      "checked_at": "2026-12-05T21:19:20+09:00"
     },
     {
       "id": "netbk",
       "name": "ドコモSMTBネット銀行 (メンテナンス情報)",
       "group": "domestic",
-      "status": "page_unchanged",
-      "status_reason": "前回から変化なし",
+      "status": "page_changed",
+      "status_reason": "変化あり:計画か障害かは判定できず(要確認)",
       "latest": null,
+      "open": [],
+      "open_is_complete": false,
       "next_scheduled": null,
       "counts": {
         "date_hits": 0
       },
-      "change": null,
+      "change": {
+        "kind": "unclear",
+        "added_lines": 0,
+        "added_chars": 0,
+        "removed_lines": 3,
+        "changes_90min": 1,
+        "why": "手がかりなし"
+      },
       "official_url": "https://www.netbk.co.jp/contents/company/info/maintenance/",
       "source_url": "https://www.netbk.co.jp/contents/company/info/maintenance/",
-      "checked_at": "2026-12-05T20:59:25+09:00"
+      "checked_at": "2026-12-05T21:19:22+09:00"
     },
     {
       "id": "jobcan",
@@ -1053,12 +1162,14 @@
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
       "latest": null,
+      "open": [],
+      "open_is_complete": true,
       "next_scheduled": null,
       "counts": {},
       "change": null,
       "official_url": "https://all.jobcan.ne.jp/systemstatus/",
       "source_url": "https://all.jobcan.ne.jp/wp-json/api/v1/systemstatus/html",
-      "checked_at": "2026-12-05T20:59:26+09:00"
+      "checked_at": "2026-12-05T21:19:23+09:00"
     },
     {
       "id": "cybozu-trouble",
@@ -1071,6 +1182,8 @@
         "at": "2026-11-22T21:57:38+09:00",
         "notice_url": "https://cs.cybozu.co.jp/2026/013797.html"
       },
+      "open": [],
+      "open_is_complete": false,
       "next_scheduled": null,
       "counts": {
         "incident": 2,
@@ -1079,7 +1192,7 @@
       "change": null,
       "official_url": "https://cs.cybozu.co.jp/trouble/",
       "source_url": "https://cs.cybozu.co.jp/information/trouble/product_cloud/rss.xml",
-      "checked_at": "2026-12-05T20:59:28+09:00"
+      "checked_at": "2026-12-05T21:19:25+09:00"
     },
     {
       "id": "cybozu-info",
@@ -1092,6 +1205,8 @@
         "at": "2026-11-27T10:03:03+09:00",
         "notice_url": "https://cs.cybozu.co.jp/2026/013794.html"
       },
+      "open": [],
+      "open_is_complete": false,
       "next_scheduled": null,
       "counts": {
         "incident": 2,
@@ -1101,7 +1216,7 @@
       "change": null,
       "official_url": "https://cs.cybozu.co.jp/maintenance/",
       "source_url": "https://cs.cybozu.co.jp/information/rss.xml",
-      "checked_at": "2026-12-05T20:59:29+09:00"
+      "checked_at": "2026-12-05T21:19:27+09:00"
     },
     {
       "id": "freee",
@@ -1110,6 +1225,8 @@
       "status": "page_unchanged",
       "status_reason": "前回から変化なし",
       "latest": null,
+      "open": [],
+      "open_is_complete": false,
       "next_scheduled": null,
       "counts": {
         "date_hits": 0
@@ -1117,7 +1234,7 @@
       "change": null,
       "official_url": "https://status.freee.co.jp/",
       "source_url": "https://status.freee.co.jp/history",
-      "checked_at": "2026-12-05T20:59:31+09:00"
+      "checked_at": "2026-12-05T21:19:28+09:00"
     }
   ]
 }

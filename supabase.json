@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-05T20:59:33+09:00",
+  "generated_at": "2026-12-05T21:19:30+09:00",
   "id": "supabase",
   "name": "Supabase (現在の状態)",
   "group": "dev",
@@ -9,8 +9,10 @@
   "latest": {
     "kind": "maintenance",
     "at": "2026-12-05T10:12:04+09:00",
-    "notice_url": "https://status.supabase.com/"
+    "notice_url": "https://status.supabase.com/scheduled-maintenances/01M91W478BV218GSZ605K3S1KW"
   },
+  "open": [],
+  "open_is_complete": true,
   "next_scheduled": null,
   "counts": {
     "maintenance": 2
@@ -18,5 +20,5 @@
   "change": null,
   "official_url": "https://status.supabase.com/",
   "source_url": "https://status.supabase.com/api/v2/summary.json",
-  "checked_at": "2026-12-05T20:58:49+09:00"
+  "checked_at": "2026-12-05T21:18:46+09:00"
 }

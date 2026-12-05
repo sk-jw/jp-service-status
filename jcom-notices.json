@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-05T20:59:33+09:00",
+  "generated_at": "2026-12-05T21:19:30+09:00",
   "id": "jcom-notices",
   "name": "J:COM (お知らせ)",
   "group": "domestic",
@@ -11,6 +11,8 @@
     "at": "2026-11-13T13:29:02+09:00",
     "notice_url": "https://notices.jcom.co.jp/notice/95262.html"
   },
+  "open": [],
+  "open_is_complete": false,
   "next_scheduled": null,
   "counts": {
     "incident": 36,
@@ -20,5 +22,5 @@
   "change": null,
   "official_url": "https://notices.jcom.co.jp/",
   "source_url": "https://notices.jcom.co.jp/",
-  "checked_at": "2026-12-05T20:58:04+09:00"
+  "checked_at": "2026-12-05T21:18:02+09:00"
 }

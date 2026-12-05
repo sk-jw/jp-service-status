@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-05T20:59:33+09:00",
+  "generated_at": "2026-12-05T21:19:30+09:00",
   "id": "aws",
   "name": "AWS (Service Status)",
   "group": "cloud",
@@ -11,6 +11,8 @@
     "at": "2026-03-02T14:56:27+09:00",
     "notice_url": "https://health.aws.amazon.com/health/status"
   },
+  "open": [],
+  "open_is_complete": false,
   "next_scheduled": null,
   "counts": {
     "incident": 2
@@ -18,5 +20,5 @@
   "change": null,
   "official_url": "https://health.aws.amazon.com/health/status",
   "source_url": "https://status.aws.amazon.com/data.json",
-  "checked_at": "2026-12-05T20:58:11+09:00"
+  "checked_at": "2026-12-05T21:18:09+09:00"
 }
