@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-05T19:33:31+09:00",
+  "generated_at": "2026-12-05T19:37:57+09:00",
   "id": "cloudflare",
   "name": "Cloudflare (現在の状態)",
   "group": "infra",
@@ -23,5 +23,5 @@
   "change": null,
   "official_url": "https://www.cloudflarestatus.com/",
   "source_url": "https://www.cloudflarestatus.com/api/v2/summary.json",
-  "checked_at": "2026-12-05T19:32:34+09:00"
+  "checked_at": "2026-12-05T19:36:57+09:00"
 }

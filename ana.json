@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-05T19:33:31+09:00",
+  "generated_at": "2026-12-05T19:37:57+09:00",
   "id": "ana",
   "name": "ANA (システムメンテナンス)",
   "group": "domestic",
@@ -18,5 +18,5 @@
   "change": null,
   "official_url": "https://www.ana.co.jp/sys/main.html",
   "source_url": "https://www.ana.co.jp/sys/main.html",
-  "checked_at": "2026-12-05T19:33:26+09:00"
+  "checked_at": "2026-12-05T19:37:50+09:00"
 }

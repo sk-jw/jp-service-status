@@ -1,0 +1,18 @@
+{
+  "schema": "jp-service-status/0.1",
+  "generated_at": "2026-12-05T19:37:57+09:00",
+  "id": "netbk",
+  "name": "ドコモSMTBネット銀行 (メンテナンス情報)",
+  "group": "domestic",
+  "status": "page_unchanged",
+  "status_reason": "前回から変化なし",
+  "latest": null,
+  "next_scheduled": null,
+  "counts": {
+    "date_hits": 0
+  },
+  "change": null,
+  "official_url": "https://www.netbk.co.jp/contents/company/info/maintenance/",
+  "source_url": "https://www.netbk.co.jp/contents/company/info/maintenance/",
+  "checked_at": "2026-12-05T19:37:55+09:00"
+}

@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-05T19:33:31+09:00",
+  "generated_at": "2026-12-05T19:37:57+09:00",
   "id": "vercel",
   "name": "Vercel (履歴)",
   "group": "dev",
@@ -18,5 +18,5 @@
   "change": null,
   "official_url": "https://www.vercel-status.com/",
   "source_url": "https://www.vercel-status.com/history.atom",
-  "checked_at": "2026-12-05T19:32:52+09:00"
+  "checked_at": "2026-12-05T19:37:16+09:00"
 }
