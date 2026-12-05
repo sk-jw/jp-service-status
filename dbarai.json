@@ -1,0 +1,22 @@
+{
+  "schema": "jp-service-status/0.1",
+  "generated_at": "2026-12-05T19:17:47+09:00",
+  "id": "dbarai",
+  "name": "d払い (お知らせ)",
+  "group": "domestic",
+  "status": "no_recent_notice",
+  "status_reason": "直近24時間に掲載なし",
+  "latest": {
+    "kind": "maintenance",
+    "at": "2026-12-04T10:00:04+09:00",
+    "notice_url": "https://service.smt.docomo.ne.jp/keitai_payment/info/info_20261204.html"
+  },
+  "next_scheduled": null,
+  "counts": {
+    "maintenance": 4
+  },
+  "change": null,
+  "official_url": "https://service.smt.docomo.ne.jp/keitai_payment/info/",
+  "source_url": "https://service.smt.docomo.ne.jp/keitai_payment/info/",
+  "checked_at": "2026-12-05T19:17:46+09:00"
+}
