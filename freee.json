@@ -1,0 +1,18 @@
+{
+  "schema": "jp-service-status/0.1",
+  "generated_at": "2026-12-05T20:12:02+09:00",
+  "id": "freee",
+  "name": "freee (履歴)",
+  "group": "domestic",
+  "status": "page_unchanged",
+  "status_reason": "前回から変化なし",
+  "latest": null,
+  "next_scheduled": null,
+  "counts": {
+    "date_hits": 0
+  },
+  "change": null,
+  "official_url": "https://status.freee.co.jp/",
+  "source_url": "https://status.freee.co.jp/history",
+  "checked_at": "2026-12-05T20:12:00+09:00"
+}
