@@ -1,0 +1,22 @@
+{
+  "schema": "jp-service-status/0.1",
+  "generated_at": "2026-12-05T15:29:08+09:00",
+  "id": "anthropic",
+  "name": "Anthropic (Claude)",
+  "group": "ai",
+  "status": "history_only",
+  "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
+  "latest": {
+    "kind": "other",
+    "at": "2026-12-02T14:10:19+09:00",
+    "notice_url": "https://status.claude.com/incidents/fm226sc92blq"
+  },
+  "next_scheduled": null,
+  "counts": {
+    "incident": 19
+  },
+  "change": null,
+  "official_url": "https://status.anthropic.com/",
+  "source_url": "https://status.anthropic.com/history.atom",
+  "checked_at": "2026-12-05T15:28:19+09:00"
+}

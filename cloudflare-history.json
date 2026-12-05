@@ -1,0 +1,21 @@
+{
+  "schema": "jp-service-status/0.1",
+  "generated_at": "2026-12-05T15:29:08+09:00",
+  "id": "cloudflare-history",
+  "name": "Cloudflare (履歴)",
+  "group": "infra",
+  "status": "history_only",
+  "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
+  "latest": null,
+  "next_scheduled": {
+    "at": "2026-12-11T16:00:00+09:00",
+    "url": "https://www.cloudflarestatus.com/incidents/wi8g4do1irk5"
+  },
+  "counts": {
+    "scheduled": 25
+  },
+  "change": null,
+  "official_url": "https://www.cloudflarestatus.com/",
+  "source_url": "https://www.cloudflarestatus.com/history.atom",
+  "checked_at": "2026-12-05T15:28:21+09:00"
+}

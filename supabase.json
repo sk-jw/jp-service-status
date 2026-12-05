@@ -1,0 +1,22 @@
+{
+  "schema": "jp-service-status/0.1",
+  "generated_at": "2026-12-05T15:29:08+09:00",
+  "id": "supabase",
+  "name": "Supabase (現在の状態)",
+  "group": "dev",
+  "status": "maintenance",
+  "status_reason": "メンテナンスの掲載あり",
+  "latest": {
+    "kind": "maintenance",
+    "at": "2026-12-05T10:12:04+09:00",
+    "notice_url": "https://status.supabase.com/"
+  },
+  "next_scheduled": null,
+  "counts": {
+    "maintenance": 2
+  },
+  "change": null,
+  "official_url": "https://status.supabase.com/",
+  "source_url": "https://status.supabase.com/api/v2/summary.json",
+  "checked_at": "2026-12-05T15:28:49+09:00"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "jp-service-status/0.1",
+  "generated_at": "2026-12-05T15:29:08+09:00",
+  "id": "ntt-east",
+  "name": "NTT東日本 (お知らせ)",
+  "group": "domestic",
+  "status": "page_unchanged",
+  "status_reason": "前回から変化なし",
+  "latest": {
+    "kind": "unknown",
+    "at": "2026-12-02",
+    "notice_url": "https://www.ntt-east.co.jp/info/"
+  },
+  "next_scheduled": null,
+  "counts": {
+    "date_hits": 33
+  },
+  "change": null,
+  "official_url": "https://www.ntt-east.co.jp/info/",
+  "source_url": "https://www.ntt-east.co.jp/info/",
+  "checked_at": "2026-12-05T15:28:47+09:00"
+}

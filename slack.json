@@ -1,0 +1,16 @@
+{
+  "schema": "jp-service-status/0.1",
+  "generated_at": "2026-12-05T15:29:08+09:00",
+  "id": "slack",
+  "name": "Slack (現在の状態)",
+  "group": "saas",
+  "status": "no_open_issue",
+  "status_reason": "公式が「進行中の事象なし」と出している",
+  "latest": null,
+  "next_scheduled": null,
+  "counts": {},
+  "change": null,
+  "official_url": "https://status.slack.com/",
+  "source_url": "https://slack-status.com/api/v2.0.0/current",
+  "checked_at": "2026-12-05T15:28:28+09:00"
+}

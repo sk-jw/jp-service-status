@@ -1,0 +1,36 @@
+{
+  "schema": "jp-service-status/0.1",
+  "説明": "公式に掲載された障害・メンテナンスの事実だけを集めた JSON。題名と本文は入れず、公式ページのURLを添えています。",
+  "更新": "30分おき。generated_at が最後に作った時刻(JST)",
+  "項目": {
+    "id": "情報源の識別子",
+    "name": "サービス名(日本語)",
+    "group": "分類。domestic / cloud / ai / infra / saas / dev / game / reference",
+    "status": {
+      "incident": "障害の掲載が復旧の掲載より新しい",
+      "recovered": "復旧の掲載が最新",
+      "maintenance": "メンテナンスの掲載あり",
+      "notice_only": "障害以外の掲載のみ",
+      "no_recent_notice": "判定の幅(既定24時間)に掲載なし",
+      "no_open_issue": "公式が「進行中の事象なし」と出している",
+      "page_changed": "公式ページの本文が前回から変わった(change を見る)",
+      "page_unchanged": "公式ページに変化なし",
+      "page_baseline": "比較の基準をつくった回",
+      "history_only": "過去の事象を取り込むための情報源。いまの状態は判定しない",
+      "unknown": "取得できなかった、または読み取れなかった"
+    },
+    "status_reason": "その判定にした理由(日本語)",
+    "latest": "直近の掲載。kind(incident/resolved/maintenance/other)・at(JST)・notice_url",
+    "next_scheduled": "予告されている作業の最初のもの。at と url",
+    "counts": "情報源から読めた件数の内訳",
+    "change": "変化検知の情報源のみ。kind(incident_suspect/planned/planned_suspect/unclear)と why(根拠)",
+    "official_url": "公式の掲載ページ",
+    "source_url": "こちらが読んでいる口(フィード・JSON・HTML)",
+    "checked_at": "最後に見に行った時刻(JST)"
+  },
+  "断り": [
+    "「正常」という状態は置いていません。掲載が無いことと、サービスが動いていることは別です。",
+    "robots.txt が自動の取得を断っている先は対象にしていません。",
+    "判定は掲載の文面から機械的に行ったもので、確定は公式ページでご確認ください。"
+  ]
+}

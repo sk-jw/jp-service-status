@@ -1,0 +1,22 @@
+{
+  "schema": "jp-service-status/0.1",
+  "generated_at": "2026-12-05T15:29:08+09:00",
+  "id": "github",
+  "name": "GitHub (参考)",
+  "group": "reference",
+  "status": "history_only",
+  "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
+  "latest": {
+    "kind": "incident",
+    "at": "2026-12-04T11:30:11+09:00",
+    "notice_url": "https://www.githubstatus.com/incidents/v78mpshn6902"
+  },
+  "next_scheduled": null,
+  "counts": {
+    "incident": 22
+  },
+  "change": null,
+  "official_url": "https://www.githubstatus.com/",
+  "source_url": "https://www.githubstatus.com/history.atom",
+  "checked_at": "2026-12-05T15:28:16+09:00"
+}

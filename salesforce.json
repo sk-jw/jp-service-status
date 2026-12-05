@@ -1,0 +1,23 @@
+{
+  "schema": "jp-service-status/0.1",
+  "generated_at": "2026-12-05T15:29:08+09:00",
+  "id": "salesforce",
+  "name": "Salesforce",
+  "group": "saas",
+  "status": "recovered",
+  "status_reason": "復旧の掲載が最新",
+  "latest": {
+    "kind": "resolved",
+    "at": "2026-12-05T04:08:49+09:00",
+    "notice_url": "https://status.salesforce.com/incidents/98469593"
+  },
+  "next_scheduled": null,
+  "counts": {
+    "incident": 1,
+    "resolved": 67
+  },
+  "change": null,
+  "official_url": "https://status.salesforce.com/",
+  "source_url": "https://api.status.salesforce.com/v1/incidents",
+  "checked_at": "2026-12-05T13:28:27+09:00"
+}

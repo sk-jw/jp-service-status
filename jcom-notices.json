@@ -1,0 +1,24 @@
+{
+  "schema": "jp-service-status/0.1",
+  "generated_at": "2026-12-05T15:29:08+09:00",
+  "id": "jcom-notices",
+  "name": "J:COM (お知らせ)",
+  "group": "domestic",
+  "status": "no_recent_notice",
+  "status_reason": "直近24時間に掲載なし",
+  "latest": {
+    "kind": "resolved",
+    "at": "2026-11-13T13:29:02+09:00",
+    "notice_url": "https://notices.jcom.co.jp/notice/95262.html"
+  },
+  "next_scheduled": null,
+  "counts": {
+    "incident": 33,
+    "maintenance": 73,
+    "resolved": 71
+  },
+  "change": null,
+  "official_url": "https://notices.jcom.co.jp/",
+  "source_url": "https://notices.jcom.co.jp/",
+  "checked_at": "2026-12-05T15:28:04+09:00"
+}
