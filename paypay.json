@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-05T18:59:10+09:00",
+  "generated_at": "2026-12-05T19:00:30+09:00",
   "id": "paypay",
   "name": "PayPay",
   "group": "domestic",
@@ -18,5 +18,5 @@
   "change": null,
   "official_url": "https://paypay.ne.jp/notice/",
   "source_url": "https://paypay.ne.jp/notice/feed/",
-  "checked_at": "2026-12-05T18:58:01+09:00"
+  "checked_at": "2026-12-05T18:59:19+09:00"
 }

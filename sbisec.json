@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-05T18:59:10+09:00",
+  "generated_at": "2026-12-05T19:00:30+09:00",
   "id": "sbisec",
   "name": "SBI証券 (臨時メンテナンス)",
   "group": "domestic",
@@ -20,10 +20,10 @@
     "added_lines": 1,
     "added_chars": 19,
     "removed_lines": 1,
-    "changes_90min": 2,
-    "why": "手がかりなし / 90分以内に2回変化"
+    "changes_90min": 3,
+    "why": "手がかりなし / 90分以内に3回変化"
   },
   "official_url": "https://www.sbisec.co.jp/ETGate/WPLETmgR001Control?OutSide=on&getFlg=on&burl=search_home&cat1=home&cat2=none&dir=info&file=home_info_maintenance.html",
   "source_url": "https://www.sbisec.co.jp/ETGate/WPLETmgR001Control?OutSide=on&getFlg=on&burl=search_home&cat1=home&cat2=none&dir=info&file=home_info_maintenance.html",
-  "checked_at": "2026-12-05T18:59:09+09:00"
+  "checked_at": "2026-12-05T19:00:28+09:00"
 }
