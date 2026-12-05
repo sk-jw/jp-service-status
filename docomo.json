@@ -1,23 +1,22 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-05T20:29:32+09:00",
+  "generated_at": "2026-12-05T20:33:27+09:00",
   "id": "docomo",
   "name": "NTTドコモ (重要なお知らせ・通信障害等)",
   "group": "domestic",
   "status": "no_recent_notice",
   "status_reason": "直近24時間に掲載なし",
   "latest": {
-    "kind": "resolved",
+    "kind": "incident",
     "at": "2026-11-16T00:00:00+09:00",
     "notice_url": "https://www.docomo.ne.jp/info/network/kanto/pages/261116_07_m.html"
   },
   "next_scheduled": null,
   "counts": {
-    "incident": 13,
-    "resolved": 2
+    "incident": 15
   },
   "change": null,
   "official_url": "https://www.docomo.ne.jp/info/network/",
   "source_url": "https://www.docomo.ne.jp/info/rss/network.rdf",
-  "checked_at": "2026-12-05T20:28:03+09:00"
+  "checked_at": "2026-12-05T20:31:58+09:00"
 }
