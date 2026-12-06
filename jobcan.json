@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-06T18:00:10+09:00",
+  "generated_at": "2026-12-06T18:29:34+09:00",
   "id": "jobcan",
   "name": "ジョブカン (稼働状況)",
   "group": "domestic",
@@ -16,5 +16,5 @@
   "change": null,
   "official_url": "https://all.jobcan.ne.jp/systemstatus/",
   "source_url": "https://all.jobcan.ne.jp/wp-json/api/v1/systemstatus/html",
-  "checked_at": "2026-12-06T18:00:04+09:00"
+  "checked_at": "2026-12-06T18:29:27+09:00"
 }
