@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-06T19:59:34+09:00",
+  "generated_at": "2026-12-06T20:29:34+09:00",
   "id": "asana",
   "name": "Asana (履歴)",
   "group": "saas",
@@ -23,5 +23,5 @@
   "change": null,
   "official_url": "https://status.asana.com/",
   "source_url": "https://status.asana.com/history.atom",
-  "checked_at": "2026-12-06T19:59:06+09:00"
+  "checked_at": "2026-12-06T20:29:05+09:00"
 }
