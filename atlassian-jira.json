@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-07T04:29:34+09:00",
+  "generated_at": "2026-12-07T04:59:34+09:00",
   "id": "atlassian-jira",
   "name": "Atlassian Jira Software (履歴)",
   "group": "saas",
@@ -23,5 +23,5 @@
   "change": null,
   "official_url": "https://jira-software.status.atlassian.com/",
   "source_url": "https://jira-software.status.atlassian.com/history.atom",
-  "checked_at": "2026-12-07T04:28:33+09:00"
+  "checked_at": "2026-12-07T04:58:33+09:00"
 }
