@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-06T16:29:33+09:00",
+  "generated_at": "2026-12-06T16:59:34+09:00",
   "id": "zoom",
   "name": "Zoom",
   "group": "saas",
@@ -27,5 +27,5 @@
   "change": null,
   "official_url": "https://status.zoom.us/",
   "source_url": "https://status.zoom.us/history.atom",
-  "checked_at": "2026-12-06T16:28:23+09:00"
+  "checked_at": "2026-12-06T16:58:23+09:00"
 }
