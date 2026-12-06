@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-07T05:29:32+09:00",
+  "generated_at": "2026-12-07T05:59:32+09:00",
   "id": "psn",
   "name": "PlayStation Network (日本)",
   "group": "game",
@@ -16,5 +16,5 @@
   "change": null,
   "official_url": "https://status.playstation.com/ja-jp/",
   "source_url": "https://status.playstation.com/data/statuses/region/SCEJA.json",
-  "checked_at": "2026-12-07T05:28:26+09:00"
+  "checked_at": "2026-12-07T05:58:25+09:00"
 }
