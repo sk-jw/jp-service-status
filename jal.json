@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-07T14:00:04+09:00",
+  "generated_at": "2026-12-07T14:29:33+09:00",
   "id": "jal",
   "name": "JAL (システムメンテナンス)",
   "group": "domestic",
@@ -22,5 +22,5 @@
   "change": null,
   "official_url": "https://www.jal.co.jp/jp/ja/site/maintenance/",
   "source_url": "https://www.jal.co.jp/jp/ja/site/maintenance/",
-  "checked_at": "2026-12-07T13:59:52+09:00"
+  "checked_at": "2026-12-07T14:29:22+09:00"
 }
