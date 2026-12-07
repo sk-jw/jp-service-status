@@ -1,15 +1,15 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-08T06:29:35+09:00",
+  "generated_at": "2026-12-08T06:59:34+09:00",
   "id": "hubspot",
   "name": "HubSpot (履歴)",
   "group": "saas",
   "status": "history_only",
   "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
   "latest": {
-    "kind": "other",
-    "at": "2026-11-24T21:37:44+09:00",
-    "notice_url": "https://status.hubspot.com/incidents/xb1v7891574z"
+    "kind": "incident",
+    "at": "2026-12-08T06:52:17+09:00",
+    "notice_url": "https://status.hubspot.com/incidents/w1tj30s3y0pl"
   },
   "open": [],
   "open_is_complete": false,
@@ -22,5 +22,5 @@
   "change": null,
   "official_url": "https://status.hubspot.com/",
   "source_url": "https://status.hubspot.com/history.atom",
-  "checked_at": "2026-12-08T06:29:04+09:00"
+  "checked_at": "2026-12-08T06:59:03+09:00"
 }
