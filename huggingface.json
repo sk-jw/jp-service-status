@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-07T16:29:33+09:00",
+  "generated_at": "2026-12-07T16:59:32+09:00",
   "id": "huggingface",
   "name": "Hugging Face",
   "group": "ai",
@@ -23,5 +23,5 @@
   "change": null,
   "official_url": "https://status.huggingface.co/",
   "source_url": "https://status.huggingface.co/feed",
-  "checked_at": "2026-12-07T16:28:51+09:00"
+  "checked_at": "2026-12-07T16:58:51+09:00"
 }
