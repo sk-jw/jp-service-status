@@ -1,20 +1,27 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-07T22:31:24+09:00",
+  "generated_at": "2026-12-07T22:59:35+09:00",
   "id": "sentry",
   "name": "Sentry (履歴)",
   "group": "dev",
-  "status": "unknown",
-  "status_reason": "取得できず (HTTP -1)",
-  "latest": null,
+  "status": "history_only",
+  "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
+  "latest": {
+    "kind": "other",
+    "at": "2026-12-04T18:59:10+09:00",
+    "notice_url": "https://status.sentry.io/incidents/9h4pyysfk8k4"
+  },
   "open": [],
   "open_is_complete": false,
-  "tier": "warning",
-  "tier_reason": "こちらから公式情報を確認できていない",
+  "tier": "",
+  "tier_reason": "",
   "next_scheduled": null,
-  "counts": {},
+  "counts": {
+    "incident": 2,
+    "maintenance": 10
+  },
   "change": null,
   "official_url": "https://status.sentry.io/",
   "source_url": "https://status.sentry.io/history.atom",
-  "checked_at": "2026-12-07T22:29:22+09:00"
+  "checked_at": "2026-12-07T22:58:59+09:00"
 }
