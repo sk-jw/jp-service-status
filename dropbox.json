@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-08T02:29:34+09:00",
+  "generated_at": "2026-12-08T02:59:33+09:00",
   "id": "dropbox",
   "name": "Dropbox (履歴)",
   "group": "saas",
@@ -8,8 +8,8 @@
   "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
   "latest": {
     "kind": "other",
-    "at": "2026-12-03T21:02:50+09:00",
-    "notice_url": "https://status.dropbox.com/incidents/kt1s6jh7c03p"
+    "at": "2026-12-08T02:53:21+09:00",
+    "notice_url": "https://status.dropbox.com/incidents/m97lds94mkhm"
   },
   "open": [],
   "open_is_complete": false,
@@ -18,10 +18,10 @@
   "next_scheduled": null,
   "counts": {
     "incident": 1,
-    "maintenance": 9
+    "maintenance": 8
   },
   "change": null,
   "official_url": "https://status.dropbox.com/",
   "source_url": "https://status.dropbox.com/history.atom",
-  "checked_at": "2026-12-08T02:28:38+09:00"
+  "checked_at": "2026-12-08T02:58:38+09:00"
 }
