@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-08T01:59:33+09:00",
+  "generated_at": "2026-12-08T02:29:34+09:00",
   "id": "openai-history",
   "name": "OpenAI (履歴)",
   "group": "ai",
@@ -22,5 +22,5 @@
   "change": null,
   "official_url": "https://status.openai.com/",
   "source_url": "https://status.openai.com/history.atom",
-  "checked_at": "2026-12-08T01:58:18+09:00"
+  "checked_at": "2026-12-08T02:28:17+09:00"
 }
