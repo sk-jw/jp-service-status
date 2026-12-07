@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-08T02:59:33+09:00",
+  "generated_at": "2026-12-08T03:29:34+09:00",
   "id": "zoom",
   "name": "Zoom",
   "group": "saas",
@@ -8,7 +8,7 @@
   "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
   "latest": {
     "kind": "maintenance",
-    "at": "2026-12-07T00:52:43+09:00",
+    "at": "2026-12-08T03:00:07+09:00",
     "notice_url": "https://www.zoomstatus.com/incidents/t5gdrhbtrqc3"
   },
   "open": [],
@@ -27,5 +27,5 @@
   "change": null,
   "official_url": "https://status.zoom.us/",
   "source_url": "https://status.zoom.us/history.atom",
-  "checked_at": "2026-12-08T02:58:23+09:00"
+  "checked_at": "2026-12-08T03:28:23+09:00"
 }
