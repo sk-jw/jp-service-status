@@ -1,15 +1,15 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-07T10:59:34+09:00",
+  "generated_at": "2026-12-07T11:29:34+09:00",
   "id": "paypay",
   "name": "PayPay",
   "group": "domestic",
-  "status": "no_recent_notice",
-  "status_reason": "直近24時間に掲載なし",
+  "status": "notice_only",
+  "status_reason": "障害以外の掲載のみ",
   "latest": {
     "kind": "other",
-    "at": "2026-12-03T10:30:00+09:00",
-    "notice_url": "https://paypay.ne.jp/notice/20261203/f-home/"
+    "at": "2026-12-07T11:00:00+09:00",
+    "notice_url": "https://paypay.ne.jp/notice/20261207/c-luup/"
   },
   "open": [],
   "open_is_complete": false,
@@ -22,5 +22,5 @@
   "change": null,
   "official_url": "https://paypay.ne.jp/notice/",
   "source_url": "https://paypay.ne.jp/notice/feed/",
-  "checked_at": "2026-12-07T10:58:02+09:00"
+  "checked_at": "2026-12-07T11:28:02+09:00"
 }
