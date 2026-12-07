@@ -1,12 +1,16 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-07T23:59:37+09:00",
+  "generated_at": "2026-12-08T00:29:34+09:00",
   "id": "jal",
   "name": "JAL (システムメンテナンス)",
   "group": "domestic",
   "status": "page_unchanged",
   "status_reason": "前回から変化なし",
-  "latest": null,
+  "latest": {
+    "kind": "unknown",
+    "at": "2026-12-08",
+    "notice_url": "https://www.jal.co.jp/jp/ja/site/maintenance/"
+  },
   "open": [],
   "open_is_complete": false,
   "tier": "information",
@@ -18,5 +22,5 @@
   "change": null,
   "official_url": "https://www.jal.co.jp/jp/ja/site/maintenance/",
   "source_url": "https://www.jal.co.jp/jp/ja/site/maintenance/",
-  "checked_at": "2026-12-07T23:59:25+09:00"
+  "checked_at": "2026-12-08T00:29:22+09:00"
 }
