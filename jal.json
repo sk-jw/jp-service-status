@@ -1,11 +1,11 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-07T17:59:33+09:00",
+  "generated_at": "2026-12-07T18:29:34+09:00",
   "id": "jal",
   "name": "JAL (システムメンテナンス)",
   "group": "domestic",
-  "status": "page_changed",
-  "status_reason": "変化あり:計画的な告知と見られる",
+  "status": "page_unchanged",
+  "status_reason": "前回から変化なし",
   "latest": null,
   "open": [],
   "open_is_complete": false,
@@ -15,15 +15,8 @@
   "counts": {
     "date_hits": 2
   },
-  "change": {
-    "kind": "planned",
-    "added_lines": 10,
-    "added_chars": 420,
-    "removed_lines": 7,
-    "changes_90min": 1,
-    "why": "計画の語 メンテナンス/メンテ / 未来の日付 2件"
-  },
+  "change": null,
   "official_url": "https://www.jal.co.jp/jp/ja/site/maintenance/",
   "source_url": "https://www.jal.co.jp/jp/ja/site/maintenance/",
-  "checked_at": "2026-12-07T17:59:21+09:00"
+  "checked_at": "2026-12-07T18:29:22+09:00"
 }
