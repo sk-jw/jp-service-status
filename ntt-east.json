@@ -1,11 +1,11 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-08T14:29:33+09:00",
+  "generated_at": "2026-12-08T14:59:33+09:00",
   "id": "ntt-east",
   "name": "NTT東日本 (お知らせ)",
   "group": "domestic",
-  "status": "page_changed",
-  "status_reason": "変化あり:計画か障害かは判定できず(要確認)",
+  "status": "page_unchanged",
+  "status_reason": "前回から変化なし",
   "latest": {
     "kind": "unknown",
     "at": "2026-12-08",
@@ -14,20 +14,13 @@
   "open": [],
   "open_is_complete": false,
   "tier": "information",
-  "tier_reason": "計画か障害かが判定できない変化",
+  "tier_reason": "対処の要る掲載なし",
   "next_scheduled": null,
   "counts": {
     "date_hits": 33
   },
-  "change": {
-    "kind": "unclear",
-    "added_lines": 4,
-    "added_chars": 115,
-    "removed_lines": 4,
-    "changes_90min": 1,
-    "why": "当日以前の日付 2件"
-  },
+  "change": null,
   "official_url": "https://www.ntt-east.co.jp/info/",
   "source_url": "https://www.ntt-east.co.jp/info/",
-  "checked_at": "2026-12-08T14:28:47+09:00"
+  "checked_at": "2026-12-08T14:58:46+09:00"
 }
