@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-08T23:29:34+09:00",
+  "generated_at": "2026-12-08T23:59:34+09:00",
   "id": "hubspot",
   "name": "HubSpot (履歴)",
   "group": "saas",
@@ -22,5 +22,5 @@
   "change": null,
   "official_url": "https://status.hubspot.com/",
   "source_url": "https://status.hubspot.com/history.atom",
-  "checked_at": "2026-12-08T23:29:04+09:00"
+  "checked_at": "2026-12-08T23:59:04+09:00"
 }
