@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-09T08:29:33+09:00",
+  "generated_at": "2026-12-09T08:59:33+09:00",
   "id": "gcp",
   "name": "Google Cloud (Status)",
   "group": "cloud",
@@ -22,5 +22,5 @@
   "change": null,
   "official_url": "https://status.cloud.google.com/",
   "source_url": "https://status.cloud.google.com/incidents.json",
-  "checked_at": "2026-12-09T08:28:15+09:00"
+  "checked_at": "2026-12-09T08:58:15+09:00"
 }
