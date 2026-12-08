@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-09T06:29:33+09:00",
+  "generated_at": "2026-12-09T06:59:33+09:00",
   "notice": "公式ページの事実(状態・日時・URL)だけを載せています。題名と本文は各公式ページでご確認ください。",
   "coverage": {
     "expected_interval_min": 30,
@@ -30,7 +30,7 @@
       "change": null,
       "official_url": "https://paypay.ne.jp/notice/",
       "source_url": "https://paypay.ne.jp/notice/feed/",
-      "checked_at": "2026-12-09T06:28:02+09:00"
+      "checked_at": "2026-12-09T06:58:02+09:00"
     },
     {
       "id": "docomo",
@@ -54,7 +54,7 @@
       "change": null,
       "official_url": "https://www.docomo.ne.jp/info/network/",
       "source_url": "https://www.docomo.ne.jp/info/rss/network.rdf",
-      "checked_at": "2026-12-09T06:28:03+09:00"
+      "checked_at": "2026-12-09T06:58:03+09:00"
     },
     {
       "id": "jcom-notices",
@@ -80,7 +80,7 @@
       "change": null,
       "official_url": "https://notices.jcom.co.jp/",
       "source_url": "https://notices.jcom.co.jp/",
-      "checked_at": "2026-12-09T06:28:05+09:00"
+      "checked_at": "2026-12-09T06:58:05+09:00"
     },
     {
       "id": "jcom-maintenance",
@@ -104,7 +104,7 @@
       "change": null,
       "official_url": "https://information.myjcom.jp/maintenance_outage/",
       "source_url": "https://information.myjcom.jp/maintenance_outage/",
-      "checked_at": "2026-12-09T06:28:06+09:00"
+      "checked_at": "2026-12-09T06:58:06+09:00"
     },
     {
       "id": "au-myau",
@@ -128,7 +128,7 @@
       "change": null,
       "official_url": "https://www.au.com/my-au/maintenance/",
       "source_url": "https://www.au.com/my-au/maintenance/",
-      "checked_at": "2026-12-09T06:28:09+09:00"
+      "checked_at": "2026-12-09T06:58:08+09:00"
     },
     {
       "id": "rakuten-mobile",
@@ -148,7 +148,7 @@
       "change": null,
       "official_url": "https://network.mobile.rakuten.co.jp/information/failure/",
       "source_url": "https://network.mobile.rakuten.co.jp/information/failure/",
-      "checked_at": "2026-12-09T06:28:10+09:00"
+      "checked_at": "2026-12-09T06:58:10+09:00"
     },
     {
       "id": "aws",
@@ -172,7 +172,7 @@
       "change": null,
       "official_url": "https://health.aws.amazon.com/health/status",
       "source_url": "https://status.aws.amazon.com/data.json",
-      "checked_at": "2026-12-09T06:28:12+09:00"
+      "checked_at": "2026-12-09T06:58:12+09:00"
     },
     {
       "id": "azure",
@@ -190,7 +190,7 @@
       "change": null,
       "official_url": "https://azure.status.microsoft/en-us/status/",
       "source_url": "https://azure.status.microsoft/en-us/status/feed/",
-      "checked_at": "2026-12-09T06:28:13+09:00"
+      "checked_at": "2026-12-09T06:58:13+09:00"
     },
     {
       "id": "gcp",
@@ -214,7 +214,7 @@
       "change": null,
       "official_url": "https://status.cloud.google.com/",
       "source_url": "https://status.cloud.google.com/incidents.json",
-      "checked_at": "2026-12-09T06:28:15+09:00"
+      "checked_at": "2026-12-09T06:58:15+09:00"
     },
     {
       "id": "github",
@@ -238,7 +238,7 @@
       "change": null,
       "official_url": "https://www.githubstatus.com/",
       "source_url": "https://www.githubstatus.com/history.atom",
-      "checked_at": "2026-12-09T06:28:16+09:00"
+      "checked_at": "2026-12-09T06:58:16+09:00"
     },
     {
       "id": "openai-history",
@@ -262,7 +262,7 @@
       "change": null,
       "official_url": "https://status.openai.com/",
       "source_url": "https://status.openai.com/history.atom",
-      "checked_at": "2026-12-09T06:28:18+09:00"
+      "checked_at": "2026-12-09T06:58:18+09:00"
     },
     {
       "id": "anthropic",
@@ -286,7 +286,7 @@
       "change": null,
       "official_url": "https://status.anthropic.com/",
       "source_url": "https://status.anthropic.com/history.atom",
-      "checked_at": "2026-12-09T06:28:20+09:00"
+      "checked_at": "2026-12-09T06:58:20+09:00"
     },
     {
       "id": "cloudflare-history",
@@ -309,7 +309,7 @@
       "change": null,
       "official_url": "https://www.cloudflarestatus.com/",
       "source_url": "https://www.cloudflarestatus.com/history.atom",
-      "checked_at": "2026-12-09T06:28:22+09:00"
+      "checked_at": "2026-12-09T06:58:22+09:00"
     },
     {
       "id": "zoom",
@@ -338,7 +338,7 @@
       "change": null,
       "official_url": "https://status.zoom.us/",
       "source_url": "https://status.zoom.us/history.atom",
-      "checked_at": "2026-12-09T06:28:24+09:00"
+      "checked_at": "2026-12-09T06:58:23+09:00"
     },
     {
       "id": "psn",
@@ -356,7 +356,7 @@
       "change": null,
       "official_url": "https://status.playstation.com/ja-jp/",
       "source_url": "https://status.playstation.com/data/statuses/region/SCEJA.json",
-      "checked_at": "2026-12-09T06:28:26+09:00"
+      "checked_at": "2026-12-09T06:58:26+09:00"
     },
     {
       "id": "salesforce",
@@ -399,7 +399,7 @@
       "change": null,
       "official_url": "https://status.openai.com/",
       "source_url": "https://status.openai.com/api/v2/summary.json",
-      "checked_at": "2026-12-09T06:28:28+09:00"
+      "checked_at": "2026-12-09T06:58:27+09:00"
     },
     {
       "id": "cloudflare",
@@ -409,7 +409,7 @@
       "status_reason": "障害の掲載あり(復旧の掲載より新しい)",
       "latest": {
         "kind": "incident",
-        "at": "2026-12-09T06:24:29+09:00",
+        "at": "2026-12-09T06:57:57+09:00",
         "notice_url": "https://www.cloudflarestatus.com/"
       },
       "open": [
@@ -429,13 +429,13 @@
       },
       "counts": {
         "incident": 52,
-        "maintenance": 69,
+        "maintenance": 67,
         "scheduled": 25
       },
       "change": null,
       "official_url": "https://www.cloudflarestatus.com/",
       "source_url": "https://www.cloudflarestatus.com/api/v2/summary.json",
-      "checked_at": "2026-12-09T06:28:28+09:00"
+      "checked_at": "2026-12-09T06:58:27+09:00"
     },
     {
       "id": "slack",
@@ -453,7 +453,7 @@
       "change": null,
       "official_url": "https://status.slack.com/",
       "source_url": "https://slack-status.com/api/v2.0.0/current",
-      "checked_at": "2026-12-09T06:28:29+09:00"
+      "checked_at": "2026-12-09T06:58:28+09:00"
     },
     {
       "id": "dockerhub",
@@ -471,7 +471,7 @@
       "change": null,
       "official_url": "https://www.dockerstatus.com/",
       "source_url": "https://www.dockerstatus.com/api/v2/summary.json",
-      "checked_at": "2026-12-09T06:28:30+09:00"
+      "checked_at": "2026-12-09T06:58:29+09:00"
     },
     {
       "id": "dockerhub-history",
@@ -496,7 +496,7 @@
       "change": null,
       "official_url": "https://www.dockerstatus.com/",
       "source_url": "https://www.dockerstatus.com/history.atom",
-      "checked_at": "2026-12-09T06:28:32+09:00"
+      "checked_at": "2026-12-09T06:58:31+09:00"
     },
     {
       "id": "atlassian-jira",
@@ -521,7 +521,7 @@
       "change": null,
       "official_url": "https://jira-software.status.atlassian.com/",
       "source_url": "https://jira-software.status.atlassian.com/history.atom",
-      "checked_at": "2026-12-09T06:28:33+09:00"
+      "checked_at": "2026-12-09T06:58:32+09:00"
     },
     {
       "id": "atlassian-confluence",
@@ -546,7 +546,7 @@
       "change": null,
       "official_url": "https://confluence.status.atlassian.com/",
       "source_url": "https://confluence.status.atlassian.com/history.atom",
-      "checked_at": "2026-12-09T06:28:35+09:00"
+      "checked_at": "2026-12-09T06:58:34+09:00"
     },
     {
       "id": "box",
@@ -575,7 +575,7 @@
       "change": null,
       "official_url": "https://status.box.com/",
       "source_url": "https://status.box.com/history.atom",
-      "checked_at": "2026-12-09T06:28:37+09:00"
+      "checked_at": "2026-12-09T06:58:36+09:00"
     },
     {
       "id": "dropbox",
@@ -600,7 +600,7 @@
       "change": null,
       "official_url": "https://status.dropbox.com/",
       "source_url": "https://status.dropbox.com/history.atom",
-      "checked_at": "2026-12-09T06:28:39+09:00"
+      "checked_at": "2026-12-09T06:58:38+09:00"
     },
     {
       "id": "twilio",
@@ -624,7 +624,7 @@
       "change": null,
       "official_url": "https://status.twilio.com/",
       "source_url": "https://status.twilio.com/history.atom",
-      "checked_at": "2026-12-09T06:28:41+09:00"
+      "checked_at": "2026-12-09T06:58:39+09:00"
     },
     {
       "id": "figma",
@@ -648,7 +648,7 @@
       "change": null,
       "official_url": "https://status.figma.com/",
       "source_url": "https://status.figma.com/history.atom",
-      "checked_at": "2026-12-09T06:28:42+09:00"
+      "checked_at": "2026-12-09T06:58:41+09:00"
     },
     {
       "id": "npm",
@@ -673,7 +673,7 @@
       "change": null,
       "official_url": "https://status.npmjs.org/",
       "source_url": "https://status.npmjs.org/history.atom",
-      "checked_at": "2026-12-09T06:28:44+09:00"
+      "checked_at": "2026-12-09T06:58:43+09:00"
     },
     {
       "id": "vercel",
@@ -697,7 +697,7 @@
       "change": null,
       "official_url": "https://www.vercel-status.com/",
       "source_url": "https://www.vercel-status.com/history.atom",
-      "checked_at": "2026-12-09T06:28:46+09:00"
+      "checked_at": "2026-12-09T06:58:45+09:00"
     },
     {
       "id": "ntt-east",
@@ -721,7 +721,7 @@
       "change": null,
       "official_url": "https://www.ntt-east.co.jp/info/",
       "source_url": "https://www.ntt-east.co.jp/info/",
-      "checked_at": "2026-12-09T06:28:48+09:00"
+      "checked_at": "2026-12-09T06:58:46+09:00"
     },
     {
       "id": "supabase",
@@ -745,7 +745,7 @@
       "change": null,
       "official_url": "https://status.supabase.com/",
       "source_url": "https://status.supabase.com/api/v2/summary.json",
-      "checked_at": "2026-12-09T06:28:49+09:00"
+      "checked_at": "2026-12-09T06:58:48+09:00"
     },
     {
       "id": "supabase-history",
@@ -770,7 +770,7 @@
       "change": null,
       "official_url": "https://status.supabase.com/",
       "source_url": "https://status.supabase.com/history.atom",
-      "checked_at": "2026-12-09T06:28:51+09:00"
+      "checked_at": "2026-12-09T06:58:50+09:00"
     },
     {
       "id": "huggingface",
@@ -795,7 +795,7 @@
       "change": null,
       "official_url": "https://status.huggingface.co/",
       "source_url": "https://status.huggingface.co/feed",
-      "checked_at": "2026-12-09T06:28:52+09:00"
+      "checked_at": "2026-12-09T06:58:51+09:00"
     },
     {
       "id": "elevenlabs",
@@ -813,7 +813,7 @@
       "change": null,
       "official_url": "https://status.elevenlabs.io/",
       "source_url": "https://status.elevenlabs.io/api/v2/summary.json",
-      "checked_at": "2026-12-09T06:28:55+09:00"
+      "checked_at": "2026-12-09T06:58:54+09:00"
     },
     {
       "id": "bitbucket",
@@ -838,7 +838,7 @@
       "change": null,
       "official_url": "https://bitbucket.status.atlassian.com/",
       "source_url": "https://bitbucket.status.atlassian.com/history.atom",
-      "checked_at": "2026-12-09T06:28:56+09:00"
+      "checked_at": "2026-12-09T06:58:55+09:00"
     },
     {
       "id": "sentry",
@@ -863,7 +863,7 @@
       "change": null,
       "official_url": "https://status.sentry.io/",
       "source_url": "https://status.sentry.io/history.atom",
-      "checked_at": "2026-12-09T06:28:58+09:00"
+      "checked_at": "2026-12-09T06:58:57+09:00"
     },
     {
       "id": "netlify",
@@ -887,7 +887,7 @@
       "change": null,
       "official_url": "https://www.netlifystatus.com/",
       "source_url": "https://www.netlifystatus.com/history.atom",
-      "checked_at": "2026-12-09T06:29:00+09:00"
+      "checked_at": "2026-12-09T06:58:59+09:00"
     },
     {
       "id": "mongodb",
@@ -912,7 +912,7 @@
       "change": null,
       "official_url": "https://status.mongodb.com/",
       "source_url": "https://status.mongodb.com/history.atom",
-      "checked_at": "2026-12-09T06:29:02+09:00"
+      "checked_at": "2026-12-09T06:59:01+09:00"
     },
     {
       "id": "hubspot",
@@ -936,7 +936,7 @@
       "change": null,
       "official_url": "https://status.hubspot.com/",
       "source_url": "https://status.hubspot.com/history.atom",
-      "checked_at": "2026-12-09T06:29:04+09:00"
+      "checked_at": "2026-12-09T06:59:03+09:00"
     },
     {
       "id": "asana",
@@ -961,7 +961,7 @@
       "change": null,
       "official_url": "https://status.asana.com/",
       "source_url": "https://status.asana.com/history.atom",
-      "checked_at": "2026-12-09T06:29:05+09:00"
+      "checked_at": "2026-12-09T06:59:04+09:00"
     },
     {
       "id": "monday",
@@ -986,7 +986,7 @@
       "change": null,
       "official_url": "https://status.monday.com/",
       "source_url": "https://status.monday.com/history.atom",
-      "checked_at": "2026-12-09T06:29:07+09:00"
+      "checked_at": "2026-12-09T06:59:06+09:00"
     },
     {
       "id": "etax",
@@ -1010,7 +1010,7 @@
       "change": null,
       "official_url": "https://www.e-tax.nta.go.jp/topics/index.htm",
       "source_url": "https://www.e-tax.nta.go.jp/topics/index.htm",
-      "checked_at": "2026-12-09T06:29:09+09:00"
+      "checked_at": "2026-12-09T06:59:08+09:00"
     },
     {
       "id": "sbisec",
@@ -1034,7 +1034,7 @@
       "change": null,
       "official_url": "https://www.sbisec.co.jp/ETGate/WPLETmgR001Control?OutSide=on&getFlg=on&burl=search_home&cat1=home&cat2=none&dir=info&file=home_info_maintenance.html",
       "source_url": "https://www.sbisec.co.jp/ETGate/WPLETmgR001Control?OutSide=on&getFlg=on&burl=search_home&cat1=home&cat2=none&dir=info&file=home_info_maintenance.html",
-      "checked_at": "2026-12-09T06:29:11+09:00"
+      "checked_at": "2026-12-09T06:59:10+09:00"
     },
     {
       "id": "softbank",
@@ -1058,7 +1058,7 @@
       "change": null,
       "official_url": "https://www.softbank.jp/mobile/info/personal/important/",
       "source_url": "https://www.softbank.jp/scsystem/api/CreateJson/?category=mobile&sub_category=important&language=ja-JP",
-      "checked_at": "2026-12-09T06:29:12+09:00"
+      "checked_at": "2026-12-09T06:59:12+09:00"
     },
     {
       "id": "dbarai",
@@ -1082,7 +1082,7 @@
       "change": null,
       "official_url": "https://service.smt.docomo.ne.jp/keitai_payment/info/",
       "source_url": "https://service.smt.docomo.ne.jp/keitai_payment/info/",
-      "checked_at": "2026-12-09T06:29:14+09:00"
+      "checked_at": "2026-12-09T06:59:13+09:00"
     },
     {
       "id": "paypaybank",
@@ -1106,7 +1106,7 @@
       "change": null,
       "official_url": "https://www.paypay-bank.co.jp/news/system/index.html",
       "source_url": "https://www.paypay-bank.co.jp/news/system/index.html",
-      "checked_at": "2026-12-09T06:29:16+09:00"
+      "checked_at": "2026-12-09T06:59:15+09:00"
     },
     {
       "id": "jibunbank",
@@ -1130,7 +1130,7 @@
       "change": null,
       "official_url": "https://www.jibunbank.co.jp/maintenance/",
       "source_url": "https://www.jibunbank.co.jp/maintenance/",
-      "checked_at": "2026-12-09T06:29:17+09:00"
+      "checked_at": "2026-12-09T06:59:16+09:00"
     },
     {
       "id": "monex",
@@ -1154,7 +1154,7 @@
       "change": null,
       "official_url": "https://mst.monex.co.jp/mst/servlet/ITS/ucu/MaintenanceAnnounceGST",
       "source_url": "https://mst.monex.co.jp/mst/servlet/ITS/ucu/MaintenanceAnnounceGST",
-      "checked_at": "2026-12-09T06:29:19+09:00"
+      "checked_at": "2026-12-09T06:59:18+09:00"
     },
     {
       "id": "ana",
@@ -1178,7 +1178,7 @@
       "change": null,
       "official_url": "https://www.ana.co.jp/sys/main.html",
       "source_url": "https://www.ana.co.jp/sys/main.html",
-      "checked_at": "2026-12-09T06:29:20+09:00"
+      "checked_at": "2026-12-09T06:59:20+09:00"
     },
     {
       "id": "jal",
@@ -1202,7 +1202,7 @@
       "change": null,
       "official_url": "https://www.jal.co.jp/jp/ja/site/maintenance/",
       "source_url": "https://www.jal.co.jp/jp/ja/site/maintenance/",
-      "checked_at": "2026-12-09T06:29:22+09:00"
+      "checked_at": "2026-12-09T06:59:21+09:00"
     },
     {
       "id": "jreast-kanto",
@@ -1226,7 +1226,7 @@
       "change": null,
       "official_url": "https://traininfo.jreast.co.jp/train_info/kanto.aspx",
       "source_url": "https://traininfo.jreast.co.jp/train_info/kanto.aspx",
-      "checked_at": "2026-12-09T06:29:24+09:00"
+      "checked_at": "2026-12-09T06:59:23+09:00"
     },
     {
       "id": "netbk",
@@ -1246,7 +1246,7 @@
       "change": null,
       "official_url": "https://www.netbk.co.jp/contents/company/info/maintenance/",
       "source_url": "https://www.netbk.co.jp/contents/company/info/maintenance/",
-      "checked_at": "2026-12-09T06:29:25+09:00"
+      "checked_at": "2026-12-09T06:59:24+09:00"
     },
     {
       "id": "jobcan",
@@ -1264,7 +1264,7 @@
       "change": null,
       "official_url": "https://all.jobcan.ne.jp/systemstatus/",
       "source_url": "https://all.jobcan.ne.jp/wp-json/api/v1/systemstatus/html",
-      "checked_at": "2026-12-09T06:29:27+09:00"
+      "checked_at": "2026-12-09T06:59:26+09:00"
     },
     {
       "id": "cybozu-trouble",
@@ -1289,7 +1289,7 @@
       "change": null,
       "official_url": "https://cs.cybozu.co.jp/trouble/",
       "source_url": "https://cs.cybozu.co.jp/information/trouble/product_cloud/rss.xml",
-      "checked_at": "2026-12-09T06:29:28+09:00"
+      "checked_at": "2026-12-09T06:59:27+09:00"
     },
     {
       "id": "cybozu-info",
@@ -1315,7 +1315,7 @@
       "change": null,
       "official_url": "https://cs.cybozu.co.jp/maintenance/",
       "source_url": "https://cs.cybozu.co.jp/information/rss.xml",
-      "checked_at": "2026-12-09T06:29:30+09:00"
+      "checked_at": "2026-12-09T06:59:29+09:00"
     },
     {
       "id": "freee",
@@ -1335,7 +1335,7 @@
       "change": null,
       "official_url": "https://status.freee.co.jp/",
       "source_url": "https://status.freee.co.jp/history",
-      "checked_at": "2026-12-09T06:29:31+09:00"
+      "checked_at": "2026-12-09T06:59:31+09:00"
     }
   ]
 }
