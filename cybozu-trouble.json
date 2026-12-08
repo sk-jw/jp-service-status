@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-08T16:29:33+09:00",
+  "generated_at": "2026-12-08T16:59:33+09:00",
   "id": "cybozu-trouble",
   "name": "サイボウズ (クラウド製品の障害情報)",
   "group": "domestic",
@@ -23,5 +23,5 @@
   "change": null,
   "official_url": "https://cs.cybozu.co.jp/trouble/",
   "source_url": "https://cs.cybozu.co.jp/information/trouble/product_cloud/rss.xml",
-  "checked_at": "2026-12-08T16:29:28+09:00"
+  "checked_at": "2026-12-08T16:59:28+09:00"
 }
