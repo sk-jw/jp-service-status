@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-09T06:59:33+09:00",
+  "generated_at": "2026-12-09T07:29:34+09:00",
   "id": "bitbucket",
   "name": "Atlassian Bitbucket (履歴)",
   "group": "dev",
@@ -23,5 +23,5 @@
   "change": null,
   "official_url": "https://bitbucket.status.atlassian.com/",
   "source_url": "https://bitbucket.status.atlassian.com/history.atom",
-  "checked_at": "2026-12-09T06:58:55+09:00"
+  "checked_at": "2026-12-09T07:28:57+09:00"
 }
