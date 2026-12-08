@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-08T20:59:33+09:00",
+  "generated_at": "2026-12-08T21:29:35+09:00",
   "id": "elevenlabs",
   "name": "ElevenLabs (現在の状態)",
   "group": "ai",
@@ -16,5 +16,5 @@
   "change": null,
   "official_url": "https://status.elevenlabs.io/",
   "source_url": "https://status.elevenlabs.io/api/v2/summary.json",
-  "checked_at": "2026-12-08T20:58:54+09:00"
+  "checked_at": "2026-12-08T21:28:55+09:00"
 }
