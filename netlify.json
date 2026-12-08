@@ -1,15 +1,15 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-08T19:29:32+09:00",
+  "generated_at": "2026-12-08T19:59:37+09:00",
   "id": "netlify",
   "name": "Netlify (履歴)",
   "group": "dev",
   "status": "history_only",
   "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
   "latest": {
-    "kind": "incident",
-    "at": "2026-11-24T07:30:41+09:00",
-    "notice_url": "https://www.netlifystatus.com/incidents/gp2vrj0fls9x"
+    "kind": "other",
+    "at": "2026-12-08T19:55:40+09:00",
+    "notice_url": "https://www.netlifystatus.com/incidents/cn7t01y9gf8b"
   },
   "open": [],
   "open_is_complete": false,
@@ -22,5 +22,5 @@
   "change": null,
   "official_url": "https://www.netlifystatus.com/",
   "source_url": "https://www.netlifystatus.com/history.atom",
-  "checked_at": "2026-12-08T19:28:59+09:00"
+  "checked_at": "2026-12-08T19:59:03+09:00"
 }
