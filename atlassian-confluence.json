@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-09T02:59:35+09:00",
+  "generated_at": "2026-12-09T03:29:33+09:00",
   "id": "atlassian-confluence",
   "name": "Atlassian Confluence (履歴)",
   "group": "saas",
@@ -23,5 +23,5 @@
   "change": null,
   "official_url": "https://confluence.status.atlassian.com/",
   "source_url": "https://confluence.status.atlassian.com/history.atom",
-  "checked_at": "2026-12-09T02:58:35+09:00"
+  "checked_at": "2026-12-09T03:28:35+09:00"
 }
