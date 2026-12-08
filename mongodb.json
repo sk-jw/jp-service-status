@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-08T19:59:37+09:00",
+  "generated_at": "2026-12-08T20:30:58+09:00",
   "id": "mongodb",
   "name": "MongoDB Atlas (履歴)",
   "group": "dev",
@@ -23,5 +23,5 @@
   "change": null,
   "official_url": "https://status.mongodb.com/",
   "source_url": "https://status.mongodb.com/history.atom",
-  "checked_at": "2026-12-08T19:59:05+09:00"
+  "checked_at": "2026-12-08T20:30:05+09:00"
 }
