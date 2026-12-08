@@ -1,20 +1,27 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-09T01:31:26+09:00",
+  "generated_at": "2026-12-09T01:59:34+09:00",
   "id": "atlassian-confluence",
   "name": "Atlassian Confluence (履歴)",
   "group": "saas",
-  "status": "unknown",
-  "status_reason": "取得できず (HTTP -1)",
-  "latest": null,
+  "status": "history_only",
+  "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
+  "latest": {
+    "kind": "incident",
+    "at": "2026-11-24T05:46:18+09:00",
+    "notice_url": "https://confluence.status.atlassian.com/incidents/xwqv7frb29t5"
+  },
   "open": [],
   "open_is_complete": false,
-  "tier": "warning",
-  "tier_reason": "こちらから公式情報を確認できていない",
+  "tier": "",
+  "tier_reason": "",
   "next_scheduled": null,
-  "counts": {},
+  "counts": {
+    "incident": 12,
+    "maintenance": 1
+  },
   "change": null,
   "official_url": "https://confluence.status.atlassian.com/",
   "source_url": "https://confluence.status.atlassian.com/history.atom",
-  "checked_at": "2026-12-09T01:29:00+09:00"
+  "checked_at": "2026-12-09T01:58:35+09:00"
 }
