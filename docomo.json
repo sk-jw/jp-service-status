@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-09T01:01:13+09:00",
+  "generated_at": "2026-12-09T01:31:26+09:00",
   "id": "docomo",
   "name": "NTTドコモ (重要なお知らせ・通信障害等)",
   "group": "domestic",
@@ -22,5 +22,5 @@
   "change": null,
   "official_url": "https://www.docomo.ne.jp/info/network/",
   "source_url": "https://www.docomo.ne.jp/info/rss/network.rdf",
-  "checked_at": "2026-12-09T00:58:03+09:00"
+  "checked_at": "2026-12-09T01:28:03+09:00"
 }
