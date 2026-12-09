@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-10T03:59:34+09:00",
+  "generated_at": "2026-12-10T04:29:36+09:00",
   "id": "au-myau",
   "name": "au (My au／My UQ mobile の障害・メンテナンス)",
   "group": "domestic",
@@ -22,5 +22,5 @@
   "change": null,
   "official_url": "https://www.au.com/my-au/maintenance/",
   "source_url": "https://www.au.com/my-au/maintenance/",
-  "checked_at": "2026-12-10T03:58:10+09:00"
+  "checked_at": "2026-12-10T04:28:10+09:00"
 }
