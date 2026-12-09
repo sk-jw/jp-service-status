@@ -1,11 +1,11 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-09T15:59:33+09:00",
+  "generated_at": "2026-12-09T16:29:35+09:00",
   "id": "jibunbank",
   "name": "auじぶん銀行 (メンテナンス情報)",
   "group": "domestic",
-  "status": "page_unchanged",
-  "status_reason": "前回から変化なし",
+  "status": "page_changed",
+  "status_reason": "変化あり:計画か障害かは判定できず(要確認)",
   "latest": {
     "kind": "unknown",
     "at": "2026-12-05",
@@ -14,13 +14,20 @@
   "open": [],
   "open_is_complete": false,
   "tier": "information",
-  "tier_reason": "対処の要る掲載なし",
+  "tier_reason": "計画か障害かが判定できない変化",
   "next_scheduled": null,
   "counts": {
-    "date_hits": 5
+    "date_hits": 6
   },
-  "change": null,
+  "change": {
+    "kind": "unclear",
+    "added_lines": 1,
+    "added_chars": 26,
+    "removed_lines": 0,
+    "changes_90min": 1,
+    "why": "未来の日付 1件"
+  },
   "official_url": "https://www.jibunbank.co.jp/maintenance/",
   "source_url": "https://www.jibunbank.co.jp/maintenance/",
-  "checked_at": "2026-12-09T15:59:17+09:00"
+  "checked_at": "2026-12-09T16:29:18+09:00"
 }
