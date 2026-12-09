@@ -1,15 +1,15 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-10T01:29:34+09:00",
+  "generated_at": "2026-12-10T01:59:34+09:00",
   "id": "atlassian-jira",
   "name": "Atlassian Jira Software (履歴)",
   "group": "saas",
   "status": "history_only",
   "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
   "latest": {
-    "kind": "incident",
-    "at": "2026-11-24T05:39:18+09:00",
-    "notice_url": "https://jira-software.status.atlassian.com/incidents/z5jwblxp9cd7"
+    "kind": "other",
+    "at": "2026-12-10T01:44:42+09:00",
+    "notice_url": "https://jira-software.status.atlassian.com/incidents/k24prtd561kw"
   },
   "open": [],
   "open_is_complete": false,
@@ -17,11 +17,11 @@
   "tier_reason": "",
   "next_scheduled": null,
   "counts": {
-    "incident": 19,
+    "incident": 18,
     "maintenance": 1
   },
   "change": null,
   "official_url": "https://jira-software.status.atlassian.com/",
   "source_url": "https://jira-software.status.atlassian.com/history.atom",
-  "checked_at": "2026-12-10T01:28:34+09:00"
+  "checked_at": "2026-12-10T01:58:33+09:00"
 }
