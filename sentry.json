@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-10T04:29:36+09:00",
+  "generated_at": "2026-12-10T04:59:36+09:00",
   "id": "sentry",
   "name": "Sentry (履歴)",
   "group": "dev",
@@ -15,13 +15,17 @@
   "open_is_complete": false,
   "tier": "",
   "tier_reason": "",
-  "next_scheduled": null,
+  "next_scheduled": {
+    "at": "2026-12-10T07:30:00+09:00",
+    "url": "https://status.sentry.io/incidents/zbk7mnt03lv3"
+  },
   "counts": {
     "incident": 2,
-    "maintenance": 11
+    "maintenance": 11,
+    "scheduled": 1
   },
   "change": null,
   "official_url": "https://status.sentry.io/",
   "source_url": "https://status.sentry.io/history.atom",
-  "checked_at": "2026-12-10T04:29:00+09:00"
+  "checked_at": "2026-12-10T04:59:00+09:00"
 }

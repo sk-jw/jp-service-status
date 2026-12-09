@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-10T04:29:36+09:00",
+  "generated_at": "2026-12-10T04:59:36+09:00",
   "id": "cybozu-info",
   "name": "サイボウズ (お知らせ・メンテナンス)",
   "group": "domestic",
@@ -24,5 +24,5 @@
   "change": null,
   "official_url": "https://cs.cybozu.co.jp/maintenance/",
   "source_url": "https://cs.cybozu.co.jp/information/rss.xml",
-  "checked_at": "2026-12-10T04:29:32+09:00"
+  "checked_at": "2026-12-10T04:59:33+09:00"
 }
