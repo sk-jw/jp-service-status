@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-09T11:59:33+09:00",
+  "generated_at": "2026-12-09T12:29:33+09:00",
   "id": "jcom-maintenance",
   "name": "J:COM (障害・メンテナンス情報)",
   "group": "domestic",
@@ -21,13 +21,13 @@
   },
   "change": {
     "kind": "incident_suspect",
-    "added_lines": 1,
-    "added_chars": 33,
-    "removed_lines": 124,
-    "changes_90min": 2,
-    "why": "計画の語 メンテナンス/メンテ / 90分以内に2回変化"
+    "added_lines": 123,
+    "added_chars": 1179,
+    "removed_lines": 0,
+    "changes_90min": 3,
+    "why": "手がかりなし / 90分以内に3回変化"
   },
   "official_url": "https://information.myjcom.jp/maintenance_outage/",
   "source_url": "https://information.myjcom.jp/maintenance_outage/",
-  "checked_at": "2026-12-09T11:58:06+09:00"
+  "checked_at": "2026-12-09T12:28:07+09:00"
 }
