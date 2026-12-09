@@ -1,15 +1,15 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-09T09:29:33+09:00",
+  "generated_at": "2026-12-09T09:59:33+09:00",
   "id": "cloudflare",
   "name": "Cloudflare (現在の状態)",
   "group": "infra",
   "status": "incident",
   "status_reason": "障害の掲載あり(復旧の掲載より新しい)",
   "latest": {
-    "kind": "other",
-    "at": "2026-12-09T09:27:26+09:00",
-    "notice_url": "https://www.cloudflarestatus.com/incidents/iobqz9kw2ahz"
+    "kind": "incident",
+    "at": "2026-12-09T09:48:45+09:00",
+    "notice_url": "https://www.cloudflarestatus.com/"
   },
   "open": [],
   "open_is_complete": true,
@@ -27,5 +27,5 @@
   "change": null,
   "official_url": "https://www.cloudflarestatus.com/",
   "source_url": "https://www.cloudflarestatus.com/api/v2/summary.json",
-  "checked_at": "2026-12-09T09:28:28+09:00"
+  "checked_at": "2026-12-09T09:58:27+09:00"
 }
