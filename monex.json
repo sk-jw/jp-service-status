@@ -1,11 +1,11 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-09T21:29:35+09:00",
+  "generated_at": "2026-12-09T21:59:34+09:00",
   "id": "monex",
   "name": "マネックス証券 (システムメンテナンス)",
   "group": "domestic",
-  "status": "page_unchanged",
-  "status_reason": "前回から変化なし",
+  "status": "page_changed",
+  "status_reason": "変化あり:計画か障害かは判定できず(要確認)",
   "latest": {
     "kind": "unknown",
     "at": "2026-12-08",
@@ -14,13 +14,20 @@
   "open": [],
   "open_is_complete": false,
   "tier": "information",
-  "tier_reason": "対処の要る掲載なし",
+  "tier_reason": "計画か障害かが判定できない変化",
   "next_scheduled": null,
   "counts": {
     "date_hits": 2
   },
-  "change": null,
+  "change": {
+    "kind": "unclear",
+    "added_lines": 1,
+    "added_chars": 50,
+    "removed_lines": 1,
+    "changes_90min": 1,
+    "why": "手がかりなし"
+  },
   "official_url": "https://mst.monex.co.jp/mst/servlet/ITS/ucu/MaintenanceAnnounceGST",
   "source_url": "https://mst.monex.co.jp/mst/servlet/ITS/ucu/MaintenanceAnnounceGST",
-  "checked_at": "2026-12-09T21:29:20+09:00"
+  "checked_at": "2026-12-09T21:59:20+09:00"
 }
