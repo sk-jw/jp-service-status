@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-09T20:29:34+09:00",
+  "generated_at": "2026-12-09T20:59:37+09:00",
   "id": "figma",
   "name": "Figma (履歴)",
   "group": "saas",
@@ -15,12 +15,17 @@
   "open_is_complete": false,
   "tier": "",
   "tier_reason": "",
-  "next_scheduled": null,
+  "next_scheduled": {
+    "at": "2026-12-13T14:00:00+09:00",
+    "url": "https://status.figma.com/incidents/3l7p3lh0t1t5"
+  },
   "counts": {
-    "incident": 24
+    "incident": 23,
+    "maintenance": 1,
+    "scheduled": 1
   },
   "change": null,
   "official_url": "https://status.figma.com/",
   "source_url": "https://status.figma.com/history.atom",
-  "checked_at": "2026-12-09T20:28:42+09:00"
+  "checked_at": "2026-12-09T20:58:44+09:00"
 }

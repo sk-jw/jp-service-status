@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-09T20:29:34+09:00",
+  "generated_at": "2026-12-09T20:59:37+09:00",
   "id": "slack",
   "name": "Slack (現在の状態)",
   "group": "saas",
@@ -29,5 +29,5 @@
   "change": null,
   "official_url": "https://status.slack.com/",
   "source_url": "https://slack-status.com/api/v2.0.0/current",
-  "checked_at": "2026-12-09T20:28:28+09:00"
+  "checked_at": "2026-12-09T20:58:30+09:00"
 }
