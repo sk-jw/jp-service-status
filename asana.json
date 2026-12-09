@@ -1,27 +1,20 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-10T05:59:35+09:00",
+  "generated_at": "2026-12-10T06:29:34+09:00",
   "id": "asana",
   "name": "Asana (履歴)",
   "group": "saas",
-  "status": "history_only",
-  "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-  "latest": {
-    "kind": "incident",
-    "at": "2026-11-14T13:35:50+09:00",
-    "notice_url": "https://status.asana.com/incidents/zpft1xbpwrg8"
-  },
+  "status": "unknown",
+  "status_reason": "取得できず (HTTP -1)",
+  "latest": null,
   "open": [],
   "open_is_complete": false,
-  "tier": "",
-  "tier_reason": "",
+  "tier": "warning",
+  "tier_reason": "こちらから公式情報を確認できていない",
   "next_scheduled": null,
-  "counts": {
-    "incident": 9,
-    "maintenance": 5
-  },
+  "counts": {},
   "change": null,
   "official_url": "https://status.asana.com/",
   "source_url": "https://status.asana.com/history.atom",
-  "checked_at": "2026-12-10T05:59:08+09:00"
+  "checked_at": "2026-12-10T06:29:06+09:00"
 }
