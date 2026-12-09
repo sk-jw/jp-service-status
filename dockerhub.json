@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-09T18:29:34+09:00",
+  "generated_at": "2026-12-09T18:59:36+09:00",
   "id": "dockerhub",
   "name": "Docker Hub (現在の状態)",
   "group": "dev",
@@ -16,5 +16,5 @@
   "change": null,
   "official_url": "https://www.dockerstatus.com/",
   "source_url": "https://www.dockerstatus.com/api/v2/summary.json",
-  "checked_at": "2026-12-09T18:28:31+09:00"
+  "checked_at": "2026-12-09T18:58:32+09:00"
 }
