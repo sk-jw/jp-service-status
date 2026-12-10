@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-10T15:29:32+09:00",
+  "generated_at": "2026-12-10T15:59:36+09:00",
   "id": "paypaybank",
   "name": "PayPay銀行 (システム障害・増強)",
   "group": "domestic",
@@ -22,5 +22,5 @@
   "change": null,
   "official_url": "https://www.paypay-bank.co.jp/news/system/index.html",
   "source_url": "https://www.paypay-bank.co.jp/news/system/index.html",
-  "checked_at": "2026-12-10T15:29:15+09:00"
+  "checked_at": "2026-12-10T15:59:18+09:00"
 }
