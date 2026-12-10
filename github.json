@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-11T03:29:32+09:00",
+  "generated_at": "2026-12-11T03:59:34+09:00",
   "id": "github",
   "name": "GitHub (参考)",
   "group": "reference",
@@ -8,7 +8,7 @@
   "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
   "latest": {
     "kind": "incident",
-    "at": "2026-12-11T03:08:02+09:00",
+    "at": "2026-12-11T03:35:42+09:00",
     "notice_url": "https://www.githubstatus.com/incidents/t1q0vzcsl87y"
   },
   "open": [],
@@ -22,5 +22,5 @@
   "change": null,
   "official_url": "https://www.githubstatus.com/",
   "source_url": "https://www.githubstatus.com/history.atom",
-  "checked_at": "2026-12-11T03:28:16+09:00"
+  "checked_at": "2026-12-11T03:58:17+09:00"
 }
