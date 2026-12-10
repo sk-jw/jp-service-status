@@ -1,26 +1,30 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-11T07:29:32+09:00",
+  "generated_at": "2026-12-11T07:59:32+09:00",
   "id": "twilio",
   "name": "Twilio (履歴)",
   "group": "infra",
   "status": "history_only",
   "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-  "latest": null,
+  "latest": {
+    "kind": "other",
+    "at": "2026-12-11T07:50:18+09:00",
+    "notice_url": "https://status.twilio.com/incidents/g92szn67gr29"
+  },
   "open": [],
   "open_is_complete": false,
   "tier": "",
   "tier_reason": "",
   "next_scheduled": {
-    "at": "2026-12-11T07:45:00+09:00",
-    "url": "https://status.twilio.com/incidents/c434nkr9yv4t"
+    "at": "2026-12-12T07:30:00+09:00",
+    "url": "https://status.twilio.com/incidents/p5qnl3fwz49n"
   },
   "counts": {
-    "maintenance": 20,
-    "scheduled": 25
+    "maintenance": 19,
+    "scheduled": 24
   },
   "change": null,
   "official_url": "https://status.twilio.com/",
   "source_url": "https://status.twilio.com/history.atom",
-  "checked_at": "2026-12-11T07:28:40+09:00"
+  "checked_at": "2026-12-11T07:58:39+09:00"
 }
