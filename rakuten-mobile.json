@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-10T20:59:34+09:00",
+  "generated_at": "2026-12-10T21:29:33+09:00",
   "id": "rakuten-mobile",
   "name": "楽天モバイル (障害情報)",
   "group": "domestic",
@@ -18,5 +18,5 @@
   "change": null,
   "official_url": "https://network.mobile.rakuten.co.jp/information/failure/",
   "source_url": "https://network.mobile.rakuten.co.jp/information/failure/",
-  "checked_at": "2026-12-10T20:58:10+09:00"
+  "checked_at": "2026-12-10T21:28:10+09:00"
 }
