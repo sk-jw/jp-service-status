@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-11T01:59:33+09:00",
+  "generated_at": "2026-12-11T02:29:33+09:00",
   "id": "github",
   "name": "GitHub (参考)",
   "group": "reference",
@@ -8,8 +8,8 @@
   "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
   "latest": {
     "kind": "incident",
-    "at": "2026-12-11T01:00:00+09:00",
-    "notice_url": "https://www.githubstatus.com/incidents/b88q5hs9vljn"
+    "at": "2026-12-11T02:26:34+09:00",
+    "notice_url": "https://www.githubstatus.com/incidents/07jlls0lbzmr"
   },
   "open": [],
   "open_is_complete": false,
@@ -17,10 +17,10 @@
   "tier_reason": "",
   "next_scheduled": null,
   "counts": {
-    "incident": 22
+    "incident": 23
   },
   "change": null,
   "official_url": "https://www.githubstatus.com/",
   "source_url": "https://www.githubstatus.com/history.atom",
-  "checked_at": "2026-12-11T01:58:16+09:00"
+  "checked_at": "2026-12-11T02:28:16+09:00"
 }

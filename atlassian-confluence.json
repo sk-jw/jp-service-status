@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-11T01:59:33+09:00",
+  "generated_at": "2026-12-11T02:29:33+09:00",
   "id": "atlassian-confluence",
   "name": "Atlassian Confluence (履歴)",
   "group": "saas",
@@ -8,7 +8,7 @@
   "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
   "latest": {
     "kind": "other",
-    "at": "2026-12-10T02:43:58+09:00",
+    "at": "2026-12-11T02:09:07+09:00",
     "notice_url": "https://confluence.status.atlassian.com/incidents/bq2sgsvpwwvr"
   },
   "open": [],
@@ -23,5 +23,5 @@
   "change": null,
   "official_url": "https://confluence.status.atlassian.com/",
   "source_url": "https://confluence.status.atlassian.com/history.atom",
-  "checked_at": "2026-12-11T01:58:34+09:00"
+  "checked_at": "2026-12-11T02:28:35+09:00"
 }
