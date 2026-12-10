@@ -1,11 +1,11 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-10T16:59:33+09:00",
+  "generated_at": "2026-12-10T17:29:35+09:00",
   "id": "ana",
   "name": "ANA (システムメンテナンス)",
   "group": "domestic",
-  "status": "page_changed",
-  "status_reason": "変化あり:計画的な告知と見られる",
+  "status": "page_unchanged",
+  "status_reason": "前回から変化なし",
   "latest": {
     "kind": "unknown",
     "at": "2026-12-10",
@@ -19,15 +19,8 @@
   "counts": {
     "date_hits": 8
   },
-  "change": {
-    "kind": "planned",
-    "added_lines": 10,
-    "added_chars": 292,
-    "removed_lines": 20,
-    "changes_90min": 1,
-    "why": "計画の語 メンテナンス/メンテ / 未来の日付 4件"
-  },
+  "change": null,
   "official_url": "https://www.ana.co.jp/sys/main.html",
   "source_url": "https://www.ana.co.jp/sys/main.html",
-  "checked_at": "2026-12-10T16:59:20+09:00"
+  "checked_at": "2026-12-10T17:29:21+09:00"
 }
