@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-11T01:00:15+09:00",
+  "generated_at": "2026-12-11T01:29:33+09:00",
   "id": "dropbox",
   "name": "Dropbox (履歴)",
   "group": "saas",
@@ -23,5 +23,5 @@
   "change": null,
   "official_url": "https://status.dropbox.com/",
   "source_url": "https://status.dropbox.com/history.atom",
-  "checked_at": "2026-12-11T00:58:57+09:00"
+  "checked_at": "2026-12-11T01:28:38+09:00"
 }
