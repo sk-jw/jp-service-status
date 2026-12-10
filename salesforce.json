@@ -1,27 +1,34 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-10T13:29:34+09:00",
+  "generated_at": "2026-12-10T13:59:35+09:00",
   "id": "salesforce",
   "name": "Salesforce",
   "group": "saas",
-  "status": "recovered",
-  "status_reason": "復旧の掲載が最新",
+  "status": "incident",
+  "status_reason": "障害の掲載あり(復旧の掲載より新しい)",
   "latest": {
-    "kind": "resolved",
-    "at": "2026-12-09T12:17:38+09:00",
-    "notice_url": "https://status.salesforce.com/incidents/98623866"
+    "kind": "incident",
+    "at": "2026-12-10T11:16:22+09:00",
+    "notice_url": "https://status.salesforce.com/incidents/98200789"
   },
-  "open": [],
+  "open": [
+    {
+      "key": "https://status.salesforce.com/incidents/98200789",
+      "kind": "incident",
+      "at": "2026-12-10T11:16:22+09:00",
+      "notice_url": "https://status.salesforce.com/incidents/98200789"
+    }
+  ],
   "open_is_complete": false,
-  "tier": "information",
-  "tier_reason": "対処の要る掲載なし",
+  "tier": "exception",
+  "tier_reason": "公式が障害を掲載(重さの表記が無い情報源)",
   "next_scheduled": null,
   "counts": {
     "incident": 1,
-    "resolved": 55
+    "resolved": 57
   },
   "change": null,
   "official_url": "https://status.salesforce.com/",
   "source_url": "https://api.status.salesforce.com/v1/incidents",
-  "checked_at": "2026-12-09T13:58:27+09:00"
+  "checked_at": "2026-12-10T13:58:28+09:00"
 }
