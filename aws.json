@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-11T15:29:33+09:00",
+  "generated_at": "2026-12-11T15:59:33+09:00",
   "id": "aws",
   "name": "AWS (Service Status)",
   "group": "cloud",
@@ -22,5 +22,5 @@
   "change": null,
   "official_url": "https://health.aws.amazon.com/health/status",
   "source_url": "https://status.aws.amazon.com/data.json",
-  "checked_at": "2026-12-11T15:28:11+09:00"
+  "checked_at": "2026-12-11T15:58:11+09:00"
 }
