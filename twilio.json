@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-11T09:29:32+09:00",
+  "generated_at": "2026-12-11T09:59:33+09:00",
   "id": "twilio",
   "name": "Twilio (履歴)",
   "group": "infra",
@@ -26,5 +26,5 @@
   "change": null,
   "official_url": "https://status.twilio.com/",
   "source_url": "https://status.twilio.com/history.atom",
-  "checked_at": "2026-12-11T09:28:39+09:00"
+  "checked_at": "2026-12-11T09:58:40+09:00"
 }
