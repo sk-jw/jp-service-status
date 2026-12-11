@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-12T01:29:33+09:00",
+  "generated_at": "2026-12-12T01:59:34+09:00",
   "id": "jcom-notices",
   "name": "J:COM (お知らせ)",
   "group": "domestic",
@@ -31,5 +31,5 @@
   "change": null,
   "official_url": "https://notices.jcom.co.jp/",
   "source_url": "https://notices.jcom.co.jp/",
-  "checked_at": "2026-12-12T01:28:04+09:00"
+  "checked_at": "2026-12-12T01:58:04+09:00"
 }
