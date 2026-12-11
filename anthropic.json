@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-11T09:59:33+09:00",
+  "generated_at": "2026-12-11T10:29:33+09:00",
   "id": "anthropic",
   "name": "Anthropic (Claude)",
   "group": "ai",
@@ -8,7 +8,7 @@
   "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
   "latest": {
     "kind": "incident",
-    "at": "2026-12-11T09:52:35+09:00",
+    "at": "2026-12-11T10:17:31+09:00",
     "notice_url": "https://status.claude.com/incidents/ny2cxjf1b0hr"
   },
   "open": [],
@@ -22,5 +22,5 @@
   "change": null,
   "official_url": "https://status.anthropic.com/",
   "source_url": "https://status.anthropic.com/history.atom",
-  "checked_at": "2026-12-11T09:58:19+09:00"
+  "checked_at": "2026-12-11T10:28:20+09:00"
 }
