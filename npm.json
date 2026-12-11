@@ -1,15 +1,15 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-11T17:59:34+09:00",
+  "generated_at": "2026-12-11T18:30:01+09:00",
   "id": "npm",
   "name": "npm (履歴)",
   "group": "dev",
   "status": "history_only",
   "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
   "latest": {
-    "kind": "incident",
-    "at": "2026-11-08T00:05:04+09:00",
-    "notice_url": "https://status.npmjs.org/incidents/cc0t2r4403sy"
+    "kind": "other",
+    "at": "2026-12-11T18:21:41+09:00",
+    "notice_url": "https://status.npmjs.org/incidents/mt54q6hdbt5g"
   },
   "open": [],
   "open_is_complete": false,
@@ -17,11 +17,11 @@
   "tier_reason": "",
   "next_scheduled": null,
   "counts": {
-    "incident": 15,
+    "incident": 14,
     "maintenance": 1
   },
   "change": null,
   "official_url": "https://status.npmjs.org/",
   "source_url": "https://status.npmjs.org/history.atom",
-  "checked_at": "2026-12-11T17:58:44+09:00"
+  "checked_at": "2026-12-11T18:28:52+09:00"
 }
