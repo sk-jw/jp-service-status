@@ -1,15 +1,15 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-11T14:59:33+09:00",
+  "generated_at": "2026-12-11T15:29:33+09:00",
   "id": "cybozu-info",
   "name": "サイボウズ (お知らせ・メンテナンス)",
   "group": "domestic",
-  "status": "no_recent_notice",
-  "status_reason": "直近24時間に掲載なし",
+  "status": "notice_only",
+  "status_reason": "障害以外の掲載のみ",
   "latest": {
-    "kind": "maintenance",
-    "at": "2026-11-27T10:03:03+09:00",
-    "notice_url": "https://cs.cybozu.co.jp/2026/013794.html"
+    "kind": "other",
+    "at": "2026-12-11T15:00:02+09:00",
+    "notice_url": "https://cs.cybozu.co.jp/2026/013746.html"
   },
   "open": [],
   "open_is_complete": false,
@@ -18,11 +18,11 @@
   "next_scheduled": null,
   "counts": {
     "incident": 2,
-    "maintenance": 5,
+    "maintenance": 4,
     "resolved": 7
   },
   "change": null,
   "official_url": "https://cs.cybozu.co.jp/maintenance/",
   "source_url": "https://cs.cybozu.co.jp/information/rss.xml",
-  "checked_at": "2026-12-11T14:59:30+09:00"
+  "checked_at": "2026-12-11T15:29:30+09:00"
 }
