@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-11T08:59:34+09:00",
+  "generated_at": "2026-12-11T09:29:32+09:00",
   "id": "azure",
   "name": "Azure (Status)",
   "group": "cloud",
@@ -16,5 +16,5 @@
   "change": null,
   "official_url": "https://azure.status.microsoft/en-us/status/",
   "source_url": "https://azure.status.microsoft/en-us/status/feed/",
-  "checked_at": "2026-12-11T08:58:13+09:00"
+  "checked_at": "2026-12-11T09:28:13+09:00"
 }
