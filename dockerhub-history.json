@@ -1,15 +1,15 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-12T04:59:32+09:00",
+  "generated_at": "2026-12-12T05:29:34+09:00",
   "id": "dockerhub-history",
   "name": "Docker Hub (履歴)",
   "group": "dev",
   "status": "history_only",
   "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
   "latest": {
-    "kind": "other",
-    "at": "2026-12-11T17:18:01+09:00",
-    "notice_url": "https://www.dockerstatus.com/incidents/01M9H3BY4CNZA2EE81TMDGBV6C"
+    "kind": "incident",
+    "at": "2026-12-12T05:17:31+09:00",
+    "notice_url": "https://www.dockerstatus.com/incidents/01M9KC1X3Z86YMGS7KVGSGKAMM"
   },
   "open": [],
   "open_is_complete": false,
@@ -17,11 +17,11 @@
   "tier_reason": "",
   "next_scheduled": null,
   "counts": {
-    "incident": 2,
+    "incident": 3,
     "maintenance": 3
   },
   "change": null,
   "official_url": "https://www.dockerstatus.com/",
   "source_url": "https://www.dockerstatus.com/history.atom",
-  "checked_at": "2026-12-12T04:58:30+09:00"
+  "checked_at": "2026-12-12T05:28:32+09:00"
 }
