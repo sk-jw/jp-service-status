@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-12T05:59:33+09:00",
+  "generated_at": "2026-12-12T06:29:33+09:00",
   "id": "etax",
   "name": "e-Tax (お知らせ)",
   "group": "domestic",
@@ -16,5 +16,5 @@
   "change": null,
   "official_url": "https://www.e-tax.nta.go.jp/topics/index.htm",
   "source_url": "https://www.e-tax.nta.go.jp/topics/index.htm",
-  "checked_at": "2026-12-12T05:59:09+09:00"
+  "checked_at": "2026-12-12T06:29:09+09:00"
 }
