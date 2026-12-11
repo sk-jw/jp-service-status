@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-12T04:29:39+09:00",
+  "generated_at": "2026-12-12T04:59:32+09:00",
   "id": "openai",
   "name": "OpenAI (現在の状態)",
   "group": "ai",
@@ -16,5 +16,5 @@
   "change": null,
   "official_url": "https://status.openai.com/",
   "source_url": "https://status.openai.com/api/v2/summary.json",
-  "checked_at": "2026-12-12T04:28:33+09:00"
+  "checked_at": "2026-12-12T04:58:26+09:00"
 }
