@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-12T20:00:17+09:00",
+  "generated_at": "2026-12-12T20:30:12+09:00",
   "id": "monex",
   "name": "マネックス証券 (システムメンテナンス)",
   "group": "domestic",
@@ -22,5 +22,5 @@
   "change": null,
   "official_url": "https://mst.monex.co.jp/mst/servlet/ITS/ucu/MaintenanceAnnounceGST",
   "source_url": "https://mst.monex.co.jp/mst/servlet/ITS/ucu/MaintenanceAnnounceGST",
-  "checked_at": "2026-12-12T19:59:57+09:00"
+  "checked_at": "2026-12-12T20:29:57+09:00"
 }
