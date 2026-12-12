@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-12T18:59:32+09:00",
+  "generated_at": "2026-12-12T19:29:53+09:00",
   "id": "jreast-kanto",
   "name": "JR東日本 (関東エリアの運行情報)",
   "group": "domestic",
@@ -29,5 +29,5 @@
   },
   "official_url": "https://traininfo.jreast.co.jp/train_info/kanto.aspx",
   "source_url": "https://traininfo.jreast.co.jp/train_info/kanto.aspx",
-  "checked_at": "2026-12-12T18:59:22+09:00"
+  "checked_at": "2026-12-12T19:29:43+09:00"
 }

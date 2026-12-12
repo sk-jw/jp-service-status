@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-12T18:59:32+09:00",
+  "generated_at": "2026-12-12T19:29:53+09:00",
   "id": "cloudflare-history",
   "name": "Cloudflare (履歴)",
   "group": "infra",
@@ -21,5 +21,5 @@
   "change": null,
   "official_url": "https://www.cloudflarestatus.com/",
   "source_url": "https://www.cloudflarestatus.com/history.atom",
-  "checked_at": "2026-12-12T18:58:21+09:00"
+  "checked_at": "2026-12-12T19:28:41+09:00"
 }
