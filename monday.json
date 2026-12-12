@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-12T18:29:34+09:00",
+  "generated_at": "2026-12-12T18:59:32+09:00",
   "id": "monday",
   "name": "monday.com (履歴)",
   "group": "saas",
@@ -23,5 +23,5 @@
   "change": null,
   "official_url": "https://status.monday.com/",
   "source_url": "https://status.monday.com/history.atom",
-  "checked_at": "2026-12-12T18:29:08+09:00"
+  "checked_at": "2026-12-12T18:59:06+09:00"
 }

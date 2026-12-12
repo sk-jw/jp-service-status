@@ -1,26 +1,29 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-12T18:29:34+09:00",
+  "generated_at": "2026-12-12T18:59:32+09:00",
   "id": "sbisec",
   "name": "SBI証券 (臨時メンテナンス)",
   "group": "domestic",
-  "status": "page_unchanged",
-  "status_reason": "前回から変化なし",
-  "latest": {
-    "kind": "unknown",
-    "at": "2026-12-04",
-    "notice_url": "https://www.sbisec.co.jp/ETGate/WPLETmgR001Control?OutSide=on&getFlg=on&burl=search_home&cat1=home&cat2=none&dir=info&file=home_info_maintenance.html"
-  },
+  "status": "page_changed",
+  "status_reason": "変化あり:計画的な告知と見られる",
+  "latest": null,
   "open": [],
   "open_is_complete": false,
   "tier": "information",
   "tier_reason": "対処の要る掲載なし",
   "next_scheduled": null,
   "counts": {
-    "date_hits": 1
+    "date_hits": 0
   },
-  "change": null,
+  "change": {
+    "kind": "planned",
+    "added_lines": 9,
+    "added_chars": 340,
+    "removed_lines": 373,
+    "changes_90min": 1,
+    "why": "計画の語 メンテナンス/メンテ"
+  },
   "official_url": "https://www.sbisec.co.jp/ETGate/WPLETmgR001Control?OutSide=on&getFlg=on&burl=search_home&cat1=home&cat2=none&dir=info&file=home_info_maintenance.html",
   "source_url": "https://www.sbisec.co.jp/ETGate/WPLETmgR001Control?OutSide=on&getFlg=on&burl=search_home&cat1=home&cat2=none&dir=info&file=home_info_maintenance.html",
-  "checked_at": "2026-12-12T18:29:11+09:00"
+  "checked_at": "2026-12-12T18:59:09+09:00"
 }
