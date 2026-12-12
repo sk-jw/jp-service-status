@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-12T13:30:12+09:00",
+  "generated_at": "2026-12-12T14:00:11+09:00",
   "id": "github",
   "name": "GitHub (参考)",
   "group": "reference",
@@ -22,5 +22,5 @@
   "change": null,
   "official_url": "https://www.githubstatus.com/",
   "source_url": "https://www.githubstatus.com/history.atom",
-  "checked_at": "2026-12-12T13:28:54+09:00"
+  "checked_at": "2026-12-12T13:58:54+09:00"
 }
