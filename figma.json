@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-12T16:29:51+09:00",
+  "generated_at": "2026-12-12T16:59:33+09:00",
   "id": "figma",
   "name": "Figma (履歴)",
   "group": "saas",
@@ -27,5 +27,5 @@
   "change": null,
   "official_url": "https://status.figma.com/",
   "source_url": "https://status.figma.com/history.atom",
-  "checked_at": "2026-12-12T16:28:59+09:00"
+  "checked_at": "2026-12-12T16:58:42+09:00"
 }

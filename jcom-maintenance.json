@@ -1,26 +1,33 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-12T16:29:51+09:00",
+  "generated_at": "2026-12-12T16:59:33+09:00",
   "id": "jcom-maintenance",
   "name": "J:COM (障害・メンテナンス情報)",
   "group": "domestic",
-  "status": "page_unchanged",
-  "status_reason": "前回から変化なし",
+  "status": "page_changed",
+  "status_reason": "変化あり:障害の疑い(中身は公式ページで確認)",
   "latest": {
     "kind": "unknown",
-    "at": "2026-12-11",
+    "at": "2026-12-12",
     "notice_url": "https://information.myjcom.jp/maintenance_outage/"
   },
   "open": [],
   "open_is_complete": false,
-  "tier": "information",
-  "tier_reason": "対処の要る掲載なし",
+  "tier": "warning",
+  "tier_reason": "変化はあるが、障害かどうかは未確認",
   "next_scheduled": null,
   "counts": {
-    "date_hits": 32
+    "date_hits": 102
   },
-  "change": null,
+  "change": {
+    "kind": "incident_suspect",
+    "added_lines": 52,
+    "added_chars": 1605,
+    "removed_lines": 19,
+    "changes_90min": 1,
+    "why": "障害を示す言い回し ご利用しづらい/利用できない / 障害の語 障害 / 計画の語 メンテナンス/メンテ / 未来の日付 4件 / 当日以前の日付 6件"
+  },
   "official_url": "https://information.myjcom.jp/maintenance_outage/",
   "source_url": "https://information.myjcom.jp/maintenance_outage/",
-  "checked_at": "2026-12-12T16:28:06+09:00"
+  "checked_at": "2026-12-12T16:58:06+09:00"
 }
