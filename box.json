@@ -1,31 +1,27 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-12T17:59:52+09:00",
+  "generated_at": "2026-12-12T18:29:34+09:00",
   "id": "box",
   "name": "Box (履歴)",
   "group": "saas",
   "status": "history_only",
   "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
   "latest": {
-    "kind": "incident",
-    "at": "2026-11-21T04:40:32+09:00",
-    "notice_url": "https://status.box.com/incidents/0ssj5ngcpqhs"
+    "kind": "maintenance",
+    "at": "2026-12-12T18:00:07+09:00",
+    "notice_url": "https://status.box.com/incidents/kcf3q2d58y3x"
   },
   "open": [],
   "open_is_complete": false,
   "tier": "",
   "tier_reason": "",
-  "next_scheduled": {
-    "at": "2026-12-12T18:00:00+09:00",
-    "url": "https://status.box.com/incidents/kcf3q2d58y3x"
-  },
+  "next_scheduled": null,
   "counts": {
     "incident": 23,
-    "maintenance": 2,
-    "scheduled": 1
+    "maintenance": 2
   },
   "change": null,
   "official_url": "https://status.box.com/",
   "source_url": "https://status.box.com/history.atom",
-  "checked_at": "2026-12-12T17:58:55+09:00"
+  "checked_at": "2026-12-12T18:28:37+09:00"
 }
