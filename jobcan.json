@@ -1,26 +1,20 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-13T13:59:34+09:00",
+  "generated_at": "2026-12-13T14:30:33+09:00",
   "id": "jobcan",
   "name": "ジョブカン (稼働状況)",
   "group": "domestic",
-  "status": "incident",
-  "status_reason": "障害の掲載あり(復旧の掲載より新しい)",
-  "latest": {
-    "kind": "incident",
-    "at": "2026-12-13T13:59:28+09:00",
-    "notice_url": "https://all.jobcan.ne.jp/systemstatus/"
-  },
+  "status": "no_open_issue",
+  "status_reason": "公式が「進行中の事象なし」と出している",
+  "latest": null,
   "open": [],
   "open_is_complete": true,
-  "tier": "exception",
-  "tier_reason": "公式が障害を掲載(重さの表記が無い情報源)",
+  "tier": "information",
+  "tier_reason": "対処の要る掲載なし",
   "next_scheduled": null,
-  "counts": {
-    "incident": 2
-  },
+  "counts": {},
   "change": null,
   "official_url": "https://all.jobcan.ne.jp/systemstatus/",
   "source_url": "https://all.jobcan.ne.jp/wp-json/api/v1/systemstatus/html",
-  "checked_at": "2026-12-13T13:59:27+09:00"
+  "checked_at": "2026-12-13T14:30:26+09:00"
 }
