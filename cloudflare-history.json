@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-15T02:59:33+09:00",
+  "generated_at": "2026-12-15T03:29:35+09:00",
   "id": "cloudflare-history",
   "name": "Cloudflare (履歴)",
   "group": "infra",
@@ -8,22 +8,22 @@
   "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
   "latest": {
     "kind": "other",
-    "at": "2026-12-15T02:58:14+09:00",
-    "notice_url": "https://www.cloudflarestatus.com/incidents/s6llvj0j56jq"
+    "at": "2026-12-15T03:00:19+09:00",
+    "notice_url": "https://www.cloudflarestatus.com/incidents/rjv72moeuff7"
   },
   "open": [],
   "open_is_complete": false,
   "tier": "",
   "tier_reason": "",
   "next_scheduled": {
-    "at": "2026-12-15T03:00:00+09:00",
-    "url": "https://www.cloudflarestatus.com/incidents/rjv72moeuff7"
+    "at": "2026-12-15T09:00:00+09:00",
+    "url": "https://www.cloudflarestatus.com/incidents/879a31fnxoe4"
   },
   "counts": {
-    "scheduled": 22
+    "scheduled": 20
   },
   "change": null,
   "official_url": "https://www.cloudflarestatus.com/",
   "source_url": "https://www.cloudflarestatus.com/history.atom",
-  "checked_at": "2026-12-15T02:58:21+09:00"
+  "checked_at": "2026-12-15T03:28:22+09:00"
 }
