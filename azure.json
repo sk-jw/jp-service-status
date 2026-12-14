@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-15T00:29:35+09:00",
+  "generated_at": "2026-12-15T00:59:34+09:00",
   "id": "azure",
   "name": "Azure (Status)",
   "group": "cloud",
@@ -8,7 +8,7 @@
   "status_reason": "障害以外の掲載のみ",
   "latest": {
     "kind": "other",
-    "at": "2026-12-14T23:33:56+09:00",
+    "at": "2026-12-15T00:46:22+09:00",
     "notice_url": "https://azure.status.microsoft/en-us/status/"
   },
   "open": [],
@@ -20,5 +20,5 @@
   "change": null,
   "official_url": "https://azure.status.microsoft/en-us/status/",
   "source_url": "https://azure.status.microsoft/en-us/status/feed/",
-  "checked_at": "2026-12-15T00:28:13+09:00"
+  "checked_at": "2026-12-15T00:58:13+09:00"
 }
