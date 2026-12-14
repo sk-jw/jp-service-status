@@ -1,14 +1,14 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-14T10:30:11+09:00",
+  "generated_at": "2026-12-14T10:59:33+09:00",
   "id": "cybozu-trouble",
   "name": "サイボウズ (クラウド製品の障害情報)",
   "group": "domestic",
-  "status": "no_recent_notice",
-  "status_reason": "直近24時間に掲載なし",
+  "status": "recovered",
+  "status_reason": "復旧の掲載が最新",
   "latest": {
     "kind": "resolved",
-    "at": "2026-12-12T16:09:54+09:00",
+    "at": "2026-12-14T10:37:57+09:00",
     "notice_url": "https://cs.cybozu.co.jp/2026/013800.html"
   },
   "open": [],
@@ -23,5 +23,5 @@
   "change": null,
   "official_url": "https://cs.cybozu.co.jp/trouble/",
   "source_url": "https://cs.cybozu.co.jp/information/trouble/product_cloud/rss.xml",
-  "checked_at": "2026-12-14T10:30:06+09:00"
+  "checked_at": "2026-12-14T10:59:28+09:00"
 }
