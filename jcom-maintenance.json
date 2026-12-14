@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-14T18:29:33+09:00",
+  "generated_at": "2026-12-14T18:59:36+09:00",
   "id": "jcom-maintenance",
   "name": "J:COM (障害・メンテナンス情報)",
   "group": "domestic",
@@ -21,13 +21,13 @@
   },
   "change": {
     "kind": "incident_suspect",
-    "added_lines": 54,
-    "added_chars": 1764,
-    "removed_lines": 15,
-    "changes_90min": 2,
-    "why": "障害を示す言い回し ご利用しづらい/利用できない / 障害の語 障害 / 計画の語 メンテナンス/メンテ / 未来の日付 5件 / 当日以前の日付 10件"
+    "added_lines": 3,
+    "added_chars": 68,
+    "removed_lines": 6,
+    "changes_90min": 3,
+    "why": "計画の語 メンテナンス/メンテ / 90分以内に3回変化"
   },
   "official_url": "https://information.myjcom.jp/maintenance_outage/",
   "source_url": "https://information.myjcom.jp/maintenance_outage/",
-  "checked_at": "2026-12-14T18:28:06+09:00"
+  "checked_at": "2026-12-14T18:58:06+09:00"
 }
