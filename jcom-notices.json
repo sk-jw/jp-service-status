@@ -1,28 +1,21 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-15T15:18:07+09:00",
+  "generated_at": "2026-12-15T15:28:03+09:00",
   "id": "jcom-notices",
   "name": "J:COM (お知らせ)",
   "group": "domestic",
-  "status": "incident",
-  "status_reason": "障害の掲載あり(復旧の掲載より新しい)",
-  "checked_at": "2026-12-15T14:58:01+09:00",
+  "status": "no_recent_notice",
+  "status_reason": "直近24時間に掲載なし",
+  "checked_at": "2026-12-15T15:28:01+09:00",
   "latest": {
     "kind": "incident",
     "at": "2026-12-14T15:22:35+09:00",
     "notice_url": "https://notices.jcom.co.jp/notice/95284.html"
   },
-  "open": [
-    {
-      "key": "https://notices.jcom.co.jp/notice/95284.html",
-      "kind": "incident",
-      "at": "2026-12-14T15:22:35+09:00",
-      "notice_url": "https://notices.jcom.co.jp/notice/95284.html"
-    }
-  ],
+  "open": [],
   "open_is_complete": false,
-  "tier": "exception",
-  "tier_reason": "公式が障害を掲載(重さの表記が無い情報源)",
+  "tier": "information",
+  "tier_reason": "対処の要る掲載なし",
   "next_scheduled": null,
   "counts": {
     "incident": 37,

@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-15T15:18:07+09:00",
+  "generated_at": "2026-12-15T15:28:03+09:00",
   "notice": "公式ページの事実(状態・日時・URL)だけを載せています。題名と本文は各公式ページでご確認ください。",
   "coverage": {
     "expected_interval_min": 30,
@@ -38,7 +38,7 @@
       "group": "domestic",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-15T14:58:01+09:00",
+      "checked_at": "2026-12-15T15:28:01+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-11-16T00:00:00+09:00",
@@ -60,25 +60,18 @@
       "id": "jcom-notices",
       "name": "J:COM (お知らせ)",
       "group": "domestic",
-      "status": "incident",
-      "status_reason": "障害の掲載あり(復旧の掲載より新しい)",
-      "checked_at": "2026-12-15T14:58:01+09:00",
+      "status": "no_recent_notice",
+      "status_reason": "直近24時間に掲載なし",
+      "checked_at": "2026-12-15T15:28:01+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-12-14T15:22:35+09:00",
         "notice_url": "https://notices.jcom.co.jp/notice/95284.html"
       },
-      "open": [
-        {
-          "key": "https://notices.jcom.co.jp/notice/95284.html",
-          "kind": "incident",
-          "at": "2026-12-14T15:22:35+09:00",
-          "notice_url": "https://notices.jcom.co.jp/notice/95284.html"
-        }
-      ],
+      "open": [],
       "open_is_complete": false,
-      "tier": "exception",
-      "tier_reason": "公式が障害を掲載(重さの表記が無い情報源)",
+      "tier": "information",
+      "tier_reason": "対処の要る掲載なし",
       "next_scheduled": null,
       "counts": {
         "incident": 37,
@@ -163,7 +156,7 @@
       "group": "cloud",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-15T15:18:01+09:00",
+      "checked_at": "2026-12-15T15:28:01+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-03-02T14:56:27+09:00",
@@ -229,7 +222,7 @@
       "group": "reference",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-15T15:18:02+09:00",
+      "checked_at": "2026-12-15T15:28:02+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-12-14T06:00:32+09:00",
@@ -277,7 +270,7 @@
       "group": "ai",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-15T15:18:02+09:00",
+      "checked_at": "2026-12-15T15:28:02+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-12-11T10:17:31+09:00",
@@ -400,7 +393,7 @@
       "group": "ai",
       "status": "incident",
       "status_reason": "障害の掲載あり(復旧の掲載より新しい)",
-      "checked_at": "2026-12-15T15:18:02+09:00",
+      "checked_at": "2026-12-15T15:28:02+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-12-15T10:35:11+09:00",
@@ -431,10 +424,10 @@
       "group": "infra",
       "status": "incident",
       "status_reason": "障害の掲載あり(復旧の掲載より新しい)",
-      "checked_at": "2026-12-15T15:18:03+09:00",
+      "checked_at": "2026-12-15T15:28:03+09:00",
       "latest": {
         "kind": "incident",
-        "at": "2026-12-15T15:17:53+09:00",
+        "at": "2026-12-15T15:18:23+09:00",
         "notice_url": "https://www.cloudflarestatus.com/"
       },
       "open": [],
@@ -447,7 +440,7 @@
       },
       "counts": {
         "incident": 46,
-        "maintenance": 62,
+        "maintenance": 61,
         "scheduled": 18
       },
       "change": null,
@@ -460,7 +453,7 @@
       "group": "saas",
       "status": "incident",
       "status_reason": "障害の掲載あり(復旧の掲載より新しい)",
-      "checked_at": "2026-12-15T15:18:03+09:00",
+      "checked_at": "2026-12-15T15:28:03+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-12-15T08:31:37+09:00",
