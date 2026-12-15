@@ -20,6 +20,7 @@
       "unknown": "取得できなかった、または読み取れなかった"
     },
     "status_reason": "その判定にした理由(日本語)",
+    "checked_at": "最後に見に行った時刻(JST)",
     "latest": "直近の掲載。kind(incident/resolved/maintenance/other)・at(JST)・notice_url",
     "open": "いま開いている事象。公式が事象ごとの URL を出している情報源だけ入る。key(事象の鍵=掲載の URL)・kind・at(JST)・notice_url。空のときは情報源ごと1件として扱っている",
     "tier": "イベントの段。exception(例外=正常に運用できていない)・warning(警告=注意が必要)・information(情報=対処不要)。ITIL 4 のイベントの3種類に合わせたもの。履歴だけの情報源は空",
@@ -29,8 +30,7 @@
     "counts": "情報源から読めた件数の内訳",
     "change": "変化検知の情報源のみ。kind(incident_suspect/planned/planned_suspect/unclear)と why(根拠)",
     "official_url": "公式の掲載ページ",
-    "source_url": "こちらが読んでいる口(フィード・JSON・HTML)",
-    "checked_at": "最後に見に行った時刻(JST)"
+    "source_url": "こちらが読んでいる口(フィード・JSON・HTML)"
   },
   "断り": [
     "「正常」という状態は置いていません。掲載が無いことと、サービスが動いていることは別です。",

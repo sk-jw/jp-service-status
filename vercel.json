@@ -1,11 +1,12 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-15T11:29:34+09:00",
+  "generated_at": "2026-12-15T11:48:01+09:00",
   "id": "vercel",
   "name": "Vercel (履歴)",
   "group": "dev",
   "status": "history_only",
   "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
+  "checked_at": "2026-12-15T11:46:23+09:00",
   "latest": {
     "kind": "incident",
     "at": "2026-12-02T04:00:00+09:00",
@@ -21,6 +22,5 @@
   },
   "change": null,
   "official_url": "https://www.vercel-status.com/",
-  "source_url": "https://www.vercel-status.com/history.atom",
-  "checked_at": "2026-12-15T11:28:45+09:00"
+  "source_url": "https://www.vercel-status.com/history.atom"
 }

@@ -1,11 +1,12 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-15T11:29:34+09:00",
+  "generated_at": "2026-12-15T11:48:01+09:00",
   "id": "elevenlabs",
   "name": "ElevenLabs (現在の状態)",
   "group": "ai",
   "status": "no_open_issue",
   "status_reason": "公式が「進行中の事象なし」と出している",
+  "checked_at": "2026-12-15T11:46:26+09:00",
   "latest": null,
   "open": [],
   "open_is_complete": true,
@@ -15,6 +16,5 @@
   "counts": {},
   "change": null,
   "official_url": "https://status.elevenlabs.io/",
-  "source_url": "https://status.elevenlabs.io/api/v2/summary.json",
-  "checked_at": "2026-12-15T11:28:54+09:00"
+  "source_url": "https://status.elevenlabs.io/api/v2/summary.json"
 }

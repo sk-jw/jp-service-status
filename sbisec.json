@@ -1,11 +1,12 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-15T11:29:34+09:00",
+  "generated_at": "2026-12-15T11:48:01+09:00",
   "id": "sbisec",
   "name": "SBI証券 (臨時メンテナンス)",
   "group": "domestic",
   "status": "page_unchanged",
   "status_reason": "前回から変化なし",
+  "checked_at": "2026-12-15T11:46:29+09:00",
   "latest": {
     "kind": "unknown",
     "at": "2026-12-04",
@@ -21,6 +22,5 @@
   },
   "change": null,
   "official_url": "https://www.sbisec.co.jp/ETGate/WPLETmgR001Control?OutSide=on&getFlg=on&burl=search_home&cat1=home&cat2=none&dir=info&file=home_info_maintenance.html",
-  "source_url": "https://www.sbisec.co.jp/ETGate/WPLETmgR001Control?OutSide=on&getFlg=on&burl=search_home&cat1=home&cat2=none&dir=info&file=home_info_maintenance.html",
-  "checked_at": "2026-12-15T11:29:10+09:00"
+  "source_url": "https://www.sbisec.co.jp/ETGate/WPLETmgR001Control?OutSide=on&getFlg=on&burl=search_home&cat1=home&cat2=none&dir=info&file=home_info_maintenance.html"
 }

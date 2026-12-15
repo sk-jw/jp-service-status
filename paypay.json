@@ -1,11 +1,12 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-15T11:29:34+09:00",
+  "generated_at": "2026-12-15T11:48:01+09:00",
   "id": "paypay",
   "name": "PayPay",
   "group": "domestic",
   "status": "no_recent_notice",
   "status_reason": "直近24時間に掲載なし",
+  "checked_at": "2026-12-15T11:46:13+09:00",
   "latest": {
     "kind": "other",
     "at": "2026-12-14T10:00:00+09:00",
@@ -21,6 +22,5 @@
   },
   "change": null,
   "official_url": "https://paypay.ne.jp/notice/",
-  "source_url": "https://paypay.ne.jp/notice/feed/",
-  "checked_at": "2026-12-15T11:28:02+09:00"
+  "source_url": "https://paypay.ne.jp/notice/feed/"
 }
