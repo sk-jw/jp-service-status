@@ -1,16 +1,16 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-15T17:18:03+09:00",
+  "generated_at": "2026-12-15T17:48:07+09:00",
   "id": "cybozu-info",
   "name": "サイボウズ (お知らせ・メンテナンス)",
   "group": "domestic",
   "status": "recovered",
   "status_reason": "復旧の掲載が最新",
-  "checked_at": "2026-12-15T17:08:15+09:00",
+  "checked_at": "2026-12-15T17:48:06+09:00",
   "latest": {
     "kind": "resolved",
-    "at": "2026-12-15T10:18:29+09:00",
-    "notice_url": "https://cs.cybozu.co.jp/2026/013803.html"
+    "at": "2026-12-15T17:07:19+09:00",
+    "notice_url": "https://cs.cybozu.co.jp/2026/013802.html"
   },
   "open": [],
   "open_is_complete": false,
