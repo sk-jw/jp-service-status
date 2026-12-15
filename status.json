@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-15T15:28:03+09:00",
+  "generated_at": "2026-12-15T15:29:31+09:00",
   "notice": "公式ページの事実(状態・日時・URL)だけを載せています。題名と本文は各公式ページでご確認ください。",
   "coverage": {
     "expected_interval_min": 30,
@@ -350,7 +350,7 @@
       "group": "game",
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
-      "checked_at": "2026-12-15T14:58:05+09:00",
+      "checked_at": "2026-12-15T15:29:31+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": true,
@@ -484,7 +484,7 @@
       "group": "dev",
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
-      "checked_at": "2026-12-15T14:58:05+09:00",
+      "checked_at": "2026-12-15T15:29:31+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": true,
