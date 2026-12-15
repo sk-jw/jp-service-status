@@ -1,12 +1,12 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-15T19:08:03+09:00",
+  "generated_at": "2026-12-15T19:18:13+09:00",
   "id": "paypay",
   "name": "PayPay",
   "group": "domestic",
   "status": "no_recent_notice",
   "status_reason": "直近24時間に掲載なし",
-  "checked_at": "2026-12-15T18:48:01+09:00",
+  "checked_at": "2026-12-15T19:18:01+09:00",
   "latest": {
     "kind": "other",
     "at": "2026-12-14T10:00:00+09:00",
