@@ -1,12 +1,12 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-15T12:38:03+09:00",
+  "generated_at": "2026-12-15T12:48:21+09:00",
   "id": "monday",
   "name": "monday.com (履歴)",
   "group": "saas",
   "status": "history_only",
   "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-  "checked_at": "2026-12-15T11:46:29+09:00",
+  "checked_at": "2026-12-15T12:48:15+09:00",
   "latest": {
     "kind": "incident",
     "at": "2026-12-10T21:22:11+09:00",
