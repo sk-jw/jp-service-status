@@ -1,12 +1,12 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-16T13:48:03+09:00",
+  "generated_at": "2026-12-16T13:58:09+09:00",
   "id": "dockerhub-history",
   "name": "Docker Hub (履歴)",
   "group": "dev",
   "status": "history_only",
   "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-  "checked_at": "2026-12-16T12:58:03+09:00",
+  "checked_at": "2026-12-16T13:58:04+09:00",
   "latest": {
     "kind": "incident",
     "at": "2026-12-12T06:53:37+09:00",
