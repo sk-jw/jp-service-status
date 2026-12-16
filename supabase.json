@@ -1,21 +1,21 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-16T22:48:03+09:00",
+  "generated_at": "2026-12-16T23:08:07+09:00",
   "id": "supabase",
   "name": "Supabase (現在の状態)",
   "group": "dev",
-  "status": "no_recent_notice",
-  "status_reason": "直近24時間に掲載なし",
-  "checked_at": "2026-12-16T22:28:15+09:00",
+  "status": "maintenance",
+  "status_reason": "メンテナンスの掲載あり",
+  "checked_at": "2026-12-16T23:08:03+09:00",
   "latest": {
     "kind": "maintenance",
-    "at": "2026-12-05T10:12:04+09:00",
+    "at": "2026-12-16T23:00:01+09:00",
     "notice_url": "https://status.supabase.com/scheduled-maintenances/01M91W478BV218GSZ605K3S1KW"
   },
   "open": [],
   "open_is_complete": true,
   "tier": "information",
-  "tier_reason": "対処の要る掲載なし",
+  "tier_reason": "メンテナンスの掲載",
   "next_scheduled": null,
   "counts": {
     "maintenance": 1
