@@ -1,29 +1,36 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-17T01:18:04+09:00",
+  "generated_at": "2026-12-17T01:28:09+09:00",
   "id": "cloudflare",
   "name": "Cloudflare (現在の状態)",
   "group": "infra",
   "status": "incident",
   "status_reason": "障害の掲載あり(復旧の掲載より新しい)",
-  "checked_at": "2026-12-17T01:18:03+09:00",
+  "checked_at": "2026-12-17T01:28:04+09:00",
   "latest": {
     "kind": "incident",
-    "at": "2026-12-17T01:14:53+09:00",
-    "notice_url": "https://www.cloudflarestatus.com/"
+    "at": "2026-12-17T01:21:20+09:00",
+    "notice_url": "https://www.cloudflarestatus.com/incidents/228mnyxy3xlo"
   },
-  "open": [],
+  "open": [
+    {
+      "key": "https://www.cloudflarestatus.com/incidents/228mnyxy3xlo",
+      "kind": "incident",
+      "at": "2026-12-17T01:21:20+09:00",
+      "notice_url": "https://www.cloudflarestatus.com/incidents/228mnyxy3xlo"
+    }
+  ],
   "open_is_complete": true,
-  "tier": "warning",
-  "tier_reason": "影響は軽微で、公式は様子見(monitoring)に入っている",
+  "tier": "exception",
+  "tier_reason": "影響は軽微だが、原因調査中・特定済みでまだ戻っていない",
   "next_scheduled": {
     "at": "2026-12-17T01:30:00+09:00",
     "url": "https://www.cloudflarestatus.com/incidents/tolvqiao2qz4"
   },
   "counts": {
-    "incident": 43,
-    "maintenance": 51,
-    "scheduled": 11
+    "incident": 44,
+    "maintenance": 50,
+    "scheduled": 10
   },
   "change": null,
   "official_url": "https://www.cloudflarestatus.com/",
