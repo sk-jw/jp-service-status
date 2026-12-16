@@ -1,15 +1,15 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-17T00:08:03+09:00",
+  "generated_at": "2026-12-17T00:28:04+09:00",
   "id": "jcom-maintenance",
   "name": "J:COM (障害・メンテナンス情報)",
   "group": "domestic",
   "status": "page_unchanged",
   "status_reason": "前回から変化なし",
-  "checked_at": "2026-12-16T23:28:01+09:00",
+  "checked_at": "2026-12-17T00:28:01+09:00",
   "latest": {
     "kind": "unknown",
-    "at": "2026-12-16",
+    "at": "2026-12-17",
     "notice_url": "https://information.myjcom.jp/maintenance_outage/"
   },
   "open": [],
