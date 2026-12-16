@@ -1,16 +1,16 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-16T23:28:04+09:00",
+  "generated_at": "2026-12-16T23:38:19+09:00",
   "id": "supabase-history",
   "name": "Supabase (履歴)",
   "group": "dev",
   "status": "history_only",
   "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-  "checked_at": "2026-12-16T22:28:15+09:00",
+  "checked_at": "2026-12-16T23:38:09+09:00",
   "latest": {
     "kind": "maintenance",
-    "at": "2026-12-16T09:00:01+09:00",
-    "notice_url": "https://status.supabase.com/incidents/01M91W0YN2M2B5SZX0X291FMY4"
+    "at": "2026-12-16T23:00:01+09:00",
+    "notice_url": "https://status.supabase.com/incidents/01M91W478BV218GSZ605K3S1KW"
   },
   "open": [],
   "open_is_complete": false,
