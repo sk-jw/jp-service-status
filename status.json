@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-17T21:38:06+09:00",
+  "generated_at": "2026-12-17T21:48:04+09:00",
   "notice": "公式ページの事実(状態・日時・URL)だけを載せています。題名と本文は各公式ページでご確認ください。",
   "coverage": {
     "expected_interval_min": 30,
@@ -156,7 +156,7 @@
       "group": "cloud",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-17T21:38:01+09:00",
+      "checked_at": "2026-12-17T21:48:01+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-03-02T14:56:27+09:00",
@@ -222,7 +222,7 @@
       "group": "reference",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-17T21:38:01+09:00",
+      "checked_at": "2026-12-17T21:48:01+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-12-17T06:48:33+09:00",
@@ -270,7 +270,7 @@
       "group": "ai",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-17T21:38:02+09:00",
+      "checked_at": "2026-12-17T21:48:02+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-12-11T10:17:31+09:00",
@@ -412,23 +412,30 @@
       "group": "infra",
       "status": "incident",
       "status_reason": "障害の掲載あり(復旧の掲載より新しい)",
-      "checked_at": "2026-12-17T21:28:04+09:00",
+      "checked_at": "2026-12-17T21:48:02+09:00",
       "latest": {
         "kind": "incident",
-        "at": "2026-12-17T21:20:46+09:00",
+        "at": "2026-12-17T21:47:16+09:00",
         "notice_url": "https://www.cloudflarestatus.com/"
       },
-      "open": [],
+      "open": [
+        {
+          "key": "https://www.cloudflarestatus.com/incidents/yjleq6nkou95",
+          "kind": "incident",
+          "at": "2026-12-17T21:29:54+09:00",
+          "notice_url": "https://www.cloudflarestatus.com/incidents/yjleq6nkou95"
+        }
+      ],
       "open_is_complete": true,
-      "tier": "warning",
-      "tier_reason": "影響は軽微で、公式は様子見(monitoring)に入っている",
+      "tier": "exception",
+      "tier_reason": "影響は軽微だが、原因調査中・特定済みでまだ戻っていない",
       "next_scheduled": {
         "at": "2026-12-18T03:30:00+09:00",
         "url": "https://www.cloudflarestatus.com/incidents/3j39t7vna3py"
       },
       "counts": {
-        "incident": 39,
-        "maintenance": 52,
+        "incident": 41,
+        "maintenance": 51,
         "scheduled": 14
       },
       "change": null,
@@ -441,7 +448,7 @@
       "group": "saas",
       "status": "incident",
       "status_reason": "障害の掲載あり(復旧の掲載より新しい)",
-      "checked_at": "2026-12-17T21:28:04+09:00",
+      "checked_at": "2026-12-17T21:48:02+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-12-17T11:18:21+09:00",
@@ -472,7 +479,7 @@
       "group": "dev",
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
-      "checked_at": "2026-12-17T21:18:01+09:00",
+      "checked_at": "2026-12-17T21:48:02+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": true,
@@ -741,17 +748,17 @@
       "group": "dev",
       "status": "incident",
       "status_reason": "障害の掲載あり(復旧の掲載より新しい)",
-      "checked_at": "2026-12-17T21:18:01+09:00",
+      "checked_at": "2026-12-17T21:48:03+09:00",
       "latest": {
         "kind": "incident",
-        "at": "2026-12-17T20:38:54+09:00",
+        "at": "2026-12-17T21:32:37+09:00",
         "notice_url": "https://status.supabase.com/incidents/01MA1W338ZY39240D1MZ6A67RX"
       },
       "open": [
         {
           "key": "https://status.supabase.com/incidents/01MA1W338ZY39240D1MZ6A67RX",
           "kind": "incident",
-          "at": "2026-12-17T20:38:54+09:00",
+          "at": "2026-12-17T21:32:37+09:00",
           "notice_url": "https://status.supabase.com/incidents/01MA1W338ZY39240D1MZ6A67RX"
         }
       ],
@@ -797,7 +804,7 @@
       "group": "ai",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-17T21:18:02+09:00",
+      "checked_at": "2026-12-17T21:48:03+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-11-13T17:46:00+09:00",
@@ -822,7 +829,7 @@
       "group": "ai",
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
-      "checked_at": "2026-12-17T21:18:03+09:00",
+      "checked_at": "2026-12-17T21:48:04+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": true,
