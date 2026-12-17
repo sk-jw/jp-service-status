@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-17T11:08:05+09:00",
+  "generated_at": "2026-12-17T11:28:02+09:00",
   "notice": "公式ページの事実(状態・日時・URL)だけを載せています。題名と本文は各公式ページでご確認ください。",
   "coverage": {
     "expected_interval_min": 30,
@@ -62,7 +62,7 @@
       "group": "domestic",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-17T10:38:02+09:00",
+      "checked_at": "2026-12-17T11:18:01+09:00",
       "latest": {
         "kind": "maintenance",
         "at": "2026-12-16T01:10:08+09:00",
@@ -163,7 +163,7 @@
       "group": "cloud",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-17T11:08:01+09:00",
+      "checked_at": "2026-12-17T11:28:01+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-03-02T14:56:27+09:00",
@@ -187,7 +187,7 @@
       "group": "cloud",
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
-      "checked_at": "2026-12-17T10:38:03+09:00",
+      "checked_at": "2026-12-17T11:18:01+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": true,
@@ -205,7 +205,7 @@
       "group": "cloud",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-17T10:38:03+09:00",
+      "checked_at": "2026-12-17T11:18:01+09:00",
       "latest": {
         "kind": "resolved",
         "at": "2026-11-05T15:17:42+09:00",
@@ -229,7 +229,7 @@
       "group": "reference",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-17T11:08:01+09:00",
+      "checked_at": "2026-12-17T11:18:02+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-12-17T06:48:33+09:00",
@@ -277,7 +277,7 @@
       "group": "ai",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-17T11:08:02+09:00",
+      "checked_at": "2026-12-17T11:18:02+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-12-11T10:17:31+09:00",
@@ -400,7 +400,7 @@
       "group": "ai",
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
-      "checked_at": "2026-12-17T11:08:04+09:00",
+      "checked_at": "2026-12-17T11:28:01+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": true,
@@ -418,10 +418,10 @@
       "group": "infra",
       "status": "incident",
       "status_reason": "障害の掲載あり(復旧の掲載より新しい)",
-      "checked_at": "2026-12-17T11:08:04+09:00",
+      "checked_at": "2026-12-17T11:28:02+09:00",
       "latest": {
         "kind": "incident",
-        "at": "2026-12-17T11:07:51+09:00",
+        "at": "2026-12-17T11:15:11+09:00",
         "notice_url": "https://www.cloudflarestatus.com/"
       },
       "open": [],
@@ -445,18 +445,25 @@
       "id": "slack",
       "name": "Slack (現在の状態)",
       "group": "saas",
-      "status": "no_recent_notice",
-      "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-17T11:08:05+09:00",
+      "status": "incident",
+      "status_reason": "障害の掲載あり(復旧の掲載より新しい)",
+      "checked_at": "2026-12-17T11:28:02+09:00",
       "latest": {
         "kind": "incident",
-        "at": "2026-12-16T07:47:05+09:00",
+        "at": "2026-12-17T11:18:21+09:00",
         "notice_url": "https://slack-status.com/2026-12/fba5a1806dc01de1"
       },
-      "open": [],
+      "open": [
+        {
+          "key": "https://slack-status.com/2026-12/fba5a1806dc01de1",
+          "kind": "incident",
+          "at": "2026-12-17T11:18:21+09:00",
+          "notice_url": "https://slack-status.com/2026-12/fba5a1806dc01de1"
+        }
+      ],
       "open_is_complete": true,
-      "tier": "information",
-      "tier_reason": "対処の要る掲載なし",
+      "tier": "exception",
+      "tier_reason": "公式が障害を掲載(重さの表記が無い情報源)",
       "next_scheduled": null,
       "counts": {
         "incident": 1
@@ -471,7 +478,7 @@
       "group": "dev",
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
-      "checked_at": "2026-12-17T10:38:06+09:00",
+      "checked_at": "2026-12-17T11:18:02+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": true,
