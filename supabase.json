@@ -1,18 +1,24 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-18T03:58:05+09:00",
+  "generated_at": "2026-12-18T04:08:05+09:00",
   "id": "supabase",
   "name": "Supabase (現在の状態)",
   "group": "dev",
   "status": "incident",
   "status_reason": "障害の掲載あり(復旧の掲載より新しい)",
-  "checked_at": "2026-12-18T03:38:05+09:00",
+  "checked_at": "2026-12-18T04:08:05+09:00",
   "latest": {
     "kind": "incident",
-    "at": "2026-12-18T01:29:26+09:00",
-    "notice_url": "https://status.supabase.com/incidents/01MA1W338ZY39240D1MZ6A67RX"
+    "at": "2026-12-18T03:41:16+09:00",
+    "notice_url": "https://status.supabase.com/incidents/01MA2MY02WW2GZ7M24PQFCYJSC"
   },
   "open": [
+    {
+      "key": "https://status.supabase.com/incidents/01MA2MY02WW2GZ7M24PQFCYJSC",
+      "kind": "incident",
+      "at": "2026-12-18T03:41:16+09:00",
+      "notice_url": "https://status.supabase.com/incidents/01MA2MY02WW2GZ7M24PQFCYJSC"
+    },
     {
       "key": "https://status.supabase.com/incidents/01MA1W338ZY39240D1MZ6A67RX",
       "kind": "incident",
@@ -25,7 +31,7 @@
   "tier_reason": "公式が major 以上の影響と出している",
   "next_scheduled": null,
   "counts": {
-    "incident": 1
+    "incident": 3
   },
   "change": null,
   "official_url": "https://status.supabase.com/",
