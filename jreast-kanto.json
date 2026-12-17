@@ -1,12 +1,12 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-18T08:48:04+09:00",
+  "generated_at": "2026-12-18T08:58:11+09:00",
   "id": "jreast-kanto",
   "name": "JR東日本 (関東エリアの運行情報)",
   "group": "domestic",
-  "status": "page_unchanged",
-  "status_reason": "前回から変化なし",
-  "checked_at": "2026-12-18T07:48:12+09:00",
+  "status": "page_changed",
+  "status_reason": "変化あり:計画か障害かは判定できず(要確認)",
+  "checked_at": "2026-12-18T08:58:10+09:00",
   "latest": {
     "kind": "unknown",
     "at": "2026-12-18",
@@ -15,12 +15,19 @@
   "open": [],
   "open_is_complete": false,
   "tier": "information",
-  "tier_reason": "対処の要る掲載なし",
+  "tier_reason": "計画か障害かが判定できない変化",
   "next_scheduled": null,
   "counts": {
     "date_hits": 1
   },
-  "change": null,
+  "change": {
+    "kind": "unclear",
+    "added_lines": 2,
+    "added_chars": 86,
+    "removed_lines": 0,
+    "changes_90min": 1,
+    "why": "手がかりなし"
+  },
   "official_url": "https://traininfo.jreast.co.jp/train_info/kanto.aspx",
   "source_url": "https://traininfo.jreast.co.jp/train_info/kanto.aspx"
 }
