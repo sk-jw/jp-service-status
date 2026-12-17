@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-17T10:58:07+09:00",
+  "generated_at": "2026-12-17T11:08:05+09:00",
   "notice": "公式ページの事実(状態・日時・URL)だけを載せています。題名と本文は各公式ページでご確認ください。",
   "coverage": {
     "expected_interval_min": 30,
@@ -12,13 +12,13 @@
       "id": "paypay",
       "name": "PayPay",
       "group": "domestic",
-      "status": "no_recent_notice",
-      "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-17T10:28:02+09:00",
+      "status": "notice_only",
+      "status_reason": "障害以外の掲載のみ",
+      "checked_at": "2026-12-17T11:08:01+09:00",
       "latest": {
         "kind": "other",
-        "at": "2026-12-14T10:00:00+09:00",
-        "notice_url": "https://paypay.ne.jp/notice/20261214/cp-point_oct_launch/"
+        "at": "2026-12-17T10:30:00+09:00",
+        "notice_url": "https://paypay.ne.jp/notice/20261217/t-chatgpt-paypaycoupon/"
       },
       "open": [],
       "open_is_complete": false,
@@ -38,7 +38,7 @@
       "group": "domestic",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-17T10:28:02+09:00",
+      "checked_at": "2026-12-17T11:08:01+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-11-16T00:00:00+09:00",
@@ -163,7 +163,7 @@
       "group": "cloud",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-17T10:58:01+09:00",
+      "checked_at": "2026-12-17T11:08:01+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-03-02T14:56:27+09:00",
@@ -229,7 +229,7 @@
       "group": "reference",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-17T10:58:01+09:00",
+      "checked_at": "2026-12-17T11:08:01+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-12-17T06:48:33+09:00",
@@ -277,7 +277,7 @@
       "group": "ai",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-17T10:58:01+09:00",
+      "checked_at": "2026-12-17T11:08:02+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-12-11T10:17:31+09:00",
@@ -301,22 +301,22 @@
       "group": "infra",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-17T09:58:04+09:00",
+      "checked_at": "2026-12-17T11:08:02+09:00",
       "latest": {
         "kind": "other",
-        "at": "2026-12-17T09:00:18+09:00",
-        "notice_url": "https://www.cloudflarestatus.com/incidents/tolvqiao2qz4"
+        "at": "2026-12-17T10:15:11+09:00",
+        "notice_url": "https://www.cloudflarestatus.com/incidents/94d2g3oppbr9"
       },
       "open": [],
       "open_is_complete": false,
       "tier": "",
       "tier_reason": "",
       "next_scheduled": {
-        "at": "2026-12-17T10:15:00+09:00",
-        "url": "https://www.cloudflarestatus.com/incidents/w0k01jfoym2f"
+        "at": "2026-12-17T12:15:00+09:00",
+        "url": "https://www.cloudflarestatus.com/incidents/zj4r6iguayis"
       },
       "counts": {
-        "scheduled": 13
+        "scheduled": 12
       },
       "change": null,
       "official_url": "https://www.cloudflarestatus.com/",
@@ -328,24 +328,24 @@
       "group": "saas",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-17T09:58:04+09:00",
+      "checked_at": "2026-12-17T11:08:03+09:00",
       "latest": {
-        "kind": "incident",
-        "at": "2026-12-17T03:40:48+09:00",
-        "notice_url": "https://www.zoomstatus.com/incidents/4pdgpnr84hfs"
+        "kind": "other",
+        "at": "2026-12-17T10:00:08+09:00",
+        "notice_url": "https://www.zoomstatus.com/incidents/kx48jk9rp1vq"
       },
       "open": [],
       "open_is_complete": false,
       "tier": "",
       "tier_reason": "",
       "next_scheduled": {
-        "at": "2026-12-17T10:00:00+09:00",
-        "url": "https://www.zoomstatus.com/incidents/kx48jk9rp1vq"
+        "at": "2026-12-18T23:00:00+09:00",
+        "url": "https://www.zoomstatus.com/incidents/5y5vr72x8kjt"
       },
       "counts": {
         "incident": 9,
         "maintenance": 6,
-        "scheduled": 10
+        "scheduled": 9
       },
       "change": null,
       "official_url": "https://status.zoom.us/",
@@ -400,7 +400,7 @@
       "group": "ai",
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
-      "checked_at": "2026-12-17T10:58:02+09:00",
+      "checked_at": "2026-12-17T11:08:04+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": true,
@@ -418,10 +418,10 @@
       "group": "infra",
       "status": "incident",
       "status_reason": "障害の掲載あり(復旧の掲載より新しい)",
-      "checked_at": "2026-12-17T10:58:03+09:00",
+      "checked_at": "2026-12-17T11:08:04+09:00",
       "latest": {
         "kind": "incident",
-        "at": "2026-12-17T10:54:21+09:00",
+        "at": "2026-12-17T11:07:51+09:00",
         "notice_url": "https://www.cloudflarestatus.com/"
       },
       "open": [],
@@ -447,7 +447,7 @@
       "group": "saas",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-17T10:58:03+09:00",
+      "checked_at": "2026-12-17T11:08:05+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-12-16T07:47:05+09:00",

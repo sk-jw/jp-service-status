@@ -1,16 +1,16 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-17T10:58:07+09:00",
+  "generated_at": "2026-12-17T11:08:05+09:00",
   "id": "paypay",
   "name": "PayPay",
   "group": "domestic",
-  "status": "no_recent_notice",
-  "status_reason": "直近24時間に掲載なし",
-  "checked_at": "2026-12-17T10:28:02+09:00",
+  "status": "notice_only",
+  "status_reason": "障害以外の掲載のみ",
+  "checked_at": "2026-12-17T11:08:01+09:00",
   "latest": {
     "kind": "other",
-    "at": "2026-12-14T10:00:00+09:00",
-    "notice_url": "https://paypay.ne.jp/notice/20261214/cp-point_oct_launch/"
+    "at": "2026-12-17T10:30:00+09:00",
+    "notice_url": "https://paypay.ne.jp/notice/20261217/t-chatgpt-paypaycoupon/"
   },
   "open": [],
   "open_is_complete": false,
