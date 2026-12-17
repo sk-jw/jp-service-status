@@ -1,12 +1,12 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-18T02:18:10+09:00",
+  "generated_at": "2026-12-18T02:28:07+09:00",
   "id": "asana",
   "name": "Asana (履歴)",
   "group": "saas",
   "status": "history_only",
   "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-  "checked_at": "2026-12-18T01:18:19+09:00",
+  "checked_at": "2026-12-18T02:28:05+09:00",
   "latest": {
     "kind": "incident",
     "at": "2026-12-17T00:14:24+09:00",
