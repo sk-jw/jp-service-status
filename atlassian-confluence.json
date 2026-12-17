@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-17T13:18:06+09:00",
+  "generated_at": "2026-12-17T13:48:05+09:00",
   "id": "atlassian-confluence",
   "name": "Atlassian Confluence (履歴)",
   "group": "saas",
