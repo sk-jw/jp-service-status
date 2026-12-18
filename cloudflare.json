@@ -1,12 +1,12 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-19T03:18:05+09:00",
+  "generated_at": "2026-12-19T03:38:05+09:00",
   "id": "cloudflare",
   "name": "Cloudflare (現在の状態)",
   "group": "infra",
   "status": "incident",
   "status_reason": "障害の掲載あり(復旧の掲載より新しい)",
-  "checked_at": "2026-12-19T03:18:04+09:00",
+  "checked_at": "2026-12-19T03:38:04+09:00",
   "latest": {
     "kind": "incident",
     "at": "2026-12-19T03:08:47+09:00",
