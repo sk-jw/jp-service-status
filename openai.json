@@ -1,12 +1,12 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-18T15:28:05+09:00",
+  "generated_at": "2026-12-18T15:48:10+09:00",
   "id": "openai",
   "name": "OpenAI (現在の状態)",
   "group": "ai",
   "status": "notice_only",
   "status_reason": "障害以外の掲載のみ",
-  "checked_at": "2026-12-18T15:28:04+09:00",
+  "checked_at": "2026-12-18T15:48:04+09:00",
   "latest": {
     "kind": "other",
     "at": "2026-12-18T13:06:59+09:00",
