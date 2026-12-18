@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-18T10:38:03+09:00",
+  "generated_at": "2026-12-18T10:48:06+09:00",
   "id": "netlify",
   "name": "Netlify (履歴)",
   "group": "dev",
