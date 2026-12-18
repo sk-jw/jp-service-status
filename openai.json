@@ -1,23 +1,29 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-19T05:18:10+09:00",
+  "generated_at": "2026-12-19T05:38:07+09:00",
   "id": "openai",
   "name": "OpenAI (現在の状態)",
   "group": "ai",
   "status": "incident",
   "status_reason": "障害の掲載あり(復旧の掲載より新しい)",
-  "checked_at": "2026-12-19T05:18:04+09:00",
+  "checked_at": "2026-12-19T05:38:03+09:00",
   "latest": {
     "kind": "incident",
-    "at": "2026-12-19T05:09:31+09:00",
+    "at": "2026-12-19T05:29:37+09:00",
     "notice_url": "https://status.openai.com/incidents/01MA5BNV2RZZF6BR4WXDGV5ECD"
   },
   "open": [
     {
       "key": "https://status.openai.com/incidents/01MA5BNV2RZZF6BR4WXDGV5ECD",
       "kind": "incident",
-      "at": "2026-12-19T05:09:31+09:00",
+      "at": "2026-12-19T05:29:37+09:00",
       "notice_url": "https://status.openai.com/incidents/01MA5BNV2RZZF6BR4WXDGV5ECD"
+    },
+    {
+      "key": "https://status.openai.com/incidents/01MA4ZBEKATQ731FN6HPE08YQ9",
+      "kind": "incident",
+      "at": "2026-12-19T05:19:01+09:00",
+      "notice_url": "https://status.openai.com/incidents/01MA4ZBEKATQ731FN6HPE08YQ9"
     }
   ],
   "open_is_complete": true,
@@ -25,7 +31,7 @@
   "tier_reason": "影響は軽微だが、原因調査中・特定済みでまだ戻っていない",
   "next_scheduled": null,
   "counts": {
-    "incident": 4
+    "incident": 6
   },
   "change": null,
   "official_url": "https://status.openai.com/",
