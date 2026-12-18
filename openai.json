@@ -1,15 +1,15 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-18T11:08:05+09:00",
+  "generated_at": "2026-12-18T11:18:11+09:00",
   "id": "openai",
   "name": "OpenAI (現在の状態)",
   "group": "ai",
   "status": "notice_only",
   "status_reason": "障害以外の掲載のみ",
-  "checked_at": "2026-12-18T11:08:03+09:00",
+  "checked_at": "2026-12-18T11:18:04+09:00",
   "latest": {
     "kind": "other",
-    "at": "2026-12-18T10:12:11+09:00",
+    "at": "2026-12-18T11:16:33+09:00",
     "notice_url": "https://status.openai.com/incidents/01MA37A2APHTRAC9CNQQN6MNJP"
   },
   "open": [],
