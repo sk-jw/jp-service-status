@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-19T00:38:05+09:00",
+  "generated_at": "2026-12-19T00:48:04+09:00",
   "notice": "公式ページの事実(状態・日時・URL)だけを載せています。題名と本文は各公式ページでご確認ください。",
   "coverage": {
     "expected_interval_min": 30,
@@ -429,10 +429,10 @@
       "group": "infra",
       "status": "incident",
       "status_reason": "障害の掲載あり(復旧の掲載より新しい)",
-      "checked_at": "2026-12-19T00:28:04+09:00",
+      "checked_at": "2026-12-19T00:48:01+09:00",
       "latest": {
         "kind": "incident",
-        "at": "2026-12-19T00:22:53+09:00",
+        "at": "2026-12-19T00:43:16+09:00",
         "notice_url": "https://www.cloudflarestatus.com/"
       },
       "open": [
@@ -457,7 +457,7 @@
         "url": "https://www.cloudflarestatus.com/incidents/yuikobz24u3u"
       },
       "counts": {
-        "incident": 40,
+        "incident": 39,
         "maintenance": 33,
         "scheduled": 7
       },
@@ -471,7 +471,7 @@
       "group": "saas",
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
-      "checked_at": "2026-12-19T00:28:04+09:00",
+      "checked_at": "2026-12-19T00:48:02+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": true,
@@ -758,7 +758,7 @@
       "group": "dev",
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
-      "checked_at": "2026-12-19T00:08:06+09:00",
+      "checked_at": "2026-12-19T00:48:02+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": true,
@@ -1298,7 +1298,7 @@
       "group": "domestic",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-19T00:08:08+09:00",
+      "checked_at": "2026-12-19T00:48:02+09:00",
       "latest": {
         "kind": "resolved",
         "at": "2026-12-15T17:07:19+09:00",
@@ -1323,7 +1323,7 @@
       "group": "domestic",
       "status": "maintenance",
       "status_reason": "メンテナンスの掲載あり",
-      "checked_at": "2026-12-19T00:08:08+09:00",
+      "checked_at": "2026-12-19T00:48:03+09:00",
       "latest": {
         "kind": "maintenance",
         "at": "2026-12-18T10:08:17+09:00",
