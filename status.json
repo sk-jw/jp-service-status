@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-19T01:18:04+09:00",
+  "generated_at": "2026-12-19T01:28:03+09:00",
   "notice": "公式ページの事実(状態・日時・URL)だけを載せています。題名と本文は各公式ページでご確認ください。",
   "coverage": {
     "expected_interval_min": 30,
@@ -38,7 +38,7 @@
       "group": "domestic",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-19T00:58:01+09:00",
+      "checked_at": "2026-12-19T01:28:01+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-11-16T00:00:00+09:00",
@@ -402,16 +402,29 @@
       "id": "openai",
       "name": "OpenAI (現在の状態)",
       "group": "ai",
-      "status": "no_open_issue",
-      "status_reason": "公式が「進行中の事象なし」と出している",
-      "checked_at": "2026-12-19T01:08:03+09:00",
-      "latest": null,
-      "open": [],
+      "status": "incident",
+      "status_reason": "障害の掲載あり(復旧の掲載より新しい)",
+      "checked_at": "2026-12-19T01:28:01+09:00",
+      "latest": {
+        "kind": "incident",
+        "at": "2026-12-19T01:21:52+09:00",
+        "notice_url": "https://status.openai.com/incidents/01MA4ZBEKATQ731FN6HPE08YQ9"
+      },
+      "open": [
+        {
+          "key": "https://status.openai.com/incidents/01MA4ZBEKATQ731FN6HPE08YQ9",
+          "kind": "incident",
+          "at": "2026-12-19T01:21:52+09:00",
+          "notice_url": "https://status.openai.com/incidents/01MA4ZBEKATQ731FN6HPE08YQ9"
+        }
+      ],
       "open_is_complete": true,
-      "tier": "information",
-      "tier_reason": "対処の要る掲載なし",
+      "tier": "exception",
+      "tier_reason": "影響は軽微だが、原因調査中・特定済みでまだ戻っていない",
       "next_scheduled": null,
-      "counts": {},
+      "counts": {
+        "incident": 2
+      },
       "change": null,
       "official_url": "https://status.openai.com/",
       "source_url": "https://status.openai.com/api/v2/summary.json"
@@ -422,10 +435,10 @@
       "group": "infra",
       "status": "incident",
       "status_reason": "障害の掲載あり(復旧の掲載より新しい)",
-      "checked_at": "2026-12-19T01:08:04+09:00",
+      "checked_at": "2026-12-19T01:28:02+09:00",
       "latest": {
         "kind": "incident",
-        "at": "2026-12-19T00:49:46+09:00",
+        "at": "2026-12-19T01:09:53+09:00",
         "notice_url": "https://www.cloudflarestatus.com/"
       },
       "open": [
@@ -450,7 +463,7 @@
         "url": "https://www.cloudflarestatus.com/incidents/yuikobz24u3u"
       },
       "counts": {
-        "incident": 40,
+        "incident": 39,
         "maintenance": 33,
         "scheduled": 7
       },
@@ -464,7 +477,7 @@
       "group": "saas",
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
-      "checked_at": "2026-12-19T01:18:02+09:00",
+      "checked_at": "2026-12-19T01:28:03+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": true,
