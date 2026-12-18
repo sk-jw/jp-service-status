@@ -1,16 +1,16 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-19T05:38:07+09:00",
+  "generated_at": "2026-12-19T05:48:07+09:00",
   "id": "openai-history",
   "name": "OpenAI (履歴)",
   "group": "ai",
   "status": "history_only",
   "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-  "checked_at": "2026-12-19T04:48:02+09:00",
+  "checked_at": "2026-12-19T05:48:02+09:00",
   "latest": {
     "kind": "incident",
-    "at": "2026-12-19T03:29:14+09:00",
-    "notice_url": "https://status.openai.com/incidents/01MA4ZBEKATQ731FN6HPE08YQ9"
+    "at": "2026-12-19T05:47:26+09:00",
+    "notice_url": "https://status.openai.com/incidents/01MA5BNV2RZZF6BR4WXDGV5ECD"
   },
   "open": [],
   "open_is_complete": false,
@@ -18,7 +18,7 @@
   "tier_reason": "",
   "next_scheduled": null,
   "counts": {
-    "incident": 65
+    "incident": 66
   },
   "change": null,
   "official_url": "https://status.openai.com/",

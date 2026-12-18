@@ -1,16 +1,16 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-19T05:38:07+09:00",
+  "generated_at": "2026-12-19T05:48:07+09:00",
   "id": "github",
   "name": "GitHub (参考)",
   "group": "reference",
   "status": "history_only",
   "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-  "checked_at": "2026-12-19T05:38:02+09:00",
+  "checked_at": "2026-12-19T05:48:02+09:00",
   "latest": {
     "kind": "incident",
-    "at": "2026-12-18T01:00:00+09:00",
-    "notice_url": "https://www.githubstatus.com/incidents/0vblkkm11jp4"
+    "at": "2026-12-19T05:30:00+09:00",
+    "notice_url": "https://www.githubstatus.com/incidents/clgx3d626whl"
   },
   "open": [],
   "open_is_complete": false,
