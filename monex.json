@@ -1,12 +1,12 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-18T14:28:06+09:00",
+  "generated_at": "2026-12-18T14:38:10+09:00",
   "id": "monex",
   "name": "マネックス証券 (システムメンテナンス)",
   "group": "domestic",
   "status": "page_unchanged",
   "status_reason": "前回から変化なし",
-  "checked_at": "2026-12-18T13:28:25+09:00",
+  "checked_at": "2026-12-18T14:38:09+09:00",
   "latest": {
     "kind": "unknown",
     "at": "2026-12-17",

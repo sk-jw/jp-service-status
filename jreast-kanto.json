@@ -1,12 +1,12 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-18T14:28:06+09:00",
+  "generated_at": "2026-12-18T14:38:10+09:00",
   "id": "jreast-kanto",
   "name": "JR東日本 (関東エリアの運行情報)",
   "group": "domestic",
   "status": "page_changed",
   "status_reason": "変化あり:計画か障害かは判定できず(要確認)",
-  "checked_at": "2026-12-18T13:28:31+09:00",
+  "checked_at": "2026-12-18T14:38:09+09:00",
   "latest": {
     "kind": "unknown",
     "at": "2026-12-18",
@@ -24,7 +24,7 @@
     "kind": "unclear",
     "added_lines": 0,
     "added_chars": 0,
-    "removed_lines": 1,
+    "removed_lines": 3,
     "changes_90min": 2,
     "why": "手がかりなし / 並べ替えか削除のみ"
   },
