@@ -1,32 +1,19 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-18T12:08:06+09:00",
+  "generated_at": "2026-12-18T12:18:21+09:00",
   "id": "supabase",
   "name": "Supabase (現在の状態)",
   "group": "dev",
-  "status": "incident",
-  "status_reason": "障害の掲載あり(復旧の掲載より新しい)",
-  "checked_at": "2026-12-18T11:48:06+09:00",
-  "latest": {
-    "kind": "incident",
-    "at": "2026-12-18T11:06:47+09:00",
-    "notice_url": "https://status.supabase.com/incidents/01MA2MY02WW2GZ7M24PQFCYJSC"
-  },
-  "open": [
-    {
-      "key": "https://status.supabase.com/incidents/01MA2MY02WW2GZ7M24PQFCYJSC",
-      "kind": "incident",
-      "at": "2026-12-18T11:06:47+09:00",
-      "notice_url": "https://status.supabase.com/incidents/01MA2MY02WW2GZ7M24PQFCYJSC"
-    }
-  ],
+  "status": "no_open_issue",
+  "status_reason": "公式が「進行中の事象なし」と出している",
+  "checked_at": "2026-12-18T12:18:13+09:00",
+  "latest": null,
+  "open": [],
   "open_is_complete": true,
-  "tier": "warning",
-  "tier_reason": "影響は軽微で、公式は様子見(monitoring)に入っている",
+  "tier": "information",
+  "tier_reason": "対処の要る掲載なし",
   "next_scheduled": null,
-  "counts": {
-    "incident": 2
-  },
+  "counts": {},
   "change": null,
   "official_url": "https://status.supabase.com/",
   "source_url": "https://status.supabase.com/api/v2/summary.json"

@@ -1,12 +1,12 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-18T12:08:06+09:00",
+  "generated_at": "2026-12-18T12:18:21+09:00",
   "id": "jibunbank",
   "name": "auじぶん銀行 (メンテナンス情報)",
   "group": "domestic",
   "status": "page_unchanged",
   "status_reason": "前回から変化なし",
-  "checked_at": "2026-12-18T11:18:10+09:00",
+  "checked_at": "2026-12-18T12:18:19+09:00",
   "latest": {
     "kind": "unknown",
     "at": "2026-12-14",
