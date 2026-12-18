@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-18T12:18:21+09:00",
+  "generated_at": "2026-12-18T12:28:04+09:00",
   "notice": "公式ページの事実(状態・日時・URL)だけを載せています。題名と本文は各公式ページでご確認ください。",
   "coverage": {
     "expected_interval_min": 30,
@@ -14,7 +14,7 @@
       "group": "domestic",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-18T11:58:02+09:00",
+      "checked_at": "2026-12-18T12:28:02+09:00",
       "latest": {
         "kind": "other",
         "at": "2026-12-17T10:30:00+09:00",
@@ -297,23 +297,23 @@
       "group": "infra",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-18T11:28:02+09:00",
+      "checked_at": "2026-12-18T12:28:03+09:00",
       "latest": {
         "kind": "other",
-        "at": "2026-12-18T10:00:24+09:00",
-        "notice_url": "https://www.cloudflarestatus.com/incidents/w3xlis6ze2xj"
+        "at": "2026-12-18T12:00:21+09:00",
+        "notice_url": "https://www.cloudflarestatus.com/incidents/nsbzirdphh93"
       },
       "open": [],
       "open_is_complete": false,
       "tier": "",
       "tier_reason": "",
       "next_scheduled": {
-        "at": "2026-12-18T12:00:00+09:00",
-        "url": "https://www.cloudflarestatus.com/incidents/nsbzirdphh93"
+        "at": "2026-12-18T15:00:00+09:00",
+        "url": "https://www.cloudflarestatus.com/incidents/mopt24kufnt3"
       },
       "counts": {
         "incident": 1,
-        "scheduled": 10
+        "scheduled": 9
       },
       "change": null,
       "official_url": "https://www.cloudflarestatus.com/",
@@ -325,11 +325,11 @@
       "group": "saas",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-18T11:28:03+09:00",
+      "checked_at": "2026-12-18T12:28:04+09:00",
       "latest": {
         "kind": "incident",
-        "at": "2026-12-18T10:38:23+09:00",
-        "notice_url": "https://www.zoomstatus.com/incidents/n6t0tqnx4cvd"
+        "at": "2026-12-18T12:25:54+09:00",
+        "notice_url": "https://www.zoomstatus.com/incidents/4pdgpnr84hfs"
       },
       "open": [],
       "open_is_complete": false,
