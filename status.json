@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-18T13:48:07+09:00",
+  "generated_at": "2026-12-18T13:58:04+09:00",
   "notice": "公式ページの事実(状態・日時・URL)だけを載せています。題名と本文は各公式ページでご確認ください。",
   "coverage": {
     "expected_interval_min": 30,
@@ -12,13 +12,13 @@
       "id": "paypay",
       "name": "PayPay",
       "group": "domestic",
-      "status": "no_recent_notice",
-      "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-18T13:28:02+09:00",
+      "status": "notice_only",
+      "status_reason": "障害以外の掲載のみ",
+      "checked_at": "2026-12-18T13:58:02+09:00",
       "latest": {
         "kind": "other",
-        "at": "2026-12-17T10:30:00+09:00",
-        "notice_url": "https://paypay.ne.jp/notice/20261217/t-chatgpt-paypaycoupon/"
+        "at": "2026-12-18T13:30:21+09:00",
+        "notice_url": "https://paypay.ne.jp/notice/20261218/f-p2p/"
       },
       "open": [],
       "open_is_complete": false,
@@ -249,11 +249,11 @@
       "group": "ai",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-18T12:58:02+09:00",
+      "checked_at": "2026-12-18T13:58:02+09:00",
       "latest": {
         "kind": "incident",
-        "at": "2026-12-18T12:28:23+09:00",
-        "notice_url": "https://status.openai.com/incidents/01MA3JF2R6SXKN7GE5E1319J6Q"
+        "at": "2026-12-18T13:06:59+09:00",
+        "notice_url": "https://status.openai.com/incidents/01MA37A2APHTRAC9CNQQN6MNJP"
       },
       "open": [],
       "open_is_complete": false,
@@ -1110,7 +1110,7 @@
       "group": "domestic",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-18T13:18:09+09:00",
+      "checked_at": "2026-12-18T13:58:02+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-11-27T00:00:00+09:00",
@@ -1277,7 +1277,7 @@
       "group": "domestic",
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
-      "checked_at": "2026-12-18T13:18:10+09:00",
+      "checked_at": "2026-12-18T13:58:02+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": true,
@@ -1295,7 +1295,7 @@
       "group": "domestic",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-18T13:18:12+09:00",
+      "checked_at": "2026-12-18T13:58:02+09:00",
       "latest": {
         "kind": "resolved",
         "at": "2026-12-15T17:07:19+09:00",
@@ -1320,7 +1320,7 @@
       "group": "domestic",
       "status": "maintenance",
       "status_reason": "メンテナンスの掲載あり",
-      "checked_at": "2026-12-18T13:18:14+09:00",
+      "checked_at": "2026-12-18T13:58:02+09:00",
       "latest": {
         "kind": "maintenance",
         "at": "2026-12-18T10:08:17+09:00",
