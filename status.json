@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-18T11:18:11+09:00",
+  "generated_at": "2026-12-18T11:28:03+09:00",
   "notice": "公式ページの事実(状態・日時・URL)だけを載せています。題名と本文は各公式ページでご確認ください。",
   "coverage": {
     "expected_interval_min": 30,
@@ -14,7 +14,7 @@
       "group": "domestic",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-18T10:58:02+09:00",
+      "checked_at": "2026-12-18T11:28:02+09:00",
       "latest": {
         "kind": "other",
         "at": "2026-12-17T10:30:00+09:00",
@@ -304,7 +304,7 @@
       "group": "infra",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-18T10:28:02+09:00",
+      "checked_at": "2026-12-18T11:28:02+09:00",
       "latest": {
         "kind": "other",
         "at": "2026-12-18T10:00:24+09:00",
@@ -332,10 +332,10 @@
       "group": "saas",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-18T10:28:03+09:00",
+      "checked_at": "2026-12-18T11:28:03+09:00",
       "latest": {
         "kind": "incident",
-        "at": "2026-12-18T09:48:25+09:00",
+        "at": "2026-12-18T10:38:23+09:00",
         "notice_url": "https://www.zoomstatus.com/incidents/n6t0tqnx4cvd"
       },
       "open": [],
@@ -361,7 +361,7 @@
       "group": "game",
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
-      "checked_at": "2026-12-18T10:58:03+09:00",
+      "checked_at": "2026-12-18T11:28:03+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": true,
