@@ -1,12 +1,12 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-19T06:18:06+09:00",
+  "generated_at": "2026-12-19T06:58:03+09:00",
   "id": "cybozu-info",
   "name": "サイボウズ (お知らせ・メンテナンス)",
   "group": "domestic",
   "status": "maintenance",
   "status_reason": "メンテナンスの掲載あり",
-  "checked_at": "2026-12-19T05:58:09+09:00",
+  "checked_at": "2026-12-19T06:38:11+09:00",
   "latest": {
     "kind": "maintenance",
     "at": "2026-12-18T10:08:17+09:00",
