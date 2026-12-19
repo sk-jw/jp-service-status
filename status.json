@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-19T11:48:11+09:00",
+  "generated_at": "2026-12-19T11:58:03+09:00",
   "notice": "公式ページの事実(状態・日時・URL)だけを載せています。題名と本文は各公式ページでご確認ください。",
   "coverage": {
     "expected_interval_min": 30,
@@ -38,7 +38,7 @@
       "group": "domestic",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-19T11:28:02+09:00",
+      "checked_at": "2026-12-19T11:58:02+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-11-16T00:00:00+09:00",
@@ -88,7 +88,7 @@
       "group": "domestic",
       "status": "page_unchanged",
       "status_reason": "前回から変化なし",
-      "checked_at": "2026-12-19T10:58:02+09:00",
+      "checked_at": "2026-12-19T11:58:02+09:00",
       "latest": {
         "kind": "unknown",
         "at": "2026-12-18",
@@ -152,7 +152,7 @@
       "group": "cloud",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-19T11:48:02+09:00",
+      "checked_at": "2026-12-19T11:58:02+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-03-02T14:56:27+09:00",
@@ -365,17 +365,29 @@
       "group": "saas",
       "status": "incident",
       "status_reason": "障害の掲載あり(復旧の掲載より新しい)",
-      "checked_at": "2026-12-18T11:58:02+09:00",
+      "checked_at": "2026-12-19T11:58:02+09:00",
       "latest": {
         "kind": "incident",
-        "at": "2026-12-18T07:50:40+09:00",
-        "notice_url": "https://status.salesforce.com/incidents/99112980"
+        "at": "2026-12-19T11:38:29+09:00",
+        "notice_url": "https://status.salesforce.com/incidents/99160885"
       },
       "open": [
         {
+          "key": "https://status.salesforce.com/incidents/99160885",
+          "kind": "incident",
+          "at": "2026-12-19T11:38:29+09:00",
+          "notice_url": "https://status.salesforce.com/incidents/99160885"
+        },
+        {
+          "key": "https://status.salesforce.com/incidents/99152409",
+          "kind": "incident",
+          "at": "2026-12-19T09:29:16+09:00",
+          "notice_url": "https://status.salesforce.com/incidents/99152409"
+        },
+        {
           "key": "https://status.salesforce.com/incidents/99112980",
           "kind": "incident",
-          "at": "2026-12-18T07:50:40+09:00",
+          "at": "2026-12-18T21:17:15+09:00",
           "notice_url": "https://status.salesforce.com/incidents/99112980"
         }
       ],
@@ -384,8 +396,8 @@
       "tier_reason": "公式が障害を掲載(重さの表記が無い情報源)",
       "next_scheduled": null,
       "counts": {
-        "incident": 2,
-        "resolved": 59
+        "incident": 4,
+        "resolved": 60
       },
       "change": null,
       "official_url": "https://status.salesforce.com/",
