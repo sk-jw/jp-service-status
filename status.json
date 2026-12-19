@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-19T16:18:05+09:00",
+  "generated_at": "2026-12-19T16:28:02+09:00",
   "notice": "公式ページの事実(状態・日時・URL)だけを載せています。題名と本文は各公式ページでご確認ください。",
   "coverage": {
     "expected_interval_min": 30,
@@ -225,7 +225,7 @@
       "group": "reference",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-19T16:08:03+09:00",
+      "checked_at": "2026-12-19T16:28:01+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-12-19T05:30:00+09:00",
@@ -273,7 +273,7 @@
       "group": "ai",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-19T16:08:03+09:00",
+      "checked_at": "2026-12-19T16:28:01+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-12-19T00:59:24+09:00",
@@ -416,7 +416,7 @@
       "group": "ai",
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
-      "checked_at": "2026-12-19T16:08:03+09:00",
+      "checked_at": "2026-12-19T16:28:02+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": true,
@@ -434,23 +434,16 @@
       "group": "infra",
       "status": "incident",
       "status_reason": "障害の掲載あり(復旧の掲載より新しい)",
-      "checked_at": "2026-12-19T16:08:04+09:00",
+      "checked_at": "2026-12-19T16:28:02+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-12-19T15:44:46+09:00",
         "notice_url": "https://www.cloudflarestatus.com/"
       },
-      "open": [
-        {
-          "key": "https://www.cloudflarestatus.com/incidents/qknwl1v68721",
-          "kind": "incident",
-          "at": "2026-12-18T16:26:16+09:00",
-          "notice_url": "https://www.cloudflarestatus.com/incidents/qknwl1v68721"
-        }
-      ],
+      "open": [],
       "open_is_complete": true,
-      "tier": "exception",
-      "tier_reason": "影響は軽微だが、原因調査中・特定済みでまだ戻っていない",
+      "tier": "warning",
+      "tier_reason": "影響は軽微で、公式は様子見(monitoring)に入っている",
       "next_scheduled": {
         "at": "2026-12-21T13:00:00+09:00",
         "url": "https://www.cloudflarestatus.com/incidents/54frper8fm1k"
@@ -470,7 +463,7 @@
       "group": "saas",
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
-      "checked_at": "2026-12-19T16:08:05+09:00",
+      "checked_at": "2026-12-19T16:28:02+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": true,
