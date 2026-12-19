@@ -1,12 +1,12 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-20T02:08:04+09:00",
+  "generated_at": "2026-12-20T02:38:10+09:00",
   "id": "npm",
   "name": "npm (履歴)",
   "group": "dev",
   "status": "history_only",
   "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-  "checked_at": "2026-12-20T01:28:05+09:00",
+  "checked_at": "2026-12-20T02:38:05+09:00",
   "latest": {
     "kind": "other",
     "at": "2026-12-12T00:47:44+09:00",
