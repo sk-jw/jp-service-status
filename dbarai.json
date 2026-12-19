@@ -1,12 +1,12 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-20T07:08:18+09:00",
+  "generated_at": "2026-12-20T08:18:13+09:00",
   "id": "dbarai",
   "name": "d払い (お知らせ)",
   "group": "domestic",
   "status": "no_recent_notice",
   "status_reason": "直近24時間に掲載なし",
-  "checked_at": "2026-12-20T07:08:14+09:00",
+  "checked_at": "2026-12-20T08:18:10+09:00",
   "latest": {
     "kind": "maintenance",
     "at": "2026-12-18T15:00:03+09:00",
