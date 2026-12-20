@@ -1,12 +1,12 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-20T15:28:07+09:00",
+  "generated_at": "2026-12-20T15:58:08+09:00",
   "id": "paypaybank",
   "name": "PayPay銀行 (システム障害・増強)",
   "group": "domestic",
   "status": "no_recent_notice",
   "status_reason": "直近24時間に掲載なし",
-  "checked_at": "2026-12-20T15:28:05+09:00",
+  "checked_at": "2026-12-20T15:58:06+09:00",
   "latest": {
     "kind": "incident",
     "at": "2026-11-27T00:00:00+09:00",
