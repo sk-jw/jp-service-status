@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-20T11:38:14+09:00",
+  "generated_at": "2026-12-20T11:58:04+09:00",
   "notice": "公式ページの事実(状態・日時・URL)だけを載せています。題名と本文は各公式ページでご確認ください。",
   "coverage": {
     "expected_interval_min": 30,
@@ -20,7 +20,7 @@
       "group": "domestic",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-20T11:18:01+09:00",
+      "checked_at": "2026-12-20T11:48:02+09:00",
       "latest": {
         "kind": "other",
         "at": "2026-12-18T13:30:21+09:00",
@@ -44,7 +44,7 @@
       "group": "domestic",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-20T11:28:02+09:00",
+      "checked_at": "2026-12-20T11:58:02+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-11-16T00:00:00+09:00",
@@ -68,7 +68,7 @@
       "group": "domestic",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-20T11:18:02+09:00",
+      "checked_at": "2026-12-20T11:48:02+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-12-18T10:21:22+09:00",
@@ -165,7 +165,7 @@
       "group": "cloud",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-20T11:28:02+09:00",
+      "checked_at": "2026-12-20T11:58:02+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-03-02T14:56:27+09:00",
@@ -189,7 +189,7 @@
       "group": "cloud",
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
-      "checked_at": "2026-12-20T11:18:03+09:00",
+      "checked_at": "2026-12-20T11:48:04+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": true,
@@ -207,7 +207,7 @@
       "group": "cloud",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-20T11:18:03+09:00",
+      "checked_at": "2026-12-20T11:48:04+09:00",
       "latest": {
         "kind": "resolved",
         "at": "2026-11-05T15:17:42+09:00",
@@ -231,7 +231,7 @@
       "group": "reference",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-20T11:38:01+09:00",
+      "checked_at": "2026-12-20T11:48:04+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-12-19T05:30:00+09:00",
@@ -255,7 +255,7 @@
       "group": "ai",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-20T10:48:02+09:00",
+      "checked_at": "2026-12-20T11:48:05+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-12-20T10:18:34+09:00",
@@ -279,7 +279,7 @@
       "group": "ai",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-20T11:38:02+09:00",
+      "checked_at": "2026-12-20T11:48:05+09:00",
       "latest": {
         "kind": "other",
         "at": "2026-12-20T09:09:11+09:00",
@@ -303,7 +303,7 @@
       "group": "infra",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-20T10:48:03+09:00",
+      "checked_at": "2026-12-20T11:48:06+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-12-20T06:21:01+09:00",
@@ -331,7 +331,7 @@
       "group": "saas",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-20T10:58:02+09:00",
+      "checked_at": "2026-12-20T11:58:02+09:00",
       "latest": {
         "kind": "other",
         "at": "2026-12-20T10:00:09+09:00",
@@ -376,41 +376,22 @@
       "id": "salesforce",
       "name": "Salesforce",
       "group": "saas",
-      "status": "incident",
-      "status_reason": "障害の掲載あり(復旧の掲載より新しい)",
-      "checked_at": "2026-12-19T11:58:02+09:00",
+      "status": "recovered",
+      "status_reason": "復旧の掲載が最新",
+      "checked_at": "2026-12-20T11:58:03+09:00",
       "latest": {
-        "kind": "incident",
-        "at": "2026-12-19T11:38:29+09:00",
-        "notice_url": "https://status.salesforce.com/incidents/99160885"
+        "kind": "resolved",
+        "at": "2026-12-20T02:12:35+09:00",
+        "notice_url": "https://status.salesforce.com/incidents/99152409"
       },
-      "open": [
-        {
-          "key": "https://status.salesforce.com/incidents/99160885",
-          "kind": "incident",
-          "at": "2026-12-19T11:38:29+09:00",
-          "notice_url": "https://status.salesforce.com/incidents/99160885"
-        },
-        {
-          "key": "https://status.salesforce.com/incidents/99152409",
-          "kind": "incident",
-          "at": "2026-12-19T09:29:16+09:00",
-          "notice_url": "https://status.salesforce.com/incidents/99152409"
-        },
-        {
-          "key": "https://status.salesforce.com/incidents/99112980",
-          "kind": "incident",
-          "at": "2026-12-18T21:17:15+09:00",
-          "notice_url": "https://status.salesforce.com/incidents/99112980"
-        }
-      ],
+      "open": [],
       "open_is_complete": false,
-      "tier": "exception",
-      "tier_reason": "公式が障害を掲載(重さの表記が無い情報源)",
+      "tier": "information",
+      "tier_reason": "対処の要る掲載なし",
       "next_scheduled": null,
       "counts": {
-        "incident": 4,
-        "resolved": 60
+        "incident": 2,
+        "resolved": 67
       },
       "change": null,
       "official_url": "https://status.salesforce.com/",
@@ -422,7 +403,7 @@
       "group": "ai",
       "status": "incident",
       "status_reason": "障害の掲載あり(復旧の掲載より新しい)",
-      "checked_at": "2026-12-20T11:38:02+09:00",
+      "checked_at": "2026-12-20T11:48:07+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-12-20T10:18:34+09:00",
@@ -453,7 +434,7 @@
       "group": "infra",
       "status": "incident",
       "status_reason": "障害の掲載あり(復旧の掲載より新しい)",
-      "checked_at": "2026-12-20T11:38:02+09:00",
+      "checked_at": "2026-12-20T11:48:07+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-12-20T10:47:23+09:00",
@@ -489,7 +470,7 @@
       "group": "saas",
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
-      "checked_at": "2026-12-20T11:38:03+09:00",
+      "checked_at": "2026-12-20T11:48:08+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": true,
@@ -538,7 +519,7 @@
       "group": "dev",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-20T10:58:04+09:00",
+      "checked_at": "2026-12-20T11:58:04+09:00",
       "latest": {
         "kind": "other",
         "at": "2026-12-19T21:20:39+09:00",
@@ -1100,7 +1081,7 @@
       "group": "domestic",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-20T11:18:05+09:00",
+      "checked_at": "2026-12-20T11:48:08+09:00",
       "latest": {
         "kind": "resolved",
         "at": "2026-11-25T00:00:00+09:00",
@@ -1124,7 +1105,7 @@
       "group": "domestic",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-20T11:18:05+09:00",
+      "checked_at": "2026-12-20T11:48:08+09:00",
       "latest": {
         "kind": "maintenance",
         "at": "2026-12-18T15:00:03+09:00",
@@ -1148,7 +1129,7 @@
       "group": "domestic",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-20T11:18:05+09:00",
+      "checked_at": "2026-12-20T11:48:08+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-11-27T00:00:00+09:00",
@@ -1312,7 +1293,7 @@
       "group": "domestic",
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
-      "checked_at": "2026-12-20T11:18:06+09:00",
+      "checked_at": "2026-12-20T11:48:09+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": true,
@@ -1330,7 +1311,7 @@
       "group": "domestic",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-20T11:18:06+09:00",
+      "checked_at": "2026-12-20T11:48:09+09:00",
       "latest": {
         "kind": "resolved",
         "at": "2026-12-15T17:07:19+09:00",
@@ -1355,7 +1336,7 @@
       "group": "domestic",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-20T11:18:06+09:00",
+      "checked_at": "2026-12-20T11:48:09+09:00",
       "latest": {
         "kind": "maintenance",
         "at": "2026-12-18T10:08:17+09:00",
