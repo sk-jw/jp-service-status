@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-20T12:38:09+09:00",
+  "generated_at": "2026-12-20T12:48:19+09:00",
   "id": "dockerhub",
   "name": "Docker Hub (現在の状態)",
   "group": "dev",
