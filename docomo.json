@@ -1,12 +1,12 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-20T16:08:13+09:00",
+  "generated_at": "2026-12-20T16:28:09+09:00",
   "id": "docomo",
   "name": "NTTドコモ (重要なお知らせ・通信障害等)",
   "group": "domestic",
   "status": "no_recent_notice",
   "status_reason": "直近24時間に掲載なし",
-  "checked_at": "2026-12-20T15:58:02+09:00",
+  "checked_at": "2026-12-20T16:28:02+09:00",
   "latest": {
     "kind": "incident",
     "at": "2026-11-16T00:00:00+09:00",
