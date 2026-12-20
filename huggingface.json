@@ -1,12 +1,12 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-21T04:48:10+09:00",
+  "generated_at": "2026-12-21T05:18:15+09:00",
   "id": "huggingface",
   "name": "Hugging Face",
   "group": "ai",
   "status": "no_recent_notice",
   "status_reason": "直近24時間に掲載なし",
-  "checked_at": "2026-12-21T04:48:07+09:00",
+  "checked_at": "2026-12-21T05:18:07+09:00",
   "latest": {
     "kind": "incident",
     "at": "2026-11-13T17:46:00+09:00",
