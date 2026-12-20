@@ -1,12 +1,12 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-20T10:08:07+09:00",
+  "generated_at": "2026-12-20T10:28:15+09:00",
   "id": "etax",
   "name": "e-Tax (お知らせ)",
   "group": "domestic",
   "status": "page_unchanged",
   "status_reason": "前回から変化なし",
-  "checked_at": "2026-12-20T09:28:10+09:00",
+  "checked_at": "2026-12-20T10:28:13+09:00",
   "latest": {
     "kind": "unknown",
     "at": "2026-12-18",
