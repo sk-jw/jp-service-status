@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-21T08:38:10+09:00",
+  "generated_at": "2026-12-21T08:48:03+09:00",
   "notice": "公式ページの事実(状態・日時・URL)だけを載せています。題名と本文は各公式ページでご確認ください。",
   "coverage": {
     "expected_interval_min": 30,
@@ -414,10 +414,10 @@
       "group": "infra",
       "status": "incident",
       "status_reason": "障害の掲載あり(復旧の掲載より新しい)",
-      "checked_at": "2026-12-21T08:28:04+09:00",
+      "checked_at": "2026-12-21T08:48:01+09:00",
       "latest": {
         "kind": "incident",
-        "at": "2026-12-21T07:57:16+09:00",
+        "at": "2026-12-21T08:45:46+09:00",
         "notice_url": "https://www.cloudflarestatus.com/"
       },
       "open": [],
@@ -430,7 +430,7 @@
       },
       "counts": {
         "incident": 36,
-        "maintenance": 32,
+        "maintenance": 33,
         "scheduled": 8
       },
       "change": null,
@@ -443,7 +443,7 @@
       "group": "saas",
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
-      "checked_at": "2026-12-21T08:28:05+09:00",
+      "checked_at": "2026-12-21T08:48:02+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": true,
@@ -461,7 +461,7 @@
       "group": "dev",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-21T08:08:05+09:00",
+      "checked_at": "2026-12-21T08:48:02+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-12-19T21:20:39+09:00",
@@ -736,7 +736,7 @@
       "group": "dev",
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
-      "checked_at": "2026-12-21T08:18:03+09:00",
+      "checked_at": "2026-12-21T08:48:03+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": true,
