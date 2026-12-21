@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-21T12:38:11+09:00",
+  "generated_at": "2026-12-21T12:58:26+09:00",
   "id": "azure",
   "name": "Azure (Status)",
   "group": "cloud",
