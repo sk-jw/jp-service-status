@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-22T01:28:07+09:00",
+  "generated_at": "2026-12-22T01:38:04+09:00",
   "notice": "公式ページの事実(状態・日時・URL)だけを載せています。題名と本文は各公式ページでご確認ください。",
   "coverage": {
     "expected_interval_min": 30,
@@ -20,7 +20,7 @@
       "group": "domestic",
       "status": "notice_only",
       "status_reason": "障害以外の掲載のみ",
-      "checked_at": "2026-12-22T01:08:01+09:00",
+      "checked_at": "2026-12-22T01:38:01+09:00",
       "latest": {
         "kind": "other",
         "at": "2026-12-21T11:00:00+09:00",
@@ -138,7 +138,7 @@
       "group": "domestic",
       "status": "page_unchanged",
       "status_reason": "前回から変化なし",
-      "checked_at": "2026-12-22T00:38:01+09:00",
+      "checked_at": "2026-12-22T01:38:01+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": false,
@@ -182,7 +182,7 @@
       "group": "cloud",
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
-      "checked_at": "2026-12-22T01:08:01+09:00",
+      "checked_at": "2026-12-22T01:38:01+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": true,
@@ -324,11 +324,11 @@
       "group": "saas",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-22T00:38:01+09:00",
+      "checked_at": "2026-12-22T01:38:01+09:00",
       "latest": {
-        "kind": "other",
-        "at": "2026-12-21T16:00:07+09:00",
-        "notice_url": "https://www.zoomstatus.com/incidents/dxyqts5v1lxz"
+        "kind": "incident",
+        "at": "2026-12-22T00:58:18+09:00",
+        "notice_url": "https://www.zoomstatus.com/incidents/ynlgp6grmqp1"
       },
       "open": [],
       "open_is_complete": false,
@@ -339,8 +339,8 @@
         "url": "https://www.zoomstatus.com/incidents/x4dbprbvgy72"
       },
       "counts": {
-        "incident": 10,
-        "maintenance": 5,
+        "incident": 11,
+        "maintenance": 4,
         "scheduled": 2
       },
       "change": null,
@@ -353,7 +353,7 @@
       "group": "game",
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
-      "checked_at": "2026-12-22T01:08:02+09:00",
+      "checked_at": "2026-12-22T01:38:02+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": true,
@@ -498,7 +498,7 @@
       "group": "dev",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-22T00:38:02+09:00",
+      "checked_at": "2026-12-22T01:38:02+09:00",
       "latest": {
         "kind": "other",
         "at": "2026-12-19T21:20:39+09:00",
@@ -523,7 +523,7 @@
       "group": "saas",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-22T00:38:02+09:00",
+      "checked_at": "2026-12-22T01:38:03+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-12-15T21:27:00+09:00",
@@ -547,7 +547,7 @@
       "group": "saas",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-22T00:38:03+09:00",
+      "checked_at": "2026-12-22T01:38:03+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-12-15T21:27:00+09:00",
@@ -572,7 +572,7 @@
       "group": "saas",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-22T00:38:03+09:00",
+      "checked_at": "2026-12-22T01:38:03+09:00",
       "latest": {
         "kind": "maintenance",
         "at": "2026-12-20T19:30:08+09:00",
@@ -597,7 +597,7 @@
       "group": "saas",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-22T00:38:04+09:00",
+      "checked_at": "2026-12-22T01:38:04+09:00",
       "latest": {
         "kind": "other",
         "at": "2026-12-19T01:48:24+09:00",
@@ -835,7 +835,7 @@
       "group": "dev",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-22T00:38:04+09:00",
+      "checked_at": "2026-12-22T01:38:04+09:00",
       "latest": {
         "kind": "other",
         "at": "2026-12-11T02:09:08+09:00",
@@ -860,7 +860,7 @@
       "group": "dev",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-22T00:38:04+09:00",
+      "checked_at": "2026-12-22T01:38:04+09:00",
       "latest": {
         "kind": "other",
         "at": "2026-12-18T03:51:48+09:00",
