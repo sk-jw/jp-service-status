@@ -1,12 +1,12 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-21T12:58:26+09:00",
+  "generated_at": "2026-12-21T13:18:06+09:00",
   "id": "dbarai",
   "name": "d払い (お知らせ)",
   "group": "domestic",
   "status": "maintenance",
   "status_reason": "メンテナンスの掲載あり",
-  "checked_at": "2026-12-21T12:38:09+09:00",
+  "checked_at": "2026-12-21T13:18:03+09:00",
   "latest": {
     "kind": "maintenance",
     "at": "2026-12-21T10:00:10+09:00",
@@ -18,7 +18,7 @@
   "tier_reason": "メンテナンスの掲載",
   "next_scheduled": null,
   "counts": {
-    "maintenance": 9
+    "maintenance": 8
   },
   "change": null,
   "official_url": "https://service.smt.docomo.ne.jp/keitai_payment/info/",
