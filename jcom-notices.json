@@ -1,16 +1,16 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-21T16:08:04+09:00",
+  "generated_at": "2026-12-21T16:18:03+09:00",
   "id": "jcom-notices",
   "name": "J:COM (お知らせ)",
   "group": "domestic",
   "status": "maintenance",
   "status_reason": "メンテナンスの掲載あり",
-  "checked_at": "2026-12-21T15:48:02+09:00",
+  "checked_at": "2026-12-21T16:18:02+09:00",
   "latest": {
     "kind": "maintenance",
-    "at": "2026-12-21T10:00:00+09:00",
-    "notice_url": "https://notices.jcom.co.jp/notice/95282.html"
+    "at": "2026-12-21T16:10:00+09:00",
+    "notice_url": "https://notices.jcom.co.jp/notice/95290.html"
   },
   "open": [],
   "open_is_complete": false,
@@ -19,7 +19,7 @@
   "next_scheduled": null,
   "counts": {
     "incident": 38,
-    "maintenance": 76,
+    "maintenance": 77,
     "resolved": 67
   },
   "change": null,
