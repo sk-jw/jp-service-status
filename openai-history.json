@@ -1,12 +1,12 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-21T14:08:23+09:00",
+  "generated_at": "2026-12-21T14:28:15+09:00",
   "id": "openai-history",
   "name": "OpenAI (履歴)",
   "group": "ai",
   "status": "history_only",
   "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-  "checked_at": "2026-12-21T13:28:02+09:00",
+  "checked_at": "2026-12-21T14:28:02+09:00",
   "latest": {
     "kind": "incident",
     "at": "2026-12-20T12:45:50+09:00",
