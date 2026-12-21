@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-22T07:58:16+09:00",
+  "generated_at": "2026-12-22T08:18:09+09:00",
   "notice": "公式ページの事実(状態・日時・URL)だけを載せています。題名と本文は各公式ページでご確認ください。",
   "coverage": {
     "expected_interval_min": 30,
@@ -20,7 +20,7 @@
       "group": "domestic",
       "status": "notice_only",
       "status_reason": "障害以外の掲載のみ",
-      "checked_at": "2026-12-22T07:38:02+09:00",
+      "checked_at": "2026-12-22T08:08:02+09:00",
       "latest": {
         "kind": "other",
         "at": "2026-12-21T11:00:00+09:00",
@@ -44,7 +44,7 @@
       "group": "domestic",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-22T07:48:02+09:00",
+      "checked_at": "2026-12-22T08:18:02+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-11-16T00:00:00+09:00",
@@ -165,7 +165,7 @@
       "group": "cloud",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-22T07:58:02+09:00",
+      "checked_at": "2026-12-22T08:18:02+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-03-02T14:56:27+09:00",
@@ -207,7 +207,7 @@
       "group": "cloud",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-22T07:38:02+09:00",
+      "checked_at": "2026-12-22T08:08:02+09:00",
       "latest": {
         "kind": "resolved",
         "at": "2026-11-05T15:17:42+09:00",
@@ -231,7 +231,7 @@
       "group": "reference",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-22T07:58:02+09:00",
+      "checked_at": "2026-12-22T08:18:02+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-12-19T05:30:00+09:00",
@@ -279,7 +279,7 @@
       "group": "ai",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-22T07:58:03+09:00",
+      "checked_at": "2026-12-22T08:18:02+09:00",
       "latest": {
         "kind": "other",
         "at": "2026-12-22T01:37:47+09:00",
@@ -403,7 +403,7 @@
       "group": "ai",
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
-      "checked_at": "2026-12-22T07:58:04+09:00",
+      "checked_at": "2026-12-22T08:18:03+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": true,
@@ -421,10 +421,10 @@
       "group": "infra",
       "status": "incident",
       "status_reason": "障害の掲載あり(復旧の掲載より新しい)",
-      "checked_at": "2026-12-22T07:58:04+09:00",
+      "checked_at": "2026-12-22T08:18:03+09:00",
       "latest": {
         "kind": "incident",
-        "at": "2026-12-22T07:44:16+09:00",
+        "at": "2026-12-22T08:03:23+09:00",
         "notice_url": "https://www.cloudflarestatus.com/"
       },
       "open": [
@@ -444,7 +444,7 @@
       },
       "counts": {
         "incident": 35,
-        "maintenance": 45,
+        "maintenance": 44,
         "scheduled": 15
       },
       "change": null,
@@ -457,7 +457,7 @@
       "group": "saas",
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
-      "checked_at": "2026-12-22T07:58:05+09:00",
+      "checked_at": "2026-12-22T08:18:03+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": true,
@@ -892,7 +892,7 @@
       "group": "dev",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-22T07:08:03+09:00",
+      "checked_at": "2026-12-22T08:18:04+09:00",
       "latest": {
         "kind": "other",
         "at": "2026-12-09T02:22:10+09:00",
@@ -916,7 +916,7 @@
       "group": "dev",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-22T07:08:03+09:00",
+      "checked_at": "2026-12-22T08:18:04+09:00",
       "latest": {
         "kind": "other",
         "at": "2026-12-14T23:49:32+09:00",
@@ -941,7 +941,7 @@
       "group": "saas",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-22T07:08:04+09:00",
+      "checked_at": "2026-12-22T08:18:04+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-12-21T23:12:47+09:00",
@@ -965,7 +965,7 @@
       "group": "saas",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-22T07:08:04+09:00",
+      "checked_at": "2026-12-22T08:18:05+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-12-17T00:14:24+09:00",
@@ -990,7 +990,7 @@
       "group": "saas",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-22T07:08:04+09:00",
+      "checked_at": "2026-12-22T08:18:05+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-12-17T02:24:22+09:00",
@@ -1015,7 +1015,7 @@
       "group": "domestic",
       "status": "page_unchanged",
       "status_reason": "前回から変化なし",
-      "checked_at": "2026-12-22T07:08:05+09:00",
+      "checked_at": "2026-12-22T08:18:06+09:00",
       "latest": {
         "kind": "unknown",
         "at": "2026-12-21",
@@ -1039,7 +1039,7 @@
       "group": "domestic",
       "status": "page_unchanged",
       "status_reason": "前回から変化なし",
-      "checked_at": "2026-12-22T07:08:05+09:00",
+      "checked_at": "2026-12-22T08:18:06+09:00",
       "latest": {
         "kind": "unknown",
         "at": "2026-12-04",
@@ -1135,7 +1135,7 @@
       "group": "domestic",
       "status": "page_unchanged",
       "status_reason": "前回から変化なし",
-      "checked_at": "2026-12-22T07:08:05+09:00",
+      "checked_at": "2026-12-22T08:18:06+09:00",
       "latest": {
         "kind": "unknown",
         "at": "2026-12-21",
@@ -1159,7 +1159,7 @@
       "group": "domestic",
       "status": "page_unchanged",
       "status_reason": "前回から変化なし",
-      "checked_at": "2026-12-22T07:08:06+09:00",
+      "checked_at": "2026-12-22T08:18:07+09:00",
       "latest": {
         "kind": "unknown",
         "at": "2026-12-21",
@@ -1183,7 +1183,7 @@
       "group": "domestic",
       "status": "page_unchanged",
       "status_reason": "前回から変化なし",
-      "checked_at": "2026-12-22T07:08:06+09:00",
+      "checked_at": "2026-12-22T08:18:07+09:00",
       "latest": {
         "kind": "unknown",
         "at": "2026-12-22",
@@ -1207,7 +1207,7 @@
       "group": "domestic",
       "status": "page_unchanged",
       "status_reason": "前回から変化なし",
-      "checked_at": "2026-12-22T07:08:06+09:00",
+      "checked_at": "2026-12-22T08:18:07+09:00",
       "latest": {
         "kind": "unknown",
         "at": "2026-12-22",
@@ -1231,7 +1231,7 @@
       "group": "domestic",
       "status": "page_changed",
       "status_reason": "変化あり:障害の疑い(中身は公式ページで確認)",
-      "checked_at": "2026-12-22T07:08:06+09:00",
+      "checked_at": "2026-12-22T08:18:08+09:00",
       "latest": {
         "kind": "unknown",
         "at": "2026-12-22",
@@ -1247,9 +1247,9 @@
       },
       "change": {
         "kind": "incident_suspect",
-        "added_lines": 7,
-        "added_chars": 268,
-        "removed_lines": 1,
+        "added_lines": 3,
+        "added_chars": 145,
+        "removed_lines": 2,
         "changes_90min": 2,
         "why": "手がかりなし / 90分以内に2回変化"
       },
@@ -1262,7 +1262,7 @@
       "group": "domestic",
       "status": "page_unchanged",
       "status_reason": "前回から変化なし",
-      "checked_at": "2026-12-22T07:08:06+09:00",
+      "checked_at": "2026-12-22T08:18:08+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": false,
@@ -1351,7 +1351,7 @@
       "group": "domestic",
       "status": "page_unchanged",
       "status_reason": "前回から変化なし",
-      "checked_at": "2026-12-22T07:08:06+09:00",
+      "checked_at": "2026-12-22T08:18:08+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": false,
