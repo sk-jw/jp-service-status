@@ -1,12 +1,12 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-22T14:28:04+09:00",
+  "generated_at": "2026-12-22T14:38:57+09:00",
   "id": "ana",
   "name": "ANA (システムメンテナンス)",
   "group": "domestic",
   "status": "page_unchanged",
   "status_reason": "前回から変化なし",
-  "checked_at": "2026-12-22T13:28:16+09:00",
+  "checked_at": "2026-12-22T14:38:51+09:00",
   "latest": {
     "kind": "unknown",
     "at": "2026-12-22",
