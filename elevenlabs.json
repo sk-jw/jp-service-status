@@ -1,32 +1,19 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-23T06:18:18+09:00",
+  "generated_at": "2026-12-23T06:38:29+09:00",
   "id": "elevenlabs",
   "name": "ElevenLabs (現在の状態)",
   "group": "ai",
-  "status": "incident",
-  "status_reason": "障害の掲載あり(復旧の掲載より新しい)",
-  "checked_at": "2026-12-23T05:58:17+09:00",
-  "latest": {
-    "kind": "incident",
-    "at": "2026-12-23T05:22:16+09:00",
-    "notice_url": "https://status.elevenlabs.io/incidents/01MAF3BTHBAATPVZXVHEEGSJ9E"
-  },
-  "open": [
-    {
-      "key": "https://status.elevenlabs.io/incidents/01MAF3BTHBAATPVZXVHEEGSJ9E",
-      "kind": "incident",
-      "at": "2026-12-23T05:22:16+09:00",
-      "notice_url": "https://status.elevenlabs.io/incidents/01MAF3BTHBAATPVZXVHEEGSJ9E"
-    }
-  ],
+  "status": "no_open_issue",
+  "status_reason": "公式が「進行中の事象なし」と出している",
+  "checked_at": "2026-12-23T06:38:05+09:00",
+  "latest": null,
+  "open": [],
   "open_is_complete": true,
-  "tier": "warning",
-  "tier_reason": "影響は軽微で、公式は様子見(monitoring)に入っている",
+  "tier": "information",
+  "tier_reason": "対処の要る掲載なし",
   "next_scheduled": null,
-  "counts": {
-    "incident": 1
-  },
+  "counts": {},
   "change": null,
   "official_url": "https://status.elevenlabs.io/",
   "source_url": "https://status.elevenlabs.io/api/v2/summary.json"
