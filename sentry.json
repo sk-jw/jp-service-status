@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-23T06:38:29+09:00",
+  "generated_at": "2026-12-23T06:48:16+09:00",
   "id": "sentry",
   "name": "Sentry (履歴)",
   "group": "dev",
