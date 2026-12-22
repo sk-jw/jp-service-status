@@ -1,15 +1,15 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-23T01:38:04+09:00",
+  "generated_at": "2026-12-23T01:48:51+09:00",
   "id": "github",
   "name": "GitHub (参考)",
   "group": "reference",
   "status": "history_only",
   "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-  "checked_at": "2026-12-23T01:38:02+09:00",
+  "checked_at": "2026-12-23T01:48:14+09:00",
   "latest": {
     "kind": "other",
-    "at": "2026-12-23T01:31:09+09:00",
+    "at": "2026-12-23T01:43:37+09:00",
     "notice_url": "https://www.githubstatus.com/incidents/m2td10j57zfm"
   },
   "open": [],
