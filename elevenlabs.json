@@ -1,29 +1,29 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-23T03:28:04+09:00",
+  "generated_at": "2026-12-23T03:38:39+09:00",
   "id": "elevenlabs",
   "name": "ElevenLabs (現在の状態)",
   "group": "ai",
   "status": "incident",
   "status_reason": "障害の掲載あり(復旧の掲載より新しい)",
-  "checked_at": "2026-12-23T02:58:16+09:00",
+  "checked_at": "2026-12-23T03:38:05+09:00",
   "latest": {
     "kind": "incident",
-    "at": "2026-12-23T02:47:43+09:00",
-    "notice_url": "https://status.elevenlabs.io/incidents/01MAF3BTHBAATPVZXVHEEGSJ9E"
+    "at": "2026-12-23T03:32:40+09:00",
+    "notice_url": "https://status.elevenlabs.io/incidents/01MAFC709288C4G1Z0A1VNNFZG"
   },
   "open": [
+    {
+      "key": "https://status.elevenlabs.io/incidents/01MAFC709288C4G1Z0A1VNNFZG",
+      "kind": "incident",
+      "at": "2026-12-23T03:32:40+09:00",
+      "notice_url": "https://status.elevenlabs.io/incidents/01MAFC709288C4G1Z0A1VNNFZG"
+    },
     {
       "key": "https://status.elevenlabs.io/incidents/01MAF3BTHBAATPVZXVHEEGSJ9E",
       "kind": "incident",
       "at": "2026-12-23T02:47:43+09:00",
       "notice_url": "https://status.elevenlabs.io/incidents/01MAF3BTHBAATPVZXVHEEGSJ9E"
-    },
-    {
-      "key": "https://status.elevenlabs.io/incidents/01MAFC709288C4G1Z0A1VNNFZG",
-      "kind": "incident",
-      "at": "2026-12-23T02:19:02+09:00",
-      "notice_url": "https://status.elevenlabs.io/incidents/01MAFC709288C4G1Z0A1VNNFZG"
     }
   ],
   "open_is_complete": true,
