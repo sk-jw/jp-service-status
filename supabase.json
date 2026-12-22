@@ -1,12 +1,12 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-22T13:08:14+09:00",
+  "generated_at": "2026-12-22T13:28:20+09:00",
   "id": "supabase",
   "name": "Supabase (現在の状態)",
   "group": "dev",
   "status": "maintenance",
   "status_reason": "メンテナンスの掲載あり",
-  "checked_at": "2026-12-22T12:48:06+09:00",
+  "checked_at": "2026-12-22T13:28:09+09:00",
   "latest": {
     "kind": "maintenance",
     "at": "2026-12-22T01:53:48+09:00",
