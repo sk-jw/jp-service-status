@@ -1,12 +1,12 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-22T23:48:30+09:00",
+  "generated_at": "2026-12-22T23:58:58+09:00",
   "id": "cybozu-trouble",
   "name": "サイボウズ (クラウド製品の障害情報)",
   "group": "domestic",
   "status": "recovered",
   "status_reason": "復旧の掲載が最新",
-  "checked_at": "2026-12-22T23:28:26+09:00",
+  "checked_at": "2026-12-22T23:58:46+09:00",
   "latest": {
     "kind": "resolved",
     "at": "2026-12-22T09:52:19+09:00",
