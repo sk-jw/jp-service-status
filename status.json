@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-23T03:38:39+09:00",
+  "generated_at": "2026-12-23T03:48:16+09:00",
   "notice": "公式ページの事実(状態・日時・URL)だけを載せています。題名と本文は各公式ページでご確認ください。",
   "coverage": {
     "expected_interval_min": 30,
@@ -20,7 +20,7 @@
       "group": "domestic",
       "status": "notice_only",
       "status_reason": "障害以外の掲載のみ",
-      "checked_at": "2026-12-23T03:18:01+09:00",
+      "checked_at": "2026-12-23T03:48:01+09:00",
       "latest": {
         "kind": "other",
         "at": "2026-12-22T11:00:00+09:00",
@@ -66,7 +66,7 @@
       "group": "domestic",
       "status": "unknown",
       "status_reason": "一覧から項目を取り出せなかった(ページの作りが変わった可能性)",
-      "checked_at": "2026-12-23T03:38:01+09:00",
+      "checked_at": "2026-12-23T03:48:13+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": false,
@@ -84,7 +84,7 @@
       "group": "domestic",
       "status": "page_unchanged",
       "status_reason": "前回から変化なし",
-      "checked_at": "2026-12-23T02:48:13+09:00",
+      "checked_at": "2026-12-23T03:48:13+09:00",
       "latest": {
         "kind": "unknown",
         "at": "2026-12-23",
@@ -152,7 +152,7 @@
       "group": "cloud",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-23T03:38:02+09:00",
+      "checked_at": "2026-12-23T03:48:14+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-03-02T14:56:27+09:00",
@@ -218,7 +218,7 @@
       "group": "reference",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-23T03:38:02+09:00",
+      "checked_at": "2026-12-23T03:48:14+09:00",
       "latest": {
         "kind": "other",
         "at": "2026-12-23T01:43:37+09:00",
@@ -266,7 +266,7 @@
       "group": "ai",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-23T03:38:02+09:00",
+      "checked_at": "2026-12-23T03:48:14+09:00",
       "latest": {
         "kind": "other",
         "at": "2026-12-22T01:37:47+09:00",
@@ -389,7 +389,7 @@
       "group": "ai",
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
-      "checked_at": "2026-12-23T03:38:03+09:00",
+      "checked_at": "2026-12-23T03:48:15+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": true,
@@ -407,10 +407,10 @@
       "group": "infra",
       "status": "incident",
       "status_reason": "障害の掲載あり(復旧の掲載より新しい)",
-      "checked_at": "2026-12-23T03:38:03+09:00",
+      "checked_at": "2026-12-23T03:48:15+09:00",
       "latest": {
         "kind": "incident",
-        "at": "2026-12-23T03:35:23+09:00",
+        "at": "2026-12-23T03:46:53+09:00",
         "notice_url": "https://www.cloudflarestatus.com/"
       },
       "open": [],
@@ -422,8 +422,8 @@
         "url": "https://www.cloudflarestatus.com/incidents/41f1zummjtqd"
       },
       "counts": {
-        "incident": 39,
-        "maintenance": 40,
+        "incident": 40,
+        "maintenance": 39,
         "scheduled": 11
       },
       "change": null,
@@ -436,7 +436,7 @@
       "group": "saas",
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
-      "checked_at": "2026-12-23T03:38:04+09:00",
+      "checked_at": "2026-12-23T03:48:16+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": true,
@@ -729,7 +729,7 @@
       "group": "dev",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-23T03:08:07+09:00",
+      "checked_at": "2026-12-23T03:48:16+09:00",
       "latest": {
         "kind": "maintenance",
         "at": "2026-12-22T01:53:48+09:00",
