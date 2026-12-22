@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-23T04:18:31+09:00",
+  "generated_at": "2026-12-23T04:28:04+09:00",
   "notice": "公式ページの事実(状態・日時・URL)だけを載せています。題名と本文は各公式ページでご確認ください。",
   "coverage": {
     "expected_interval_min": 30,
@@ -42,7 +42,7 @@
       "group": "domestic",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-23T03:58:01+09:00",
+      "checked_at": "2026-12-23T04:28:02+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-11-16T00:00:00+09:00",
@@ -66,7 +66,7 @@
       "group": "domestic",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-23T03:58:02+09:00",
+      "checked_at": "2026-12-23T04:28:02+09:00",
       "latest": {
         "kind": "maintenance",
         "at": "2026-12-21T16:10:00+09:00",
@@ -355,7 +355,7 @@
       "group": "game",
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
-      "checked_at": "2026-12-23T03:58:02+09:00",
+      "checked_at": "2026-12-23T04:28:02+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": true,
@@ -462,7 +462,7 @@
       "group": "dev",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-23T03:58:02+09:00",
+      "checked_at": "2026-12-23T04:28:02+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-12-19T21:20:39+09:00",
@@ -1141,7 +1141,7 @@
       "group": "domestic",
       "status": "page_unchanged",
       "status_reason": "前回から変化なし",
-      "checked_at": "2026-12-23T03:28:02+09:00",
+      "checked_at": "2026-12-23T04:28:03+09:00",
       "latest": {
         "kind": "unknown",
         "at": "2026-12-20",
@@ -1165,7 +1165,7 @@
       "group": "domestic",
       "status": "page_unchanged",
       "status_reason": "前回から変化なし",
-      "checked_at": "2026-12-23T03:28:02+09:00",
+      "checked_at": "2026-12-23T04:28:03+09:00",
       "latest": {
         "kind": "unknown",
         "at": "2026-12-21",
@@ -1189,7 +1189,7 @@
       "group": "domestic",
       "status": "page_unchanged",
       "status_reason": "前回から変化なし",
-      "checked_at": "2026-12-23T03:28:02+09:00",
+      "checked_at": "2026-12-23T04:28:03+09:00",
       "latest": {
         "kind": "unknown",
         "at": "2026-12-23",
@@ -1213,7 +1213,7 @@
       "group": "domestic",
       "status": "page_unchanged",
       "status_reason": "前回から変化なし",
-      "checked_at": "2026-12-23T03:28:03+09:00",
+      "checked_at": "2026-12-23T04:28:03+09:00",
       "latest": {
         "kind": "unknown",
         "at": "2026-12-23",
@@ -1235,9 +1235,9 @@
       "id": "jreast-kanto",
       "name": "JR東日本 (関東エリアの運行情報)",
       "group": "domestic",
-      "status": "page_unchanged",
-      "status_reason": "前回から変化なし",
-      "checked_at": "2026-12-23T03:28:03+09:00",
+      "status": "page_changed",
+      "status_reason": "変化あり:計画的な告知と見られる",
+      "checked_at": "2026-12-23T04:28:03+09:00",
       "latest": {
         "kind": "unknown",
         "at": "2026-12-23",
@@ -1251,7 +1251,14 @@
       "counts": {
         "date_hits": 1
       },
-      "change": null,
+      "change": {
+        "kind": "planned",
+        "added_lines": 93,
+        "added_chars": 678,
+        "removed_lines": 1,
+        "changes_90min": 1,
+        "why": "計画の語 工事"
+      },
       "official_url": "https://traininfo.jreast.co.jp/train_info/kanto.aspx",
       "source_url": "https://traininfo.jreast.co.jp/train_info/kanto.aspx"
     },
@@ -1261,7 +1268,7 @@
       "group": "domestic",
       "status": "page_unchanged",
       "status_reason": "前回から変化なし",
-      "checked_at": "2026-12-23T03:28:03+09:00",
+      "checked_at": "2026-12-23T04:28:03+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": false,
@@ -1350,7 +1357,7 @@
       "group": "domestic",
       "status": "page_unchanged",
       "status_reason": "前回から変化なし",
-      "checked_at": "2026-12-23T03:28:03+09:00",
+      "checked_at": "2026-12-23T04:28:03+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": false,
