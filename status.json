@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-23T02:19:05+09:00",
+  "generated_at": "2026-12-23T02:28:04+09:00",
   "notice": "公式ページの事実(状態・日時・URL)だけを載せています。題名と本文は各公式ページでご確認ください。",
   "coverage": {
     "expected_interval_min": 30,
@@ -42,7 +42,7 @@
       "group": "domestic",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-23T01:58:01+09:00",
+      "checked_at": "2026-12-23T02:28:01+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-11-16T00:00:00+09:00",
@@ -64,24 +64,16 @@
       "id": "jcom-notices",
       "name": "J:COM (お知らせ)",
       "group": "domestic",
-      "status": "no_recent_notice",
-      "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-23T01:58:01+09:00",
-      "latest": {
-        "kind": "maintenance",
-        "at": "2026-12-21T16:10:00+09:00",
-        "notice_url": "https://notices.jcom.co.jp/notice/95290.html"
-      },
+      "status": "unknown",
+      "status_reason": "一覧から項目を取り出せなかった(ページの作りが変わった可能性)",
+      "checked_at": "2026-12-23T02:28:01+09:00",
+      "latest": null,
       "open": [],
       "open_is_complete": false,
-      "tier": "information",
-      "tier_reason": "対処の要る掲載なし",
+      "tier": "warning",
+      "tier_reason": "こちらから公式情報を確認できていない",
       "next_scheduled": null,
-      "counts": {
-        "incident": 38,
-        "maintenance": 77,
-        "resolved": 67
-      },
+      "counts": {},
       "change": null,
       "official_url": "https://notices.jcom.co.jp/",
       "source_url": "https://notices.jcom.co.jp/"
@@ -355,7 +347,7 @@
       "group": "game",
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
-      "checked_at": "2026-12-23T01:58:02+09:00",
+      "checked_at": "2026-12-23T02:28:02+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": true,
@@ -462,7 +454,7 @@
       "group": "dev",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-23T01:58:02+09:00",
+      "checked_at": "2026-12-23T02:28:02+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-12-19T21:20:39+09:00",
@@ -786,7 +778,7 @@
       "group": "ai",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-23T01:48:16+09:00",
+      "checked_at": "2026-12-23T02:28:02+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-11-13T17:46:00+09:00",
@@ -811,17 +803,23 @@
       "group": "ai",
       "status": "incident",
       "status_reason": "障害の掲載あり(復旧の掲載より新しい)",
-      "checked_at": "2026-12-23T01:48:17+09:00",
+      "checked_at": "2026-12-23T02:28:03+09:00",
       "latest": {
         "kind": "incident",
-        "at": "2026-12-23T00:50:02+09:00",
-        "notice_url": "https://status.elevenlabs.io/incidents/01MAF3BTHBAATPVZXVHEEGSJ9E"
+        "at": "2026-12-23T02:19:02+09:00",
+        "notice_url": "https://status.elevenlabs.io/incidents/01MAFC709288C4G1Z0A1VNNFZG"
       },
       "open": [
         {
+          "key": "https://status.elevenlabs.io/incidents/01MAFC709288C4G1Z0A1VNNFZG",
+          "kind": "incident",
+          "at": "2026-12-23T02:19:02+09:00",
+          "notice_url": "https://status.elevenlabs.io/incidents/01MAFC709288C4G1Z0A1VNNFZG"
+        },
+        {
           "key": "https://status.elevenlabs.io/incidents/01MAF3BTHBAATPVZXVHEEGSJ9E",
           "kind": "incident",
-          "at": "2026-12-23T00:50:02+09:00",
+          "at": "2026-12-23T01:58:49+09:00",
           "notice_url": "https://status.elevenlabs.io/incidents/01MAF3BTHBAATPVZXVHEEGSJ9E"
         }
       ],
@@ -830,7 +828,7 @@
       "tier_reason": "影響は軽微だが、原因調査中・特定済みでまだ戻っていない",
       "next_scheduled": null,
       "counts": {
-        "incident": 1
+        "incident": 2
       },
       "change": null,
       "official_url": "https://status.elevenlabs.io/",
