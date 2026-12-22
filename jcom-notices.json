@@ -1,12 +1,12 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-22T16:08:04+09:00",
+  "generated_at": "2026-12-22T16:38:27+09:00",
   "id": "jcom-notices",
   "name": "J:COM (お知らせ)",
   "group": "domestic",
-  "status": "maintenance",
-  "status_reason": "メンテナンスの掲載あり",
-  "checked_at": "2026-12-22T16:08:01+09:00",
+  "status": "no_recent_notice",
+  "status_reason": "直近24時間に掲載なし",
+  "checked_at": "2026-12-22T16:38:01+09:00",
   "latest": {
     "kind": "maintenance",
     "at": "2026-12-21T16:10:00+09:00",
@@ -15,7 +15,7 @@
   "open": [],
   "open_is_complete": false,
   "tier": "information",
-  "tier_reason": "メンテナンスの掲載",
+  "tier_reason": "対処の要る掲載なし",
   "next_scheduled": null,
   "counts": {
     "incident": 38,
