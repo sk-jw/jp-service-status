@@ -1,12 +1,12 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-23T18:28:53+09:00",
+  "generated_at": "2026-12-23T18:48:03+09:00",
   "id": "dockerhub",
   "name": "Docker Hub (現在の状態)",
   "group": "dev",
   "status": "no_recent_notice",
   "status_reason": "直近24時間に掲載なし",
-  "checked_at": "2026-12-23T18:08:02+09:00",
+  "checked_at": "2026-12-23T18:48:03+09:00",
   "latest": {
     "kind": "incident",
     "at": "2026-12-19T21:20:39+09:00",
