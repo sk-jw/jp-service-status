@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-23T18:58:29+09:00",
+  "generated_at": "2026-12-23T19:08:24+09:00",
   "notice": "公式ページの事実(状態・日時・URL)だけを載せています。題名と本文は各公式ページでご確認ください。",
   "coverage": {
     "expected_interval_min": 30,
@@ -42,7 +42,7 @@
       "group": "domestic",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-23T18:38:01+09:00",
+      "checked_at": "2026-12-23T19:08:01+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-11-16T00:00:00+09:00",
@@ -66,7 +66,7 @@
       "group": "domestic",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-23T18:38:01+09:00",
+      "checked_at": "2026-12-23T19:08:01+09:00",
       "latest": {
         "kind": "maintenance",
         "at": "2026-12-21T10:00:00+09:00",
@@ -92,7 +92,7 @@
       "group": "domestic",
       "status": "page_changed",
       "status_reason": "変化あり:障害の疑い(中身は公式ページで確認)",
-      "checked_at": "2026-12-23T18:08:01+09:00",
+      "checked_at": "2026-12-23T19:08:01+09:00",
       "latest": {
         "kind": "unknown",
         "at": "2026-12-23",
@@ -108,11 +108,11 @@
       },
       "change": {
         "kind": "incident_suspect",
-        "added_lines": 18,
-        "added_chars": 592,
-        "removed_lines": 11,
+        "added_lines": 10,
+        "added_chars": 316,
+        "removed_lines": 6,
         "changes_90min": 2,
-        "why": "計画の語 メンテナンス/メンテ / 未来の日付 18件 / 90分以内に2回変化"
+        "why": "計画の語 メンテナンス/メンテ / 未来の日付 10件 / 90分以内に2回変化"
       },
       "official_url": "https://information.myjcom.jp/maintenance_outage/",
       "source_url": "https://information.myjcom.jp/maintenance_outage/"
@@ -1284,7 +1284,7 @@
       "group": "domestic",
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
-      "checked_at": "2026-12-23T18:28:30+09:00",
+      "checked_at": "2026-12-23T19:08:02+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": true,
@@ -1302,7 +1302,7 @@
       "group": "domestic",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-23T18:28:42+09:00",
+      "checked_at": "2026-12-23T19:08:13+09:00",
       "latest": {
         "kind": "resolved",
         "at": "2026-12-22T09:52:19+09:00",
@@ -1327,7 +1327,7 @@
       "group": "domestic",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-23T18:28:53+09:00",
+      "checked_at": "2026-12-23T19:08:24+09:00",
       "latest": {
         "kind": "resolved",
         "at": "2026-12-22T09:52:19+09:00",
