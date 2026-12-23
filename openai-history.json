@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-24T01:18:09+09:00",
+  "generated_at": "2026-12-24T01:38:06+09:00",
   "id": "openai-history",
   "name": "OpenAI (履歴)",
   "group": "ai",
