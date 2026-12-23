@@ -1,12 +1,12 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-23T12:38:04+09:00",
+  "generated_at": "2026-12-23T12:49:06+09:00",
   "id": "ntt-east",
   "name": "NTT東日本 (お知らせ)",
   "group": "domestic",
   "status": "page_unchanged",
   "status_reason": "前回から変化なし",
-  "checked_at": "2026-12-23T11:38:06+09:00",
+  "checked_at": "2026-12-23T12:48:17+09:00",
   "latest": {
     "kind": "unknown",
     "at": "2026-12-22",
