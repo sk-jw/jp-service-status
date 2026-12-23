@@ -1,12 +1,12 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-23T20:38:08+09:00",
+  "generated_at": "2026-12-23T20:48:04+09:00",
   "id": "jal",
   "name": "JAL (システムメンテナンス)",
   "group": "domestic",
   "status": "page_unchanged",
   "status_reason": "前回から変化なし",
-  "checked_at": "2026-12-23T19:38:28+09:00",
+  "checked_at": "2026-12-23T20:48:04+09:00",
   "latest": {
     "kind": "unknown",
     "at": "2026-12-23",
