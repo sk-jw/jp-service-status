@@ -1,25 +1,19 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-23T20:08:02+09:00",
+  "generated_at": "2026-12-23T20:28:16+09:00",
   "id": "dockerhub",
   "name": "Docker Hub (現在の状態)",
   "group": "dev",
-  "status": "no_recent_notice",
-  "status_reason": "直近24時間に掲載なし",
-  "checked_at": "2026-12-23T19:48:04+09:00",
-  "latest": {
-    "kind": "incident",
-    "at": "2026-12-19T21:20:39+09:00",
-    "notice_url": "https://www.dockerstatus.com/incidents/01MA714A0PH2BESQCYTTX25755"
-  },
+  "status": "no_open_issue",
+  "status_reason": "公式が「進行中の事象なし」と出している",
+  "checked_at": "2026-12-23T20:28:05+09:00",
+  "latest": null,
   "open": [],
   "open_is_complete": true,
   "tier": "information",
   "tier_reason": "対処の要る掲載なし",
   "next_scheduled": null,
-  "counts": {
-    "incident": 2
-  },
+  "counts": {},
   "change": null,
   "official_url": "https://www.dockerstatus.com/",
   "source_url": "https://www.dockerstatus.com/api/v2/summary.json"
