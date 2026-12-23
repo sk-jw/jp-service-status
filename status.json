@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-23T10:48:16+09:00",
+  "generated_at": "2026-12-23T10:58:38+09:00",
   "notice": "公式ページの事実(状態・日時・URL)だけを載せています。題名と本文は各公式ページでご確認ください。",
   "coverage": {
     "expected_interval_min": 30,
@@ -42,7 +42,7 @@
       "group": "domestic",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-23T10:28:02+09:00",
+      "checked_at": "2026-12-23T10:58:02+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-11-16T00:00:00+09:00",
@@ -66,7 +66,7 @@
       "group": "domestic",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-23T10:28:02+09:00",
+      "checked_at": "2026-12-23T10:58:02+09:00",
       "latest": {
         "kind": "maintenance",
         "at": "2026-12-21T16:10:00+09:00",
@@ -818,7 +818,7 @@
       "group": "ai",
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
-      "checked_at": "2026-12-23T10:18:17+09:00",
+      "checked_at": "2026-12-23T10:58:02+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": true,
@@ -1057,7 +1057,7 @@
       "group": "domestic",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-23T10:18:17+09:00",
+      "checked_at": "2026-12-23T10:58:02+09:00",
       "latest": {
         "kind": "resolved",
         "at": "2026-11-25T00:00:00+09:00",
@@ -1081,7 +1081,7 @@
       "group": "domestic",
       "status": "maintenance",
       "status_reason": "メンテナンスの掲載あり",
-      "checked_at": "2026-12-23T10:18:17+09:00",
+      "checked_at": "2026-12-23T10:58:03+09:00",
       "latest": {
         "kind": "maintenance",
         "at": "2026-12-22T15:00:02+09:00",
@@ -1105,7 +1105,7 @@
       "group": "domestic",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-23T10:18:28+09:00",
+      "checked_at": "2026-12-23T10:58:14+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-11-27T00:00:00+09:00",
@@ -1127,9 +1127,9 @@
       "id": "jibunbank",
       "name": "auじぶん銀行 (メンテナンス情報)",
       "group": "domestic",
-      "status": "page_changed",
-      "status_reason": "変化あり:計画か障害かは判定できず(要確認)",
-      "checked_at": "2026-12-23T09:58:05+09:00",
+      "status": "page_unchanged",
+      "status_reason": "前回から変化なし",
+      "checked_at": "2026-12-23T10:58:14+09:00",
       "latest": {
         "kind": "unknown",
         "at": "2026-12-23",
@@ -1138,19 +1138,12 @@
       "open": [],
       "open_is_complete": false,
       "tier": "information",
-      "tier_reason": "計画か障害かが判定できない変化",
+      "tier_reason": "対処の要る掲載なし",
       "next_scheduled": null,
       "counts": {
         "date_hits": 4
       },
-      "change": {
-        "kind": "unclear",
-        "added_lines": 2,
-        "added_chars": 40,
-        "removed_lines": 0,
-        "changes_90min": 1,
-        "why": "手がかりなし"
-      },
+      "change": null,
       "official_url": "https://www.jibunbank.co.jp/maintenance/",
       "source_url": "https://www.jibunbank.co.jp/maintenance/"
     },
@@ -1160,7 +1153,7 @@
       "group": "domestic",
       "status": "page_unchanged",
       "status_reason": "前回から変化なし",
-      "checked_at": "2026-12-23T09:58:06+09:00",
+      "checked_at": "2026-12-23T10:58:15+09:00",
       "latest": {
         "kind": "unknown",
         "at": "2026-12-21",
@@ -1184,7 +1177,7 @@
       "group": "domestic",
       "status": "page_unchanged",
       "status_reason": "前回から変化なし",
-      "checked_at": "2026-12-23T09:58:06+09:00",
+      "checked_at": "2026-12-23T10:58:15+09:00",
       "latest": {
         "kind": "unknown",
         "at": "2026-12-23",
@@ -1208,7 +1201,7 @@
       "group": "domestic",
       "status": "page_unchanged",
       "status_reason": "前回から変化なし",
-      "checked_at": "2026-12-23T09:58:06+09:00",
+      "checked_at": "2026-12-23T10:58:15+09:00",
       "latest": {
         "kind": "unknown",
         "at": "2026-12-23",
@@ -1283,7 +1276,7 @@
       "group": "domestic",
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
-      "checked_at": "2026-12-23T10:18:28+09:00",
+      "checked_at": "2026-12-23T10:58:15+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": true,
@@ -1301,7 +1294,7 @@
       "group": "domestic",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-23T10:18:40+09:00",
+      "checked_at": "2026-12-23T10:58:26+09:00",
       "latest": {
         "kind": "resolved",
         "at": "2026-12-22T09:52:19+09:00",
@@ -1326,7 +1319,7 @@
       "group": "domestic",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-23T10:18:51+09:00",
+      "checked_at": "2026-12-23T10:58:38+09:00",
       "latest": {
         "kind": "resolved",
         "at": "2026-12-22T09:52:19+09:00",
