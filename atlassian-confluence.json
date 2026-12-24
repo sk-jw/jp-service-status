@@ -1,12 +1,12 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-25T04:28:10+09:00",
+  "generated_at": "2026-12-25T05:18:06+09:00",
   "id": "atlassian-confluence",
   "name": "Atlassian Confluence (履歴)",
   "group": "saas",
   "status": "history_only",
   "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-  "checked_at": "2026-12-25T03:48:04+09:00",
+  "checked_at": "2026-12-25T04:58:05+09:00",
   "latest": {
     "kind": "incident",
     "at": "2026-12-15T21:27:00+09:00",
