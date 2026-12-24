@@ -1,12 +1,12 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-25T02:18:04+09:00",
+  "generated_at": "2026-12-25T03:18:16+09:00",
   "id": "twilio",
   "name": "Twilio (履歴)",
   "group": "infra",
   "status": "history_only",
   "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-  "checked_at": "2026-12-25T02:08:03+09:00",
+  "checked_at": "2026-12-25T03:18:04+09:00",
   "latest": {
     "kind": "maintenance",
     "at": "2026-12-25T02:00:07+09:00",
