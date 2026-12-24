@@ -1,15 +1,15 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-24T13:38:02+09:00",
+  "generated_at": "2026-12-24T14:08:14+09:00",
   "id": "twilio",
   "name": "Twilio (履歴)",
   "group": "infra",
   "status": "history_only",
   "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-  "checked_at": "2026-12-24T13:08:02+09:00",
+  "checked_at": "2026-12-24T14:08:03+09:00",
   "latest": {
     "kind": "other",
-    "at": "2026-12-24T12:24:56+09:00",
+    "at": "2026-12-24T13:16:57+09:00",
     "notice_url": "https://status.twilio.com/incidents/xk8v737vqs6m"
   },
   "open": [],
