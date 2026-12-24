@@ -1,12 +1,12 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-24T09:48:14+09:00",
+  "generated_at": "2026-12-24T09:58:04+09:00",
   "id": "softbank",
   "name": "ソフトバンク (障害情報)",
   "group": "domestic",
   "status": "no_recent_notice",
   "status_reason": "直近24時間に掲載なし",
-  "checked_at": "2026-12-24T09:28:04+09:00",
+  "checked_at": "2026-12-24T09:58:04+09:00",
   "latest": {
     "kind": "resolved",
     "at": "2026-11-25T00:00:00+09:00",
