@@ -1,12 +1,12 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-25T07:58:04+09:00",
+  "generated_at": "2026-12-25T08:18:07+09:00",
   "id": "atlassian-jira",
   "name": "Atlassian Jira Software (履歴)",
   "group": "saas",
   "status": "history_only",
   "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-  "checked_at": "2026-12-25T06:58:06+09:00",
+  "checked_at": "2026-12-25T08:08:02+09:00",
   "latest": {
     "kind": "incident",
     "at": "2026-12-15T21:27:00+09:00",
