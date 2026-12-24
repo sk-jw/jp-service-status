@@ -1,12 +1,12 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-24T16:28:03+09:00",
+  "generated_at": "2026-12-24T16:38:13+09:00",
   "id": "cloudflare-history",
   "name": "Cloudflare (履歴)",
   "group": "infra",
   "status": "history_only",
   "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-  "checked_at": "2026-12-24T15:38:03+09:00",
+  "checked_at": "2026-12-24T16:38:05+09:00",
   "latest": {
     "kind": "incident",
     "at": "2026-12-24T11:36:33+09:00",
@@ -21,7 +21,7 @@
     "url": "https://www.cloudflarestatus.com/incidents/70oar7ckx3a3"
   },
   "counts": {
-    "incident": 2,
+    "incident": 3,
     "scheduled": 7
   },
   "change": null,
