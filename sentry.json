@@ -1,12 +1,12 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-25T06:58:07+09:00",
+  "generated_at": "2026-12-25T07:38:12+09:00",
   "id": "sentry",
   "name": "Sentry (履歴)",
   "group": "dev",
   "status": "history_only",
   "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-  "checked_at": "2026-12-25T06:38:05+09:00",
+  "checked_at": "2026-12-25T07:38:06+09:00",
   "latest": {
     "kind": "other",
     "at": "2026-12-18T03:51:48+09:00",
