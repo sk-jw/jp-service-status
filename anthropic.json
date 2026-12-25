@@ -1,12 +1,12 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-25T23:08:06+09:00",
+  "generated_at": "2026-12-25T23:28:06+09:00",
   "id": "anthropic",
   "name": "Anthropic (Claude)",
   "group": "ai",
   "status": "history_only",
   "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-  "checked_at": "2026-12-25T23:08:04+09:00",
+  "checked_at": "2026-12-25T23:28:02+09:00",
   "latest": {
     "kind": "other",
     "at": "2026-12-22T01:37:47+09:00",
