@@ -1,16 +1,16 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-25T15:38:11+09:00",
+  "generated_at": "2026-12-25T16:08:13+09:00",
   "id": "paypay",
   "name": "PayPay",
   "group": "domestic",
   "status": "notice_only",
   "status_reason": "障害以外の掲載のみ",
-  "checked_at": "2026-12-25T15:38:01+09:00",
+  "checked_at": "2026-12-25T16:08:02+09:00",
   "latest": {
     "kind": "other",
-    "at": "2026-12-25T14:00:00+09:00",
-    "notice_url": "https://paypay.ne.jp/notice/20261225/cp-jichitai/"
+    "at": "2026-12-25T15:41:34+09:00",
+    "notice_url": "https://paypay.ne.jp/notice/20261225/t-help-page-beppyo/"
   },
   "open": [],
   "open_is_complete": false,
