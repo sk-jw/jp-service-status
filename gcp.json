@@ -1,12 +1,12 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-25T21:48:06+09:00",
+  "generated_at": "2026-12-25T22:08:06+09:00",
   "id": "gcp",
   "name": "Google Cloud (Status)",
   "group": "cloud",
   "status": "no_recent_notice",
   "status_reason": "直近24時間に掲載なし",
-  "checked_at": "2026-12-25T21:28:03+09:00",
+  "checked_at": "2026-12-25T22:08:03+09:00",
   "latest": {
     "kind": "resolved",
     "at": "2026-11-05T15:17:42+09:00",
