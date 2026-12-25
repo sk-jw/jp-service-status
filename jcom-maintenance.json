@@ -1,25 +1,19 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-26T04:28:08+09:00",
+  "generated_at": "2026-12-26T04:38:04+09:00",
   "id": "jcom-maintenance",
   "name": "J:COM (障害・メンテナンス情報)",
   "group": "domestic",
-  "status": "page_unchanged",
-  "status_reason": "前回から変化なし",
-  "checked_at": "2026-12-26T03:28:03+09:00",
-  "latest": {
-    "kind": "unknown",
-    "at": "2026-12-26",
-    "notice_url": "https://information.myjcom.jp/maintenance_outage/"
-  },
+  "status": "unknown",
+  "status_reason": "取得できず (HTTP 403)",
+  "checked_at": "2026-12-26T04:38:02+09:00",
+  "latest": null,
   "open": [],
   "open_is_complete": false,
-  "tier": "information",
-  "tier_reason": "対処の要る掲載なし",
+  "tier": "warning",
+  "tier_reason": "こちらから公式情報を確認できていない",
   "next_scheduled": null,
-  "counts": {
-    "date_hits": 82
-  },
+  "counts": {},
   "change": null,
   "official_url": "https://information.myjcom.jp/maintenance_outage/",
   "source_url": "https://information.myjcom.jp/maintenance_outage/"
