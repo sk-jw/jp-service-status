@@ -1,12 +1,12 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-25T21:28:13+09:00",
+  "generated_at": "2026-12-25T21:48:06+09:00",
   "id": "aws",
   "name": "AWS (Service Status)",
   "group": "cloud",
   "status": "no_recent_notice",
   "status_reason": "直近24時間に掲載なし",
-  "checked_at": "2026-12-25T21:28:03+09:00",
+  "checked_at": "2026-12-25T21:48:02+09:00",
   "latest": {
     "kind": "incident",
     "at": "2026-03-02T14:56:27+09:00",
