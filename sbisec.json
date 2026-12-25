@@ -1,12 +1,12 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-25T16:18:03+09:00",
+  "generated_at": "2026-12-25T17:08:23+09:00",
   "id": "sbisec",
   "name": "SBI証券 (臨時メンテナンス)",
   "group": "domestic",
   "status": "page_unchanged",
   "status_reason": "前回から変化なし",
-  "checked_at": "2026-12-25T16:08:10+09:00",
+  "checked_at": "2026-12-25T17:08:20+09:00",
   "latest": {
     "kind": "unknown",
     "at": "2026-12-04",
