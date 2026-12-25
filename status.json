@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-25T14:38:26+09:00",
+  "generated_at": "2026-12-25T15:08:09+09:00",
   "notice": "公式ページの事実(状態・日時・URL)だけを載せています。題名と本文は各公式ページでご確認ください。",
   "coverage": {
     "expected_interval_min": 30,
@@ -20,7 +20,7 @@
       "group": "domestic",
       "status": "notice_only",
       "status_reason": "障害以外の掲載のみ",
-      "checked_at": "2026-12-25T14:28:01+09:00",
+      "checked_at": "2026-12-25T14:58:02+09:00",
       "latest": {
         "kind": "other",
         "at": "2026-12-25T14:00:00+09:00",
@@ -42,7 +42,7 @@
       "group": "domestic",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-25T14:38:01+09:00",
+      "checked_at": "2026-12-25T15:08:01+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-11-16T00:00:00+09:00",
@@ -90,9 +90,9 @@
       "id": "jcom-maintenance",
       "name": "J:COM (障害・メンテナンス情報)",
       "group": "domestic",
-      "status": "page_unchanged",
-      "status_reason": "前回から変化なし",
-      "checked_at": "2026-12-25T14:08:02+09:00",
+      "status": "page_changed",
+      "status_reason": "変化あり:計画的な告知と見られる",
+      "checked_at": "2026-12-25T15:08:02+09:00",
       "latest": {
         "kind": "unknown",
         "at": "2026-12-25",
@@ -106,7 +106,14 @@
       "counts": {
         "date_hits": 103
       },
-      "change": null,
+      "change": {
+        "kind": "planned",
+        "added_lines": 3,
+        "added_chars": 90,
+        "removed_lines": 2,
+        "changes_90min": 1,
+        "why": "計画の語 メンテナンス/メンテ / 未来の日付 2件"
+      },
       "official_url": "https://information.myjcom.jp/maintenance_outage/",
       "source_url": "https://information.myjcom.jp/maintenance_outage/"
     },
@@ -116,7 +123,7 @@
       "group": "domestic",
       "status": "page_unchanged",
       "status_reason": "前回から変化なし",
-      "checked_at": "2026-12-25T14:08:02+09:00",
+      "checked_at": "2026-12-25T15:08:02+09:00",
       "latest": {
         "kind": "unknown",
         "at": "2026-12-24",
@@ -160,7 +167,7 @@
       "group": "cloud",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-25T14:38:13+09:00",
+      "checked_at": "2026-12-25T15:08:02+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-03-02T14:56:27+09:00",
@@ -226,7 +233,7 @@
       "group": "reference",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-25T14:38:15+09:00",
+      "checked_at": "2026-12-25T15:08:02+09:00",
       "latest": {
         "kind": "other",
         "at": "2026-12-23T01:43:37+09:00",
@@ -274,7 +281,7 @@
       "group": "ai",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-25T14:38:15+09:00",
+      "checked_at": "2026-12-25T15:08:03+09:00",
       "latest": {
         "kind": "other",
         "at": "2026-12-22T01:37:47+09:00",
@@ -397,7 +404,7 @@
       "group": "ai",
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
-      "checked_at": "2026-12-25T14:38:16+09:00",
+      "checked_at": "2026-12-25T15:08:03+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": true,
@@ -415,7 +422,7 @@
       "group": "infra",
       "status": "incident",
       "status_reason": "障害の掲載あり(復旧の掲載より新しい)",
-      "checked_at": "2026-12-25T14:38:17+09:00",
+      "checked_at": "2026-12-25T15:08:03+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-12-25T13:33:11+09:00",
@@ -444,7 +451,7 @@
       "group": "saas",
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
-      "checked_at": "2026-12-25T14:38:18+09:00",
+      "checked_at": "2026-12-25T15:08:04+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": true,
@@ -847,7 +854,7 @@
       "group": "dev",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-25T13:58:15+09:00",
+      "checked_at": "2026-12-25T15:08:04+09:00",
       "latest": {
         "kind": "other",
         "at": "2026-12-18T03:51:48+09:00",
@@ -872,7 +879,7 @@
       "group": "dev",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-25T13:58:15+09:00",
+      "checked_at": "2026-12-25T15:08:05+09:00",
       "latest": {
         "kind": "other",
         "at": "2026-12-09T02:22:10+09:00",
@@ -896,7 +903,7 @@
       "group": "dev",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-25T13:58:16+09:00",
+      "checked_at": "2026-12-25T15:08:05+09:00",
       "latest": {
         "kind": "other",
         "at": "2026-12-14T23:49:32+09:00",
@@ -921,7 +928,7 @@
       "group": "saas",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-25T13:58:16+09:00",
+      "checked_at": "2026-12-25T15:08:05+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-12-21T23:12:47+09:00",
@@ -945,7 +952,7 @@
       "group": "saas",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-25T13:58:16+09:00",
+      "checked_at": "2026-12-25T15:08:06+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-12-17T00:14:24+09:00",
@@ -970,7 +977,7 @@
       "group": "saas",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-25T13:58:17+09:00",
+      "checked_at": "2026-12-25T15:08:06+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-12-17T02:24:22+09:00",
@@ -999,7 +1006,7 @@
       "group": "domestic",
       "status": "page_unchanged",
       "status_reason": "前回から変化なし",
-      "checked_at": "2026-12-25T13:58:17+09:00",
+      "checked_at": "2026-12-25T15:08:06+09:00",
       "latest": {
         "kind": "unknown",
         "at": "2026-12-21",
@@ -1023,7 +1030,7 @@
       "group": "domestic",
       "status": "page_unchanged",
       "status_reason": "前回から変化なし",
-      "checked_at": "2026-12-25T13:58:17+09:00",
+      "checked_at": "2026-12-25T15:08:07+09:00",
       "latest": {
         "kind": "unknown",
         "at": "2026-12-04",
@@ -1047,7 +1054,7 @@
       "group": "domestic",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-25T14:18:05+09:00",
+      "checked_at": "2026-12-25T14:58:04+09:00",
       "latest": {
         "kind": "resolved",
         "at": "2026-11-25T00:00:00+09:00",
@@ -1071,7 +1078,7 @@
       "group": "domestic",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-25T14:18:05+09:00",
+      "checked_at": "2026-12-25T14:58:04+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-12-23T17:00:00+09:00",
@@ -1096,7 +1103,7 @@
       "group": "domestic",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-25T14:18:05+09:00",
+      "checked_at": "2026-12-25T14:58:04+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-11-27T00:00:00+09:00",
@@ -1118,9 +1125,9 @@
       "id": "jibunbank",
       "name": "auじぶん銀行 (メンテナンス情報)",
       "group": "domestic",
-      "status": "page_changed",
-      "status_reason": "変化あり:障害の疑い(中身は公式ページで確認)",
-      "checked_at": "2026-12-25T13:58:17+09:00",
+      "status": "page_unchanged",
+      "status_reason": "前回から変化なし",
+      "checked_at": "2026-12-25T15:08:07+09:00",
       "latest": {
         "kind": "unknown",
         "at": "2026-12-23",
@@ -1128,20 +1135,13 @@
       },
       "open": [],
       "open_is_complete": false,
-      "tier": "warning",
-      "tier_reason": "変化はあるが、障害かどうかは未確認",
+      "tier": "information",
+      "tier_reason": "対処の要る掲載なし",
       "next_scheduled": null,
       "counts": {
         "date_hits": 5
       },
-      "change": {
-        "kind": "incident_suspect",
-        "added_lines": 8,
-        "added_chars": 260,
-        "removed_lines": 0,
-        "changes_90min": 1,
-        "why": "障害を示す言い回し ご利用いただけません / 計画の語 メンテナンス/メンテ/実施いたします / 未来の日付 2件"
-      },
+      "change": null,
       "official_url": "https://www.jibunbank.co.jp/maintenance/",
       "source_url": "https://www.jibunbank.co.jp/maintenance/"
     },
@@ -1151,7 +1151,7 @@
       "group": "domestic",
       "status": "page_unchanged",
       "status_reason": "前回から変化なし",
-      "checked_at": "2026-12-25T13:58:18+09:00",
+      "checked_at": "2026-12-25T15:08:08+09:00",
       "latest": {
         "kind": "unknown",
         "at": "2026-12-21",
@@ -1175,7 +1175,7 @@
       "group": "domestic",
       "status": "page_unchanged",
       "status_reason": "前回から変化なし",
-      "checked_at": "2026-12-25T13:58:18+09:00",
+      "checked_at": "2026-12-25T15:08:08+09:00",
       "latest": {
         "kind": "unknown",
         "at": "2026-12-23",
@@ -1197,26 +1197,19 @@
       "id": "jal",
       "name": "JAL (システムメンテナンス)",
       "group": "domestic",
-      "status": "page_changed",
-      "status_reason": "変化あり:計画か障害かは判定できず(要確認)",
-      "checked_at": "2026-12-25T13:58:19+09:00",
+      "status": "page_unchanged",
+      "status_reason": "前回から変化なし",
+      "checked_at": "2026-12-25T15:08:08+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": false,
       "tier": "information",
-      "tier_reason": "計画か障害かが判定できない変化",
+      "tier_reason": "対処の要る掲載なし",
       "next_scheduled": null,
       "counts": {
         "date_hits": 10
       },
-      "change": {
-        "kind": "unclear",
-        "added_lines": 20,
-        "added_chars": 416,
-        "removed_lines": 15,
-        "changes_90min": 1,
-        "why": "未来の日付 8件"
-      },
+      "change": null,
       "official_url": "https://www.jal.co.jp/jp/ja/site/maintenance/",
       "source_url": "https://www.jal.co.jp/jp/ja/site/maintenance/"
     },
@@ -1226,7 +1219,7 @@
       "group": "domestic",
       "status": "page_changed",
       "status_reason": "変化あり:障害の疑い(中身は公式ページで確認)",
-      "checked_at": "2026-12-25T13:58:20+09:00",
+      "checked_at": "2026-12-25T15:08:08+09:00",
       "latest": {
         "kind": "unknown",
         "at": "2026-12-25",
@@ -1242,9 +1235,9 @@
       },
       "change": {
         "kind": "incident_suspect",
-        "added_lines": 2,
-        "added_chars": 101,
-        "removed_lines": 5,
+        "added_lines": 3,
+        "added_chars": 156,
+        "removed_lines": 2,
         "changes_90min": 2,
         "why": "手がかりなし / 90分以内に2回変化"
       },
@@ -1255,19 +1248,26 @@
       "id": "netbk",
       "name": "ドコモSMTBネット銀行 (メンテナンス情報)",
       "group": "domestic",
-      "status": "page_unchanged",
-      "status_reason": "前回から変化なし",
-      "checked_at": "2026-12-25T13:58:20+09:00",
+      "status": "page_changed",
+      "status_reason": "変化あり:計画か障害かは判定できず(要確認)",
+      "checked_at": "2026-12-25T15:08:08+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": false,
       "tier": "information",
-      "tier_reason": "対処の要る掲載なし",
+      "tier_reason": "計画か障害かが判定できない変化",
       "next_scheduled": null,
       "counts": {
         "date_hits": 0
       },
-      "change": null,
+      "change": {
+        "kind": "unclear",
+        "added_lines": 6,
+        "added_chars": 107,
+        "removed_lines": 0,
+        "changes_90min": 1,
+        "why": "手がかりなし"
+      },
       "official_url": "https://www.netbk.co.jp/contents/company/info/maintenance/",
       "source_url": "https://www.netbk.co.jp/contents/company/info/maintenance/"
     },
@@ -1277,7 +1277,7 @@
       "group": "domestic",
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
-      "checked_at": "2026-12-25T14:18:05+09:00",
+      "checked_at": "2026-12-25T14:58:05+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": true,
@@ -1295,7 +1295,7 @@
       "group": "domestic",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-25T14:18:05+09:00",
+      "checked_at": "2026-12-25T14:58:05+09:00",
       "latest": {
         "kind": "resolved",
         "at": "2026-12-22T09:52:19+09:00",
@@ -1346,7 +1346,7 @@
       "group": "domestic",
       "status": "page_unchanged",
       "status_reason": "前回から変化なし",
-      "checked_at": "2026-12-25T13:58:20+09:00",
+      "checked_at": "2026-12-25T15:08:08+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": false,
