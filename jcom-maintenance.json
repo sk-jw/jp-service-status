@@ -1,12 +1,12 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-26T18:38:05+09:00",
+  "generated_at": "2026-12-26T18:58:10+09:00",
   "id": "jcom-maintenance",
   "name": "J:COM (障害・メンテナンス情報)",
   "group": "domestic",
   "status": "page_changed",
   "status_reason": "変化あり:計画か障害かは判定できず(要確認)",
-  "checked_at": "2026-12-26T17:58:02+09:00",
+  "checked_at": "2026-12-26T18:58:02+09:00",
   "latest": {
     "kind": "unknown",
     "at": "2026-12-26",
@@ -18,13 +18,13 @@
   "tier_reason": "計画か障害かが判定できない変化",
   "next_scheduled": null,
   "counts": {
-    "date_hits": 68
+    "date_hits": 64
   },
   "change": {
     "kind": "unclear",
     "added_lines": 0,
     "added_chars": 0,
-    "removed_lines": 8,
+    "removed_lines": 4,
     "changes_90min": 2,
     "why": "手がかりなし / 並べ替えか削除のみ"
   },
