@@ -1,12 +1,12 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-26T14:38:04+09:00",
+  "generated_at": "2026-12-26T14:48:14+09:00",
   "id": "jcom-notices",
   "name": "J:COM (お知らせ)",
   "group": "domestic",
   "status": "maintenance",
   "status_reason": "メンテナンスの掲載あり",
-  "checked_at": "2026-12-26T14:18:02+09:00",
+  "checked_at": "2026-12-26T14:48:04+09:00",
   "latest": {
     "kind": "maintenance",
     "at": "2026-12-25T16:03:06+09:00",
