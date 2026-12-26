@@ -1,12 +1,12 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-26T18:58:10+09:00",
+  "generated_at": "2026-12-26T19:18:10+09:00",
   "id": "dropbox",
   "name": "Dropbox (履歴)",
   "group": "saas",
   "status": "history_only",
   "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-  "checked_at": "2026-12-26T18:08:07+09:00",
+  "checked_at": "2026-12-26T19:18:09+09:00",
   "latest": {
     "kind": "incident",
     "at": "2026-12-23T08:11:27+09:00",
