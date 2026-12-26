@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-26T16:18:17+09:00",
+  "generated_at": "2026-12-26T16:28:03+09:00",
   "id": "huggingface",
   "name": "Hugging Face",
   "group": "ai",
