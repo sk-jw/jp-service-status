@@ -1,19 +1,26 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-28T07:18:24+09:00",
+  "generated_at": "2026-12-28T07:28:04+09:00",
   "id": "huggingface",
   "name": "Hugging Face",
   "group": "ai",
-  "status": "unknown",
-  "status_reason": "取得できず (HTTP -1)",
-  "checked_at": "2026-12-28T07:18:02+09:00",
-  "latest": null,
+  "status": "no_recent_notice",
+  "status_reason": "直近24時間に掲載なし",
+  "checked_at": "2026-12-28T07:28:03+09:00",
+  "latest": {
+    "kind": "incident",
+    "at": "2026-11-13T17:46:00+09:00",
+    "notice_url": "https://status.huggingface.co/incident/1124142"
+  },
   "open": [],
   "open_is_complete": false,
-  "tier": "warning",
-  "tier_reason": "こちらから公式情報を確認できていない",
+  "tier": "information",
+  "tier_reason": "対処の要る掲載なし",
   "next_scheduled": null,
-  "counts": {},
+  "counts": {
+    "incident": 6,
+    "maintenance": 9
+  },
   "change": null,
   "official_url": "https://status.huggingface.co/",
   "source_url": "https://status.huggingface.co/feed"
