@@ -1,12 +1,12 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-29T00:28:12+09:00",
+  "generated_at": "2026-12-29T00:38:05+09:00",
   "id": "jcom-notices",
   "name": "J:COM (お知らせ)",
   "group": "domestic",
   "status": "incident",
   "status_reason": "障害の掲載あり(復旧の掲載より新しい)",
-  "checked_at": "2026-12-29T00:08:02+09:00",
+  "checked_at": "2026-12-29T00:38:02+09:00",
   "latest": {
     "kind": "incident",
     "at": "2026-12-28T09:00:00+09:00",
