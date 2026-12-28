@@ -1,12 +1,12 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-28T12:18:11+09:00",
+  "generated_at": "2026-12-28T12:28:15+09:00",
   "id": "salesforce",
   "name": "Salesforce",
   "group": "saas",
-  "status": "recovered",
-  "status_reason": "復旧の掲載が最新",
-  "checked_at": "2026-12-27T12:28:02+09:00",
+  "status": "no_recent_notice",
+  "status_reason": "直近24時間に掲載なし",
+  "checked_at": "2026-12-28T12:28:05+09:00",
   "latest": {
     "kind": "resolved",
     "at": "2026-12-26T15:08:00+09:00",
@@ -18,7 +18,7 @@
   "tier_reason": "対処の要る掲載なし",
   "next_scheduled": null,
   "counts": {
-    "resolved": 71
+    "resolved": 69
   },
   "change": null,
   "official_url": "https://status.salesforce.com/",
