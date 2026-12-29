@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-29T19:38:49+09:00",
+  "generated_at": "2026-12-29T19:58:05+09:00",
   "notice": "公式ページの事実(状態・日時・URL)だけを載せています。題名と本文は各公式ページでご確認ください。",
   "coverage": {
     "expected_interval_min": 30,
@@ -161,7 +161,7 @@
       "group": "cloud",
       "status": "recovered",
       "status_reason": "復旧の掲載が最新",
-      "checked_at": "2026-12-29T19:38:43+09:00",
+      "checked_at": "2026-12-29T19:58:02+09:00",
       "latest": {
         "kind": "resolved",
         "at": "2026-12-28T23:14:43+09:00",
@@ -228,7 +228,7 @@
       "group": "reference",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-29T19:38:47+09:00",
+      "checked_at": "2026-12-29T19:58:02+09:00",
       "latest": {
         "kind": "other",
         "at": "2026-12-23T01:43:37+09:00",
@@ -276,7 +276,7 @@
       "group": "ai",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-29T19:38:47+09:00",
+      "checked_at": "2026-12-29T19:58:02+09:00",
       "latest": {
         "kind": "other",
         "at": "2026-12-27T22:14:16+09:00",
@@ -300,7 +300,7 @@
       "group": "infra",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-29T18:48:02+09:00",
+      "checked_at": "2026-12-29T19:48:02+09:00",
       "latest": {
         "kind": "other",
         "at": "2026-12-29T17:00:20+09:00",
@@ -328,7 +328,7 @@
       "group": "saas",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-29T18:48:03+09:00",
+      "checked_at": "2026-12-29T19:48:03+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-12-29T08:42:52+09:00",
@@ -399,7 +399,7 @@
       "group": "ai",
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
-      "checked_at": "2026-12-29T19:38:47+09:00",
+      "checked_at": "2026-12-29T19:58:02+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": true,
@@ -417,10 +417,10 @@
       "group": "infra",
       "status": "incident",
       "status_reason": "障害の掲載あり(復旧の掲載より新しい)",
-      "checked_at": "2026-12-29T19:38:48+09:00",
+      "checked_at": "2026-12-29T19:58:03+09:00",
       "latest": {
         "kind": "incident",
-        "at": "2026-12-29T19:31:08+09:00",
+        "at": "2026-12-29T19:56:43+09:00",
         "notice_url": "https://www.cloudflarestatus.com/"
       },
       "open": [],
@@ -428,13 +428,13 @@
       "tier": "warning",
       "tier_reason": "影響は軽微で、公式は様子見(monitoring)に入っている",
       "next_scheduled": {
-        "at": "2027-01-05T11:00:00+09:00",
-        "url": "https://www.cloudflarestatus.com/incidents/rsyi40yw9q9m"
+        "at": "2026-12-30T00:00:00+09:00",
+        "url": "https://www.cloudflarestatus.com/incidents/l8ix6jcvmb7i"
       },
       "counts": {
         "incident": 39,
         "maintenance": 38,
-        "scheduled": 6
+        "scheduled": 7
       },
       "change": null,
       "official_url": "https://www.cloudflarestatus.com/",
@@ -446,7 +446,7 @@
       "group": "saas",
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
-      "checked_at": "2026-12-29T19:38:48+09:00",
+      "checked_at": "2026-12-29T19:58:03+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": true,
@@ -507,7 +507,7 @@
       "group": "saas",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-29T18:48:06+09:00",
+      "checked_at": "2026-12-29T19:58:03+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-12-15T21:27:00+09:00",
@@ -556,7 +556,7 @@
       "group": "saas",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-29T18:48:07+09:00",
+      "checked_at": "2026-12-29T19:58:05+09:00",
       "latest": {
         "kind": "maintenance",
         "at": "2026-12-20T19:30:08+09:00",
