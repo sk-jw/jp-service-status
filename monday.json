@@ -1,16 +1,16 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-29T22:18:04+09:00",
+  "generated_at": "2026-12-29T22:28:17+09:00",
   "id": "monday",
   "name": "monday.com (履歴)",
   "group": "saas",
   "status": "history_only",
   "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-  "checked_at": "2026-12-29T21:18:16+09:00",
+  "checked_at": "2026-12-29T22:28:11+09:00",
   "latest": {
-    "kind": "maintenance",
-    "at": "2026-12-27T20:36:04+09:00",
-    "notice_url": "https://status.monday.com/incidents/qr1x2bj493v4"
+    "kind": "incident",
+    "at": "2026-12-29T22:08:12+09:00",
+    "notice_url": "https://status.monday.com/incidents/1q0xhg5f8q21"
   },
   "open": [],
   "open_is_complete": false,
