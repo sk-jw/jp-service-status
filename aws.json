@@ -1,15 +1,15 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-30T01:48:16+09:00",
+  "generated_at": "2026-12-30T02:08:06+09:00",
   "id": "aws",
   "name": "AWS (Service Status)",
   "group": "cloud",
   "status": "no_recent_notice",
   "status_reason": "直近24時間に掲載なし",
-  "checked_at": "2026-12-30T01:48:02+09:00",
+  "checked_at": "2026-12-30T02:08:02+09:00",
   "latest": {
-    "kind": "resolved",
-    "at": "2026-12-28T23:14:43+09:00",
+    "kind": "incident",
+    "at": "2026-03-02T14:56:27+09:00",
     "notice_url": "https://health.aws.amazon.com/health/status"
   },
   "open": [],
@@ -18,8 +18,7 @@
   "tier_reason": "対処の要る掲載なし",
   "next_scheduled": null,
   "counts": {
-    "incident": 2,
-    "resolved": 1
+    "incident": 2
   },
   "change": null,
   "official_url": "https://health.aws.amazon.com/health/status",
