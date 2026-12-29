@@ -1,12 +1,12 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-29T16:18:12+09:00",
+  "generated_at": "2026-12-29T16:38:06+09:00",
   "id": "aws",
   "name": "AWS (Service Status)",
   "group": "cloud",
   "status": "recovered",
   "status_reason": "復旧の掲載が最新",
-  "checked_at": "2026-12-29T16:18:02+09:00",
+  "checked_at": "2026-12-29T16:38:01+09:00",
   "latest": {
     "kind": "resolved",
     "at": "2026-12-28T23:14:43+09:00",
