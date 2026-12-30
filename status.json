@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2026-12-30T23:58:05+09:00",
+  "generated_at": "2026-12-31T00:08:08+09:00",
   "notice": "公式ページの事実(状態・日時・URL)だけを載せています。題名と本文は各公式ページでご確認ください。",
   "coverage": {
     "expected_interval_min": 30,
@@ -14,7 +14,7 @@
       "group": "domestic",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-30T23:38:02+09:00",
+      "checked_at": "2026-12-31T00:08:02+09:00",
       "latest": {
         "kind": "other",
         "at": "2026-12-25T15:41:34+09:00",
@@ -36,7 +36,7 @@
       "group": "domestic",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-30T23:38:02+09:00",
+      "checked_at": "2026-12-31T00:08:02+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-11-16T00:00:00+09:00",
@@ -60,7 +60,7 @@
       "group": "domestic",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-30T23:38:02+09:00",
+      "checked_at": "2026-12-31T00:08:02+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-12-28T09:00:00+09:00",
@@ -161,7 +161,7 @@
       "group": "cloud",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2026-12-30T23:58:02+09:00",
+      "checked_at": "2026-12-31T00:08:02+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-03-02T14:56:27+09:00",
@@ -227,7 +227,7 @@
       "group": "reference",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-30T23:58:02+09:00",
+      "checked_at": "2026-12-31T00:08:02+09:00",
       "latest": {
         "kind": "other",
         "at": "2026-12-30T23:50:38+09:00",
@@ -251,7 +251,7 @@
       "group": "ai",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-30T23:08:02+09:00",
+      "checked_at": "2026-12-31T00:08:03+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-12-20T12:45:50+09:00",
@@ -275,7 +275,7 @@
       "group": "ai",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2026-12-30T23:58:02+09:00",
+      "checked_at": "2026-12-31T00:08:03+09:00",
       "latest": {
         "kind": "other",
         "at": "2026-12-27T22:14:16+09:00",
@@ -398,7 +398,7 @@
       "group": "ai",
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
-      "checked_at": "2026-12-30T23:58:03+09:00",
+      "checked_at": "2026-12-31T00:08:03+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": true,
@@ -416,7 +416,7 @@
       "group": "infra",
       "status": "incident",
       "status_reason": "障害の掲載あり(復旧の掲載より新しい)",
-      "checked_at": "2026-12-30T23:58:03+09:00",
+      "checked_at": "2026-12-31T00:08:05+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-12-30T23:49:38+09:00",
@@ -445,7 +445,7 @@
       "group": "saas",
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
-      "checked_at": "2026-12-30T23:58:03+09:00",
+      "checked_at": "2026-12-31T00:08:05+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": true,
@@ -1121,7 +1121,7 @@
       "group": "domestic",
       "status": "page_unchanged",
       "status_reason": "前回から変化なし",
-      "checked_at": "2026-12-30T22:58:06+09:00",
+      "checked_at": "2026-12-31T00:08:05+09:00",
       "latest": {
         "kind": "unknown",
         "at": "2026-12-23",
@@ -1145,10 +1145,10 @@
       "group": "domestic",
       "status": "page_unchanged",
       "status_reason": "前回から変化なし",
-      "checked_at": "2026-12-30T22:58:06+09:00",
+      "checked_at": "2026-12-31T00:08:06+09:00",
       "latest": {
         "kind": "unknown",
-        "at": "2026-12-30",
+        "at": "2026-12-31",
         "notice_url": "https://mst.monex.co.jp/mst/servlet/ITS/ucu/MaintenanceAnnounceGST"
       },
       "open": [],
@@ -1169,10 +1169,10 @@
       "group": "domestic",
       "status": "page_unchanged",
       "status_reason": "前回から変化なし",
-      "checked_at": "2026-12-30T22:58:06+09:00",
+      "checked_at": "2026-12-31T00:08:06+09:00",
       "latest": {
         "kind": "unknown",
-        "at": "2026-12-30",
+        "at": "2026-12-31",
         "notice_url": "https://www.ana.co.jp/sys/main.html"
       },
       "open": [],
@@ -1193,8 +1193,12 @@
       "group": "domestic",
       "status": "page_unchanged",
       "status_reason": "前回から変化なし",
-      "checked_at": "2026-12-30T22:58:07+09:00",
-      "latest": null,
+      "checked_at": "2026-12-31T00:08:06+09:00",
+      "latest": {
+        "kind": "unknown",
+        "at": "2026-12-31",
+        "notice_url": "https://www.jal.co.jp/jp/ja/site/maintenance/"
+      },
       "open": [],
       "open_is_complete": false,
       "tier": "information",
@@ -1212,28 +1216,28 @@
       "name": "JR東日本 (関東エリアの運行情報)",
       "group": "domestic",
       "status": "page_changed",
-      "status_reason": "変化あり:計画か障害かは判定できず(要確認)",
-      "checked_at": "2026-12-30T22:58:07+09:00",
+      "status_reason": "変化あり:障害の疑い(中身は公式ページで確認)",
+      "checked_at": "2026-12-31T00:08:07+09:00",
       "latest": {
         "kind": "unknown",
-        "at": "2026-12-30",
+        "at": "2026-12-31",
         "notice_url": "https://traininfo.jreast.co.jp/train_info/kanto.aspx"
       },
       "open": [],
       "open_is_complete": false,
-      "tier": "information",
-      "tier_reason": "計画か障害かが判定できない変化",
+      "tier": "warning",
+      "tier_reason": "変化はあるが、障害かどうかは未確認",
       "next_scheduled": null,
       "counts": {
         "date_hits": 1
       },
       "change": {
-        "kind": "unclear",
-        "added_lines": 0,
-        "added_chars": 0,
+        "kind": "incident_suspect",
+        "added_lines": 3,
+        "added_chars": 113,
         "removed_lines": 1,
         "changes_90min": 2,
-        "why": "手がかりなし / 並べ替えか削除のみ"
+        "why": "当日以前の日付 1件 / 90分以内に2回変化"
       },
       "official_url": "https://traininfo.jreast.co.jp/train_info/kanto.aspx",
       "source_url": "https://traininfo.jreast.co.jp/train_info/kanto.aspx"
@@ -1244,7 +1248,7 @@
       "group": "domestic",
       "status": "page_unchanged",
       "status_reason": "前回から変化なし",
-      "checked_at": "2026-12-30T22:58:07+09:00",
+      "checked_at": "2026-12-31T00:08:07+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": false,
@@ -1333,7 +1337,7 @@
       "group": "domestic",
       "status": "page_unchanged",
       "status_reason": "前回から変化なし",
-      "checked_at": "2026-12-30T22:58:07+09:00",
+      "checked_at": "2026-12-31T00:08:07+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": false,
