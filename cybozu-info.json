@@ -1,12 +1,12 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2027-01-01T05:48:17+09:00",
+  "generated_at": "2027-01-01T06:38:04+09:00",
   "id": "cybozu-info",
   "name": "サイボウズ (お知らせ・メンテナンス)",
   "group": "domestic",
   "status": "notice_only",
   "status_reason": "障害以外の掲載のみ",
-  "checked_at": "2027-01-01T05:48:15+09:00",
+  "checked_at": "2027-01-01T06:28:03+09:00",
   "latest": {
     "kind": "other",
     "at": "2026-12-31T21:22:01+09:00",
