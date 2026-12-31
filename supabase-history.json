@@ -1,16 +1,16 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2027-01-01T02:08:04+09:00",
+  "generated_at": "2027-01-01T02:28:12+09:00",
   "id": "supabase-history",
   "name": "Supabase (履歴)",
   "group": "dev",
   "status": "history_only",
   "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-  "checked_at": "2027-01-01T01:18:09+09:00",
+  "checked_at": "2027-01-01T02:28:09+09:00",
   "latest": {
-    "kind": "other",
-    "at": "2026-12-31T08:46:00+09:00",
-    "notice_url": "https://status.supabase.com/incidents/01MB50KK795DY6QXNAHZXAZDVP"
+    "kind": "incident",
+    "at": "2027-01-01T01:51:02+09:00",
+    "notice_url": "https://status.supabase.com/incidents/01MB6FFN88X9SABZ0ED7ZQ1CXX"
   },
   "open": [],
   "open_is_complete": false,
@@ -18,7 +18,7 @@
   "tier_reason": "",
   "next_scheduled": null,
   "counts": {
-    "incident": 18,
+    "incident": 19,
     "maintenance": 7
   },
   "change": null,
