@@ -1,23 +1,31 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2027-01-01T01:38:10+09:00",
+  "generated_at": "2027-01-01T01:58:07+09:00",
   "id": "supabase",
   "name": "Supabase (現在の状態)",
   "group": "dev",
-  "status": "no_recent_notice",
-  "status_reason": "直近24時間に掲載なし",
-  "checked_at": "2027-01-01T01:18:09+09:00",
+  "status": "incident",
+  "status_reason": "障害の掲載あり(復旧の掲載より新しい)",
+  "checked_at": "2027-01-01T01:58:03+09:00",
   "latest": {
-    "kind": "maintenance",
-    "at": "2026-12-22T01:53:48+09:00",
-    "notice_url": "https://status.supabase.com/scheduled-maintenances/01MACRC2MCWBJYEAXSTP419BAB"
+    "kind": "incident",
+    "at": "2027-01-01T01:51:02+09:00",
+    "notice_url": "https://status.supabase.com/incidents/01MB6FFN88X9SABZ0ED7ZQ1CXX"
   },
-  "open": [],
+  "open": [
+    {
+      "key": "https://status.supabase.com/incidents/01MB6FFN88X9SABZ0ED7ZQ1CXX",
+      "kind": "incident",
+      "at": "2027-01-01T01:51:02+09:00",
+      "notice_url": "https://status.supabase.com/incidents/01MB6FFN88X9SABZ0ED7ZQ1CXX"
+    }
+  ],
   "open_is_complete": true,
-  "tier": "information",
-  "tier_reason": "対処の要る掲載なし",
+  "tier": "exception",
+  "tier_reason": "公式が major 以上の影響と出している",
   "next_scheduled": null,
   "counts": {
+    "incident": 1,
     "maintenance": 3
   },
   "change": null,
