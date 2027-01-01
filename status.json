@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2027-01-01T18:58:10+09:00",
+  "generated_at": "2027-01-01T19:18:18+09:00",
   "notice": "公式ページの事実(状態・日時・URL)だけを載せています。題名と本文は各公式ページでご確認ください。",
   "coverage": {
     "expected_interval_min": 30,
@@ -14,7 +14,7 @@
       "group": "domestic",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2027-01-01T18:38:02+09:00",
+      "checked_at": "2027-01-01T19:08:02+09:00",
       "latest": {
         "kind": "other",
         "at": "2026-12-25T15:41:34+09:00",
@@ -60,7 +60,7 @@
       "group": "domestic",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2027-01-01T18:48:02+09:00",
+      "checked_at": "2027-01-01T19:18:02+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-12-28T09:00:00+09:00",
@@ -85,28 +85,28 @@
       "name": "J:COM (障害・メンテナンス情報)",
       "group": "domestic",
       "status": "page_changed",
-      "status_reason": "変化あり:障害の疑い(中身は公式ページで確認)",
-      "checked_at": "2027-01-01T18:18:02+09:00",
+      "status_reason": "変化あり:計画か障害かは判定できず(要確認)",
+      "checked_at": "2027-01-01T19:18:03+09:00",
       "latest": {
         "kind": "unknown",
-        "at": "2027-01-01",
+        "at": "2026-12-21",
         "notice_url": "https://information.myjcom.jp/maintenance_outage/"
       },
       "open": [],
       "open_is_complete": false,
-      "tier": "warning",
-      "tier_reason": "変化はあるが、障害かどうかは未確認",
+      "tier": "information",
+      "tier_reason": "計画か障害かが判定できない変化",
       "next_scheduled": null,
       "counts": {
-        "date_hits": 82
+        "date_hits": 80
       },
       "change": {
-        "kind": "incident_suspect",
-        "added_lines": 1,
-        "added_chars": 91,
-        "removed_lines": 3,
+        "kind": "unclear",
+        "added_lines": 0,
+        "added_chars": 0,
+        "removed_lines": 2,
         "changes_90min": 2,
-        "why": "障害を示す言い回し ご利用しづらい/利用できない / 障害の語 障害 / 当日以前の日付 1件"
+        "why": "手がかりなし / 並べ替えか削除のみ"
       },
       "official_url": "https://information.myjcom.jp/maintenance_outage/",
       "source_url": "https://information.myjcom.jp/maintenance_outage/"
@@ -161,7 +161,7 @@
       "group": "cloud",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2027-01-01T18:58:02+09:00",
+      "checked_at": "2027-01-01T19:18:04+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-03-02T14:56:27+09:00",
@@ -227,7 +227,7 @@
       "group": "reference",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2027-01-01T18:58:02+09:00",
+      "checked_at": "2027-01-01T19:18:04+09:00",
       "latest": {
         "kind": "other",
         "at": "2026-12-31T09:19:06+09:00",
@@ -275,7 +275,7 @@
       "group": "ai",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2027-01-01T18:58:03+09:00",
+      "checked_at": "2027-01-01T19:18:04+09:00",
       "latest": {
         "kind": "other",
         "at": "2027-01-01T12:19:08+09:00",
@@ -356,7 +356,7 @@
       "group": "game",
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
-      "checked_at": "2027-01-01T18:38:04+09:00",
+      "checked_at": "2027-01-01T19:18:04+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": true,
@@ -398,7 +398,7 @@
       "group": "ai",
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
-      "checked_at": "2027-01-01T18:58:03+09:00",
+      "checked_at": "2027-01-01T19:18:05+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": true,
@@ -416,7 +416,7 @@
       "group": "infra",
       "status": "incident",
       "status_reason": "障害の掲載あり(復旧の掲載より新しい)",
-      "checked_at": "2027-01-01T18:58:03+09:00",
+      "checked_at": "2027-01-01T19:18:05+09:00",
       "latest": {
         "kind": "incident",
         "at": "2027-01-01T14:15:38+09:00",
@@ -445,7 +445,7 @@
       "group": "saas",
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
-      "checked_at": "2027-01-01T18:58:04+09:00",
+      "checked_at": "2027-01-01T19:18:06+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": true,
@@ -463,7 +463,7 @@
       "group": "dev",
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
-      "checked_at": "2027-01-01T18:38:04+09:00",
+      "checked_at": "2027-01-01T19:18:06+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": true,
@@ -732,7 +732,7 @@
       "group": "dev",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2027-01-01T18:38:05+09:00",
+      "checked_at": "2027-01-01T19:18:06+09:00",
       "latest": {
         "kind": "maintenance",
         "at": "2026-12-22T01:53:48+09:00",
@@ -781,7 +781,7 @@
       "group": "ai",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2027-01-01T18:38:05+09:00",
+      "checked_at": "2027-01-01T19:18:07+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-11-13T17:46:00+09:00",
@@ -806,7 +806,7 @@
       "group": "ai",
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
-      "checked_at": "2027-01-01T18:38:06+09:00",
+      "checked_at": "2027-01-01T19:18:09+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": true,
@@ -972,7 +972,7 @@
       "group": "saas",
       "status": "history_only",
       "status_reason": "過去の事象を取り込むための情報源(いまの状態は判定しない)",
-      "checked_at": "2027-01-01T18:08:06+09:00",
+      "checked_at": "2027-01-01T19:18:11+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-12-29T23:06:17+09:00",
@@ -1001,7 +1001,7 @@
       "group": "domestic",
       "status": "page_unchanged",
       "status_reason": "前回から変化なし",
-      "checked_at": "2027-01-01T18:08:06+09:00",
+      "checked_at": "2027-01-01T19:18:11+09:00",
       "latest": {
         "kind": "unknown",
         "at": "2026-12-28",
@@ -1023,9 +1023,9 @@
       "id": "sbisec",
       "name": "SBI証券 (臨時メンテナンス)",
       "group": "domestic",
-      "status": "page_changed",
-      "status_reason": "変化あり:計画的な告知と見られる",
-      "checked_at": "2027-01-01T18:08:06+09:00",
+      "status": "page_unchanged",
+      "status_reason": "前回から変化なし",
+      "checked_at": "2027-01-01T19:18:13+09:00",
       "latest": {
         "kind": "unknown",
         "at": "2027-01-01",
@@ -1039,14 +1039,7 @@
       "counts": {
         "date_hits": 10
       },
-      "change": {
-        "kind": "planned",
-        "added_lines": 16,
-        "added_chars": 717,
-        "removed_lines": 370,
-        "changes_90min": 1,
-        "why": "計画の語 メンテナンス/メンテ"
-      },
+      "change": null,
       "official_url": "https://www.sbisec.co.jp/ETGate/WPLETmgR001Control?OutSide=on&getFlg=on&burl=search_home&cat1=home&cat2=none&dir=info&file=home_info_maintenance.html",
       "source_url": "https://www.sbisec.co.jp/ETGate/WPLETmgR001Control?OutSide=on&getFlg=on&burl=search_home&cat1=home&cat2=none&dir=info&file=home_info_maintenance.html"
     },
@@ -1056,7 +1049,7 @@
       "group": "domestic",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2027-01-01T18:38:08+09:00",
+      "checked_at": "2027-01-01T19:18:13+09:00",
       "latest": {
         "kind": "resolved",
         "at": "2026-11-25T00:00:00+09:00",
@@ -1080,7 +1073,7 @@
       "group": "domestic",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2027-01-01T18:38:10+09:00",
+      "checked_at": "2027-01-01T19:18:13+09:00",
       "latest": {
         "kind": "maintenance",
         "at": "2026-12-28T10:00:06+09:00",
@@ -1105,7 +1098,7 @@
       "group": "domestic",
       "status": "no_recent_notice",
       "status_reason": "直近24時間に掲載なし",
-      "checked_at": "2027-01-01T18:38:11+09:00",
+      "checked_at": "2027-01-01T19:18:13+09:00",
       "latest": {
         "kind": "incident",
         "at": "2026-11-27T00:00:00+09:00",
@@ -1129,7 +1122,7 @@
       "group": "domestic",
       "status": "page_unchanged",
       "status_reason": "前回から変化なし",
-      "checked_at": "2027-01-01T18:08:09+09:00",
+      "checked_at": "2027-01-01T19:18:13+09:00",
       "latest": {
         "kind": "unknown",
         "at": "2027-01-01",
@@ -1153,7 +1146,7 @@
       "group": "domestic",
       "status": "page_unchanged",
       "status_reason": "前回から変化なし",
-      "checked_at": "2027-01-01T18:08:09+09:00",
+      "checked_at": "2027-01-01T19:18:14+09:00",
       "latest": {
         "kind": "unknown",
         "at": "2026-12-30",
@@ -1177,7 +1170,7 @@
       "group": "domestic",
       "status": "page_unchanged",
       "status_reason": "前回から変化なし",
-      "checked_at": "2027-01-01T18:08:10+09:00",
+      "checked_at": "2027-01-01T19:18:14+09:00",
       "latest": {
         "kind": "unknown",
         "at": "2026-12-31",
@@ -1201,7 +1194,7 @@
       "group": "domestic",
       "status": "page_unchanged",
       "status_reason": "前回から変化なし",
-      "checked_at": "2027-01-01T18:08:10+09:00",
+      "checked_at": "2027-01-01T19:18:15+09:00",
       "latest": {
         "kind": "unknown",
         "at": "2027-01-01",
@@ -1225,7 +1218,7 @@
       "group": "domestic",
       "status": "page_changed",
       "status_reason": "変化あり:障害の疑い(中身は公式ページで確認)",
-      "checked_at": "2027-01-01T18:08:10+09:00",
+      "checked_at": "2027-01-01T19:18:15+09:00",
       "latest": {
         "kind": "unknown",
         "at": "2027-01-01",
@@ -1241,11 +1234,11 @@
       },
       "change": {
         "kind": "incident_suspect",
-        "added_lines": 16,
-        "added_chars": 829,
-        "removed_lines": 13,
+        "added_lines": 15,
+        "added_chars": 843,
+        "removed_lines": 14,
         "changes_90min": 2,
-        "why": "手がかりなし / 90分以内に2回変化"
+        "why": "計画の語 計画 / 90分以内に2回変化"
       },
       "official_url": "https://traininfo.jreast.co.jp/train_info/kanto.aspx",
       "source_url": "https://traininfo.jreast.co.jp/train_info/kanto.aspx"
@@ -1256,7 +1249,7 @@
       "group": "domestic",
       "status": "page_unchanged",
       "status_reason": "前回から変化なし",
-      "checked_at": "2027-01-01T18:08:10+09:00",
+      "checked_at": "2027-01-01T19:18:15+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": false,
@@ -1276,7 +1269,7 @@
       "group": "domestic",
       "status": "no_open_issue",
       "status_reason": "公式が「進行中の事象なし」と出している",
-      "checked_at": "2027-01-01T18:38:11+09:00",
+      "checked_at": "2027-01-01T19:18:15+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": true,
@@ -1294,7 +1287,7 @@
       "group": "domestic",
       "status": "notice_only",
       "status_reason": "障害以外の掲載のみ",
-      "checked_at": "2027-01-01T18:48:02+09:00",
+      "checked_at": "2027-01-01T19:18:15+09:00",
       "latest": {
         "kind": "other",
         "at": "2026-12-31T21:22:01+09:00",
@@ -1319,7 +1312,7 @@
       "group": "domestic",
       "status": "notice_only",
       "status_reason": "障害以外の掲載のみ",
-      "checked_at": "2027-01-01T18:48:02+09:00",
+      "checked_at": "2027-01-01T19:18:15+09:00",
       "latest": {
         "kind": "other",
         "at": "2026-12-31T21:22:01+09:00",
@@ -1345,7 +1338,7 @@
       "group": "domestic",
       "status": "page_unchanged",
       "status_reason": "前回から変化なし",
-      "checked_at": "2027-01-01T18:08:15+09:00",
+      "checked_at": "2027-01-01T19:18:17+09:00",
       "latest": null,
       "open": [],
       "open_is_complete": false,

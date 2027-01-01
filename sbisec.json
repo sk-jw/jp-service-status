@@ -1,12 +1,12 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2027-01-01T18:58:10+09:00",
+  "generated_at": "2027-01-01T19:18:18+09:00",
   "id": "sbisec",
   "name": "SBI証券 (臨時メンテナンス)",
   "group": "domestic",
-  "status": "page_changed",
-  "status_reason": "変化あり:計画的な告知と見られる",
-  "checked_at": "2027-01-01T18:08:06+09:00",
+  "status": "page_unchanged",
+  "status_reason": "前回から変化なし",
+  "checked_at": "2027-01-01T19:18:13+09:00",
   "latest": {
     "kind": "unknown",
     "at": "2027-01-01",
@@ -20,14 +20,7 @@
   "counts": {
     "date_hits": 10
   },
-  "change": {
-    "kind": "planned",
-    "added_lines": 16,
-    "added_chars": 717,
-    "removed_lines": 370,
-    "changes_90min": 1,
-    "why": "計画の語 メンテナンス/メンテ"
-  },
+  "change": null,
   "official_url": "https://www.sbisec.co.jp/ETGate/WPLETmgR001Control?OutSide=on&getFlg=on&burl=search_home&cat1=home&cat2=none&dir=info&file=home_info_maintenance.html",
   "source_url": "https://www.sbisec.co.jp/ETGate/WPLETmgR001Control?OutSide=on&getFlg=on&burl=search_home&cat1=home&cat2=none&dir=info&file=home_info_maintenance.html"
 }
