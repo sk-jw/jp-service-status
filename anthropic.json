@@ -1,6 +1,6 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2027-01-01T11:08:05+09:00",
+  "generated_at": "2027-01-01T11:18:10+09:00",
   "id": "anthropic",
   "name": "Anthropic (Claude)",
   "group": "ai",
