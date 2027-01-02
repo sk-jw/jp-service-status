@@ -1,28 +1,32 @@
 {
   "schema": "jp-service-status/0.1",
-  "generated_at": "2027-01-02T17:28:16+09:00",
+  "generated_at": "2027-01-02T17:48:07+09:00",
   "id": "jcom-maintenance",
   "name": "J:COM (障害・メンテナンス情報)",
   "group": "domestic",
   "status": "page_changed",
-  "status_reason": "変化あり:計画か障害かは判定できず(要確認)",
-  "checked_at": "2027-01-02T16:48:02+09:00",
-  "latest": null,
+  "status_reason": "変化あり:障害の疑い(中身は公式ページで確認)",
+  "checked_at": "2027-01-02T17:48:02+09:00",
+  "latest": {
+    "kind": "unknown",
+    "at": "2027-01-02",
+    "notice_url": "https://information.myjcom.jp/maintenance_outage/"
+  },
   "open": [],
   "open_is_complete": false,
-  "tier": "information",
-  "tier_reason": "計画か障害かが判定できない変化",
+  "tier": "warning",
+  "tier_reason": "変化はあるが、障害かどうかは未確認",
   "next_scheduled": null,
   "counts": {
-    "date_hits": 8
+    "date_hits": 87
   },
   "change": {
-    "kind": "unclear",
-    "added_lines": 1,
-    "added_chars": 13,
-    "removed_lines": 70,
-    "changes_90min": 1,
-    "why": "手がかりなし"
+    "kind": "incident_suspect",
+    "added_lines": 74,
+    "added_chars": 2358,
+    "removed_lines": 1,
+    "changes_90min": 2,
+    "why": "障害を示す言い回し ご利用しづらい/利用できない / 障害の語 障害/不具合 / 計画の語 メンテナンス/メンテ / 未来の日付 54件 / 当日以前の日付 9件"
   },
   "official_url": "https://information.myjcom.jp/maintenance_outage/",
   "source_url": "https://information.myjcom.jp/maintenance_outage/"
